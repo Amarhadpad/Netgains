@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+pnpm --dir Netgains_website run build
+[[ -d "Netgains_website/dist" ]] || {
+  echo "Expected build output at Netgains_website/dist" >&2
+  exit 1
+}
+cp ".figma/make/web.config" "Netgains_website/dist/web.config"
+cp ".figma/make/404.html" "Netgains_website/dist/404.html"
+figma make deploy-preview --build-dir "Netgains_website/dist"

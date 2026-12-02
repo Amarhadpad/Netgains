@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+exec pnpm --dir Netgains_website install --no-frozen-lockfile --lockfile=false
