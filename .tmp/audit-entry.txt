@@ -1,0 +1,439 @@
+status: exited
+stdout file: /figaro/tool-output/bash/0/stdout (48306 bytes)
+stderr file: /figaro/tool-output/bash/0/stderr (0 bytes)
+exit code: 0
+
+--- stdout ---
+--- root files ---
+./src/main.tsx
+./dist/index.html
+./index.html
+./vite.config.ts
+./nodejs-email-server/README.md
+--- entry/router candidates ---
+src/main.tsx:2:import { createRoot, hydrateRoot } from 'react-dom/client';
+src/main.tsx:23:  createRoot(rootElement).render(app);
+src/app/App.tsx:22:import { blogSlugs } from './utils/blogRoutes';
+src/app/App.tsx:511:  // Helper function to check if current page is a valid route
+src/app/App.tsx:513:    // Check all defined routes
+src/app/App.tsx:514:    const validRoutes = [
+src/app/App.tsx:540:    // Check if it's an exact match with valid routes
+src/app/App.tsx:541:    if (validRoutes.includes(currentPage)) {
+src/app/App.tsx:574:      {/* Service Routes - New /service/* structure with legacy route support */}
+src/app/App.tsx:592:      {/* Resource Routes - New /resource/* structure with legacy route support */}
+src/app/App.tsx:626:      <RouteHead route={currentPage} />
+src/app/components/smarthybrid/SmartHybridFAQ.tsx:12:      answer: "No — same domain. SmartHybrid routes mail and maintains unified identity. All users send and receive from @yourcompany.com regardless of which platform they're on."
+src/app/components/chatbot/README.md:12:- `knowledgeBase.ts` — typed catalog of verified product descriptions, aliases, features, use cases, FAQs, commercial guidance, related products, routes, and contact-form identifiers.
+src/app/components/chatbot/README.md:22:- `src/app/utils/serviceRoutes.ts`
+src/app/components/chatbot/README.md:76:Chatbot CTAs use the application's existing `onNavigate` handler and canonical service routes.
+src/app/components/chatbot/README.md:115:- Trove.OfficeConnect does not currently have a separate canonical application route or contact-form service option, so its page/contact actions use the existing Trove destination.
+src/app/components/chatbot/responseEngine.test.ts:88:test('handles sales interest with explicit consent and a preselected contact route', () => {
+src/app/components/chatbot/knowledgeBase.ts:1:import { getServiceRoute } from '../../utils/serviceRoutes.ts';
+src/app/components/chatbot/knowledgeBase.ts:32:    route: getServiceRoute('officeconnect'),
+src/app/components/chatbot/knowledgeBase.ts:67:    route: getServiceRoute('smarthybrid'),
+src/app/components/chatbot/knowledgeBase.ts:96:    route: getServiceRoute('microsoft365'),
+src/app/components/chatbot/knowledgeBase.ts:114:    route: getServiceRoute('googleworkspace'),
+src/app/components/chatbot/knowledgeBase.ts:131:    route: getServiceRoute('spamfence'),
+src/app/components/chatbot/knowledgeBase.ts:154:    route: getServiceRoute('wafence'),
+src/app/components/chatbot/knowledgeBase.ts:172:    route: getServiceRoute('dlp'),
+src/app/components/chatbot/knowledgeBase.ts:189:    route: getServiceRoute('esigner'),
+src/app/components/chatbot/knowledgeBase.ts:208:    route: getServiceRoute('m3c'),
+src/app/components/chatbot/knowledgeBase.ts:226:    route: getServiceRoute('promo'),
+src/app/components/chatbot/knowledgeBase.ts:244:    route: getServiceRoute('trove'),
+src/app/components/chatbot/knowledgeBase.ts:275:    route: getServiceRoute('trovem365'),
+src/app/components/chatbot/knowledgeBase.ts:293:    route: getServiceRoute('trove'),
+src/app/components/chatbot/knowledgeBase.ts:323:    route: getServiceRoute('flexcloud'),
+src/app/components/chatbot/knowledgeBase.ts:345:        keywords: ['providers', 'route 53', 'cloudflare', 'azure', 'google dns'],
+src/app/components/chatbot/knowledgeBase.ts:352:    route: getServiceRoute('dnssync'),
+src/app/components/chatbot/ChatWidget.tsx:4:import { getServiceRoute } from "../../utils/serviceRoutes";
+src/app/components/chatbot/types.ts:42:  route: string;
+src/app/components/promo-docs/IntegrationGuide.tsx:202:@app.route('/api/subscribe', methods=['POST'])
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:853:                  Data hosted in India, optimized routes to Indian ISPs, and local compliance built-in.
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:1766://                   Data hosted in India, optimized routes to Indian ISPs, and local compliance built-in.
+src/app/components/shared/Footer.tsx:3:import { getServiceRoute, getResourceRoute } from "../../utils/serviceRoutes";
+src/app/components/blog/articles/BulkMailBestPractices.tsx:256:                Additionally, using a static From: address helps users who have set up filters to route messages to a specific folder.
+src/app/components/shared/RouteHead.tsx:6:} from '../../utils/routeMetadata';
+src/app/components/shared/RouteHead.tsx:9:  route: string;
+src/app/components/shared/RouteHead.tsx:12:export function RouteHead({ route }: RouteHeadProps) {
+src/app/components/shared/RouteHead.tsx:13:  const metadata = getRouteMetadata(route);
+src/app/components/shared/RouteHead.tsx:46:        <script type="application/ld+json" key={`route-schema-${index}`}>
+src/app/components/landing/LandingHero.tsx:27:import { getServiceRoute } from "../../utils/serviceRoutes";
+src/app/components/landing/LandingHero.tsx:400:      route: "microsoft365"
+src/app/components/landing/LandingHero.tsx:408:      route: "googleworkspace"
+src/app/components/landing/LandingHero.tsx:416:      route: "officeconnect"
+src/app/components/landing/LandingHero.tsx:426:      route: "smarthybrid"
+src/app/components/landing/LandingHero.tsx:436:      route: "m3c"
+src/app/components/landing/LandingHero.tsx:446:      route: "promo"
+src/app/components/landing/LandingHero.tsx:456:      route: "trove"
+src/app/components/landing/LandingHero.tsx:464:      route: "trovem365"
+src/app/components/landing/LandingHero.tsx:474:      route: "dnssync"
+src/app/components/landing/LandingHero.tsx:484:      route: "flexcloud"
+src/app/components/landing/LandingHero.tsx:530:        onNavigate?.(getServiceRoute(slideServices[0].route));
+src/app/components/shared/Header.tsx:36:import { getServiceRoute, getResourceRoute } from "../../utils/serviceRoutes";
+src/app/components/shared/Header.tsx:376:    // Close menus and navigate to new /service/* route
+src/app/components/shared/Header.tsx:380:    // Convert service ID to new public route (/service/microsoft365)
+src/app/components/blog/articles/AccessArchivedEmailOutage.tsx:34:        alt="The Microsoft 365 primary mailbox and In-Place Archive both depend on Exchange Online. Trove.M365 stores previously captured mail on NetGains FlexCloud in India and provides a separate route through archive webmail or Outlook over IMAP."
+src/app/components/blog/articles/AccessArchivedEmailOutage.tsx:143:          <li><strong>Test mailbox loss and sign-in loss separately.</strong> Ask the employee to open a known archived message in webmail without using their Exchange mailbox. In a separate exercise, verify the approved archive sign-in route if Microsoft sign-in is unavailable.</li>
+src/app/components/blog/articles/AccessArchivedEmailOutage.tsx:155:        <p>Yes, when outgoing mail is enabled on the archive mailbox. The reply goes out from its archive address and the sent copy stays in that mailbox. Test the route before an outage so staff know which address recipients will see.</p>
+src/app/components/landing/LandingServices.tsx:21:import { getServiceRoute } from "../../utils/serviceRoutes";
+src/app/components/landing/LandingFeaturedProducts.tsx:3:import { getServiceRoute } from "../../utils/serviceRoutes";
+src/app/components/landing/LandingQuickFinder.tsx:3:import { getServiceRoute } from "../../utils/serviceRoutes";
+src/app/components/solutions/SolutionsServices.tsx:5:import { getServiceRoute } from "../../utils/serviceRoutes";
+src/app/components/landing/LandingInnovations.tsx:3:import { getServiceRoute } from "../../utils/serviceRoutes";
+src/app/components/landing/ServiceSelectorPopup.tsx:4:import { getServiceRoute } from "../../utils/serviceRoutes";
+src/app/components/landing/ServiceSelectorPopup.tsx:12:  route: string;
+src/app/components/landing/ServiceSelectorPopup.tsx:59:  const handleServiceClick = (route: string) => {
+src/app/components/landing/ServiceSelectorPopup.tsx:62:      onNavigate(getServiceRoute(route));
+src/app/components/landing/ServiceSelectorPopup.tsx:121:                        onClick={() => handleServiceClick(service.route)}
+src/app/components/dlp/SpamFilteringAddOn.tsx:4:import { getServiceRoute } from "../../utils/serviceRoutes";
+src/app/components/trove-365/HeroTrove365.tsx:25:      route: "trove",
+src/app/components/trove-365/HeroTrove365.tsx:34:      route: "trovem365",
+src/app/components/trove-365/HeroTrove365.tsx:311://       route: "trove"
+src/app/components/trove-365/HeroTrove365.tsx:319://       route: "trovem365"
+src/app/pages/DNSSyncPage.tsx:27:      answer: "DNSSync eliminates DNS as a single point of failure by synchronizing your DNS records across multiple providers (AWS Route53, Cloudflare, Google DNS, Azure DNS) in real-time. When one provider experiences an outage, traffic automatically routes through healthy providers without manual intervention. Our system continuously monitors all providers, performs health checks, and maintains consistent record sets across your entire DNS infrastructure, ensuring 99.99% uptime even during major provider incidents."
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:847:            and test the approved sign-in route before a disruption.
+src/app/pages/SupportCenterPage.tsx:84:                    Unlike generic cloud support that routes you through multiple tiers of offshore call centers, NetGains support connects you directly with India-based technical experts who understand your business context, speak your language, and have the authority to escalate issues immediately. We maintain comprehensive documentation, detailed runbooks, and direct access to our engineering teams to ensure even complex issues are resolved efficiently.
+src/app/pages/BlogArticleV2Page.tsx:7:import { getBlogRoute } from '../utils/blogRoutes';
+src/app/utils/serviceRoutes.ts:11:  route: string;
+src/app/utils/serviceRoutes.ts:18:  route: string;
+src/app/utils/serviceRoutes.ts:22:export const serviceRoutes: ServiceRouteMap[] = [
+src/app/utils/serviceRoutes.ts:23:  { id: 'microsoft365', name: 'Microsoft 365', route: 'service/microsoft365', legacyRoute: 'microsoft365' },
+src/app/utils/serviceRoutes.ts:24:  { id: 'googleworkspace', name: 'Google Workspace', route: 'service/google-workspace', legacyRoute: 'googleworkspace' },
+src/app/utils/serviceRoutes.ts:25:  { id: 'officeconnect', name: 'OfficeConnect', route: 'service/officeconnect', legacyRoute: 'officeconnect' },
+src/app/utils/serviceRoutes.ts:26:  { id: 'smarthybrid', name: 'SmartHybrid', route: 'service/smarthybrid', legacyRoute: 'smarthybrid' },
+src/app/utils/serviceRoutes.ts:27:  { id: 'spamfence', name: 'SpamFence', route: 'service/spamfence', legacyRoute: 'spamfence' },
+src/app/utils/serviceRoutes.ts:28:  { id: 'wafence', name: 'WAFence', route: 'service/wafence', legacyRoute: 'wafence' },
+src/app/utils/serviceRoutes.ts:29:  { id: 'dlp', name: 'Data Loss Prevention', route: 'service/data-loss-prevention', legacyRoute: 'dlp' },
+src/app/utils/serviceRoutes.ts:30:  { id: 'esigner', name: 'eSigner.NET', route: 'service/esigner-net', legacyRoute: 'esigner' },
+src/app/utils/serviceRoutes.ts:31:  { id: 'm3c', name: 'M3C Quantum', route: 'service/m3c-quantum', legacyRoute: 'm3c' },
+src/app/utils/serviceRoutes.ts:32:  { id: 'promo', name: 'M3C Promo', route: 'service/m3c-promo', legacyRoute: 'promo' },
+src/app/utils/serviceRoutes.ts:33:  { id: 'trove', name: 'Trove', route: 'service/trove', legacyRoute: 'trove' },
+src/app/utils/serviceRoutes.ts:34:  { id: 'trovem365', name: 'Trove.M365', route: 'service/trove-m365', legacyRoute: 'trovem365' },
+src/app/utils/serviceRoutes.ts:35:  { id: 'flexcloud', name: 'FlexCloud Platform', route: 'service/flexcloud-platform', legacyRoute: 'flexcloud' },
+src/app/utils/serviceRoutes.ts:36:  { id: 'dnssync', name: 'DNSSync', route: 'service/dnssync', legacyRoute: 'dnssync' },
+src/app/utils/serviceRoutes.ts:39:export const resourceRoutes: ResourceRouteMap[] = [
+src/app/utils/serviceRoutes.ts:40:  { id: 'blog', name: 'Blog', route: 'blog', legacyRoute: 'resource/blog' },
+src/app/utils/serviceRoutes.ts:41:  { id: 'documentation', name: 'Documentation', route: 'resource/documentation', legacyRoute: 'documentation' },
+src/app/utils/serviceRoutes.ts:42:  { id: 'supportcenter', name: 'Support Center', route: 'resource/support-center', legacyRoute: 'supportcenter' },
+src/app/utils/serviceRoutes.ts:43:  { id: 'emailarchitecture', name: 'Email Architecture', route: 'resource/email-architecture', legacyRoute: 'emailarchitecture' },
+src/app/utils/serviceRoutes.ts:44:  { id: 'emailarchitecturedocs', name: 'Architecture Docs', route: 'resource/email-architecture-docs', legacyRoute: 'emailarchitecturedocs' },
+src/app/utils/serviceRoutes.ts:45:  { id: 'quickfinder', name: 'Quick Finder', route: 'resource/quick-finder', legacyRoute: 'quickfinder' },
+src/app/utils/serviceRoutes.ts:49: * Get the public route for a service ID
+src/app/utils/serviceRoutes.ts:51: * @returns Public /service/* route
+src/app/utils/serviceRoutes.ts:54:  const service = serviceRoutes.find(r => r.id === serviceId);
+src/app/utils/serviceRoutes.ts:55:  return service ? service.route : serviceId;
+src/app/utils/serviceRoutes.ts:59: * Get the public route for a resource ID
+src/app/utils/serviceRoutes.ts:61: * @returns Public /resource/* route
+src/app/utils/serviceRoutes.ts:64:  const resource = resourceRoutes.find(r => r.id === resourceId);
+src/app/utils/serviceRoutes.ts:65:  return resource ? resource.route : resourceId;
+src/app/utils/serviceRoutes.ts:74:  return serviceRoutes.find(r => r.id === serviceId) || null;
+src/app/utils/serviceRoutes.ts:83:  return resourceRoutes.find(r => r.id === resourceId) || null;
+src/app/utils/serviceRoutes.ts:87: * Get the service ID from any route (new or legacy)
+src/app/utils/serviceRoutes.ts:88: * @param route - Any service route
+src/app/utils/serviceRoutes.ts:91:export function getServiceIdFromRoute(route: string): string | null {
+src/app/utils/serviceRoutes.ts:92:  const cleanRoute = route.startsWith('/') ? route.substring(1) : route;
+src/app/utils/serviceRoutes.ts:94:  const service = serviceRoutes.find(
+src/app/utils/serviceRoutes.ts:95:    r => r.route === cleanRoute || r.legacyRoute === cleanRoute
+src/app/utils/serviceRoutes.ts:102: * Get the resource ID from any route (new or legacy)
+src/app/utils/serviceRoutes.ts:103: * @param route - Any resource route
+src/app/utils/serviceRoutes.ts:106:export function getResourceIdFromRoute(route: string): string | null {
+src/app/utils/serviceRoutes.ts:107:  const cleanRoute = route.startsWith('/') ? route.substring(1) : route;
+src/app/utils/serviceRoutes.ts:109:  const resource = resourceRoutes.find(
+src/app/utils/serviceRoutes.ts:110:    r => r.route === cleanRoute || r.legacyRoute === cleanRoute
+src/app/utils/serviceRoutes.ts:117: * Check if a route is a service route (new or legacy)
+src/app/utils/serviceRoutes.ts:118: * @param route - Route to check
+src/app/utils/serviceRoutes.ts:119: * @returns True if route is a service route
+src/app/utils/serviceRoutes.ts:121:export function isServiceRoute(route: string): boolean {
+src/app/utils/serviceRoutes.ts:122:  const cleanRoute = route.startsWith('/') ? route.substring(1) : route;
+src/app/utils/serviceRoutes.ts:123:  return serviceRoutes.some(
+src/app/utils/serviceRoutes.ts:124:    r => r.route === cleanRoute || r.legacyRoute === cleanRoute
+src/app/utils/serviceRoutes.ts:129: * Check if a route is a resource route (new or legacy)
+src/app/utils/serviceRoutes.ts:130: * @param route - Route to check
+src/app/utils/serviceRoutes.ts:131: * @returns True if route is a resource route
+src/app/utils/serviceRoutes.ts:133:export function isResourceRoute(route: string): boolean {
+src/app/utils/serviceRoutes.ts:134:  const cleanRoute = route.startsWith('/') ? route.substring(1) : route;
+src/app/utils/serviceRoutes.ts:135:  return resourceRoutes.some(
+src/app/utils/serviceRoutes.ts:136:    r => r.route === cleanRoute || r.legacyRoute === cleanRoute
+src/app/utils/routeMetadata.ts:1:import { blogSlugs } from './blogRoutes';
+src/app/utils/routeMetadata.ts:18:const route = (
+src/app/utils/routeMetadata.ts:35:  '/': route(
+src/app/utils/routeMetadata.ts:40:  '/about/': route(
+src/app/utils/routeMetadata.ts:45:  '/careers/': route(
+src/app/utils/routeMetadata.ts:50:  '/contact/': route(
+src/app/utils/routeMetadata.ts:55:  '/solutions/': route(
+src/app/utils/routeMetadata.ts:60:  '/privacypolicy/': route(
+src/app/utils/routeMetadata.ts:65:  '/termsofservice/': route(
+src/app/utils/routeMetadata.ts:70:  '/cookiepolicy/': route(
+src/app/utils/routeMetadata.ts:75:  '/resellerpartner/': route(
+src/app/utils/routeMetadata.ts:80:  '/pricingdemo/': route(
+src/app/utils/routeMetadata.ts:85:  '/getstarted/': route(
+src/app/utils/routeMetadata.ts:90:  '/service/microsoft365/': route(
+src/app/utils/routeMetadata.ts:95:  '/service/google-workspace/': route(
+src/app/utils/routeMetadata.ts:100:  '/service/officeconnect/': route(
+src/app/utils/routeMetadata.ts:105:  '/service/smarthybrid/': route(
+src/app/utils/routeMetadata.ts:110:  '/service/spamfence/': route(
+src/app/utils/routeMetadata.ts:115:  '/service/wafence/': route(
+src/app/utils/routeMetadata.ts:120:  '/service/data-loss-prevention/': route(
+src/app/utils/routeMetadata.ts:125:  '/service/esigner-net/': route(
+src/app/utils/routeMetadata.ts:130:  '/service/m3c-quantum/': route(
+src/app/utils/routeMetadata.ts:135:  '/service/m3c-promo/': route(
+src/app/utils/routeMetadata.ts:140:  '/service/trove/': route(
+src/app/utils/routeMetadata.ts:145:  '/service/trove-m365/': route(
+src/app/utils/routeMetadata.ts:150:  '/service/flexcloud-platform/': route(
+src/app/utils/routeMetadata.ts:155:  '/service/dnssync/': route(
+src/app/utils/routeMetadata.ts:160:  '/resource/documentation/': route(
+src/app/utils/routeMetadata.ts:165:  '/resource/support-center/': route(
+src/app/utils/routeMetadata.ts:170:  '/resource/email-architecture/': route(
+src/app/utils/routeMetadata.ts:176:  '/resource/email-architecture-docs/': route(
+src/app/utils/routeMetadata.ts:182:  '/resource/quick-finder/': route(
+src/app/utils/routeMetadata.ts:187:  '/blog/': route(
+src/app/utils/routeMetadata.ts:288:const routeAliases: Record<string, string> = {
+src/app/utils/routeMetadata.ts:353:export function getRouteMetadata(routeValue: string): RouteMetadata {
+src/app/utils/routeMetadata.ts:354:  const parsedPath = routeValue.startsWith('http')
+src/app/utils/routeMetadata.ts:355:    ? new URL(routeValue).pathname
+src/app/utils/routeMetadata.ts:356:    : routeValue.split('?')[0];
+src/app/utils/routeMetadata.ts:366:    const articleMetadata = route(
+src/app/utils/routeMetadata.ts:381:  const canonicalPath = routeAliases[clean] || (clean ? `/${clean}/` : '/');
+--- fonts/styles ---
+src/styles/fonts.css:4:@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+src/styles/fonts.css:8:  --font-family-primary: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+src/styles/fonts.css:9:  --font-family-mono: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, 'Courier New', monospace;
+src/styles/fonts.css:14:  font-family: var(--font-family-primary);
+src/styles/fonts.css:25:  font-family: var(--font-family-mono);
+src/styles/index.css:1:@import './fonts.css';
+src/styles/index.css:2:@import './tailwind.css';
+src/styles/index.css:3:@import './theme.css';
+src/styles/index.css:4:@import './layout.css';
+src/styles/index.css:5:@import './mobile-fix.css';
+src/styles/index.css:6:@import './phantom-asset-blocker.css';
+src/styles/index.css:7:@import './about-page-sticky.css';
+src/styles/tailwind.css:1:@import 'tailwindcss' source(none);
+src/styles/tailwind.css:4:@import 'tw-animate-css';
+src/app/components/promo/PromoCTA.tsx:75:                  backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='20' viewBox='0 0 280 20'%3E%3Ctext x='0' y='15' fill='%23F54900' font-size='18' font-family='system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif' text-decoration='underline'%3Esales@netgainstechnologies.com%3C/text%3E%3C/svg%3E")`,
+src/app/components/contact/ContactPage.tsx:407:                          backgroundImage: `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='16'%3E%3Ctext x='0' y='12' fill='%234b5563' font-size='14' font-family='system-ui,-apple-system,sans-serif'%3Esales@netgainstechnologies.com%3C/text%3E%3C/svg%3E")`,
+src/app/components/blog/articles/AvoidSpamFiltersEmailMarketing.tsx:11:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/AvoidSpamFiltersEmailMarketing.tsx:18:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/AvoidSpamFiltersEmailMarketing.tsx:28:          font-family: inherit !important;
+src/app/components/blog/articles/AvoidSpamFiltersEmailMarketing.tsx:49:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/FreeESP.tsx:46:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/FreeESP.tsx:50:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FreeESP.tsx:73:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FreeESP.tsx:83:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FreeESP.tsx:92:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FreeESP.tsx:103:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FreeESP.tsx:114:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FreeESP.tsx:125:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/FreeESP.tsx:379://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/FreeESP.tsx:386://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FreeESP.tsx:396://           font-family: inherit !important;
+src/app/components/blog/articles/FreeESP.tsx:417://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/EmailInfrastructureGuide.tsx:66:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/EmailInfrastructureGuide.tsx:73:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailInfrastructureGuide.tsx:83:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailInfrastructureGuide.tsx:104:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/EmailInfrastructureGuide.tsx:679://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/EmailInfrastructureGuide.tsx:686://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailInfrastructureGuide.tsx:696://           font-family: inherit !important;
+src/app/components/blog/articles/EmailInfrastructureGuide.tsx:717://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:67:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:71:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:77:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:87:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:100:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:108:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:133:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:138:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:1244://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:1251://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:1261://           font-family: inherit !important;
+src/app/components/blog/articles/EmailDeliveryStackComparison.tsx:1282://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/BigDataStrategies.tsx:47:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
+src/app/components/blog/articles/BigDataStrategies.tsx:51:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BigDataStrategies.tsx:74:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BigDataStrategies.tsx:84:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BigDataStrategies.tsx:94:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BigDataStrategies.tsx:104:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BigDataStrategies.tsx:114:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BigDataStrategies.tsx:130:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BigDataStrategies.tsx:141:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/BigDataStrategies.tsx:606://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/BigDataStrategies.tsx:613://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BigDataStrategies.tsx:623://           font-family: inherit !important;
+src/app/components/blog/articles/BigDataStrategies.tsx:644://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/UnsubscribeMistakes.tsx:37:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/UnsubscribeMistakes.tsx:44:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/UnsubscribeMistakes.tsx:54:          font-family: inherit !important;
+src/app/components/blog/articles/UnsubscribeMistakes.tsx:75:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/SSLCertificateErrors.tsx:22:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/SSLCertificateErrors.tsx:29:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/SSLCertificateErrors.tsx:46:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/SSLCertificateErrors.tsx:67:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/SSLCertificateErrors.tsx:713://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/SSLCertificateErrors.tsx:720://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/SSLCertificateErrors.tsx:737://           font-family: inherit !important;
+src/app/components/blog/articles/SSLCertificateErrors.tsx:758://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/OfficeConnectUpgrade.tsx:68:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+src/app/components/blog/articles/OfficeConnectUpgrade.tsx:71:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/OfficeConnectUpgrade.tsx:80:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/OfficeConnectUpgrade.tsx:89:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/OfficeConnectUpgrade.tsx:98:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/OfficeConnectUpgrade.tsx:149:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/OfficeConnectUpgrade.tsx:213:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/OfficeConnectUpgrade.tsx:285:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/OfficeConnectUpgrade.tsx:309:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/OfficeConnectUpgrade.tsx:378:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/DeliverabilityBestPractices2013.tsx:37:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/DeliverabilityBestPractices2013.tsx:44:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/DeliverabilityBestPractices2013.tsx:54:          font-family: inherit !important;
+src/app/components/blog/articles/DeliverabilityBestPractices2013.tsx:75:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:137:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:140:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:145:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:154:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:163:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:206:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:262:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:276:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:316:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:355:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/TroveM365EmailArchiving.tsx:450:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailSpamReasons.tsx:47:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
+src/app/components/blog/articles/GmailSpamReasons.tsx:51:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailSpamReasons.tsx:74:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailSpamReasons.tsx:84:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailSpamReasons.tsx:94:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailSpamReasons.tsx:105:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailSpamReasons.tsx:127:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailSpamReasons.tsx:142:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailSpamReasons.tsx:153:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/GmailSpamReasons.tsx:659://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/GmailSpamReasons.tsx:666://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailSpamReasons.tsx:676://           font-family: inherit !important;
+src/app/components/blog/articles/GmailSpamReasons.tsx:697://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/GmailTabsImpact.tsx:57:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
+src/app/components/blog/articles/GmailTabsImpact.tsx:61:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailTabsImpact.tsx:84:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailTabsImpact.tsx:94:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailTabsImpact.tsx:104:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailTabsImpact.tsx:114:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailTabsImpact.tsx:124:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailTabsImpact.tsx:140:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailTabsImpact.tsx:151:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/GmailTabsImpact.tsx:156:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailTabsImpact.tsx:165:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailTabsImpact.tsx:633://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/GmailTabsImpact.tsx:640://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/GmailTabsImpact.tsx:650://           font-family: inherit !important;
+src/app/components/blog/articles/GmailTabsImpact.tsx:671://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:31:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:34:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:39:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:55:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:65:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:76:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:86:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:115:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:695://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:702://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:712://           font-family: inherit !important;
+src/app/components/blog/articles/Microsoft365VsGoogleWorkspace.tsx:733://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/M3CQuantumTransactionalEmail.tsx:48:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+src/app/components/blog/articles/M3CQuantumTransactionalEmail.tsx:51:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/DoubleOptIn.tsx:61:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+src/app/components/blog/articles/DoubleOptIn.tsx:65:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/DoubleOptIn.tsx:72:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/DoubleOptIn.tsx:81:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/DoubleOptIn.tsx:93:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/DoubleOptIn.tsx:101:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/DoubleOptIn.tsx:123:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/DoubleOptIn.tsx:985://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/DoubleOptIn.tsx:992://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/DoubleOptIn.tsx:1002://           font-family: inherit !important;
+src/app/components/blog/articles/DoubleOptIn.tsx:1023://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:50:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:54:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:58:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:74:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:84:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:95:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:105:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:133:          font-family: monospace !important;
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:145:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:866://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:873://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:883://           font-family: inherit !important;
+src/app/components/blog/articles/EmailDeliverabilityBestPractices.tsx:904://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/EmailInfrastructureNotJustServer.tsx:82:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/EmailInfrastructureNotJustServer.tsx:89:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailInfrastructureNotJustServer.tsx:99:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailInfrastructureNotJustServer.tsx:109:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailInfrastructureNotJustServer.tsx:117:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailInfrastructureNotJustServer.tsx:141:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/EmailInfrastructureNotJustServer.tsx:1020://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/EmailInfrastructureNotJustServer.tsx:1027://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/EmailInfrastructureNotJustServer.tsx:1037://           font-family: inherit !important;
+src/app/components/blog/articles/EmailInfrastructureNotJustServer.tsx:1058://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/BuildEmailList.tsx:48:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
+src/app/components/blog/articles/BuildEmailList.tsx:51:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/BuildEmailList.tsx:56:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BuildEmailList.tsx:72:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BuildEmailList.tsx:82:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BuildEmailList.tsx:93:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BuildEmailList.tsx:103:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BuildEmailList.tsx:142:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/BuildEmailList.tsx:961://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/BuildEmailList.tsx:968://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BuildEmailList.tsx:978://           font-family: inherit !important;
+src/app/components/blog/articles/BuildEmailList.tsx:999://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/WarmingEmailList.tsx:47:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
+src/app/components/blog/articles/WarmingEmailList.tsx:51:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WarmingEmailList.tsx:74:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WarmingEmailList.tsx:84:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WarmingEmailList.tsx:94:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WarmingEmailList.tsx:104:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WarmingEmailList.tsx:114:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WarmingEmailList.tsx:136:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WarmingEmailList.tsx:147:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/WarmingEmailList.tsx:765://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/WarmingEmailList.tsx:772://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WarmingEmailList.tsx:782://           font-family: inherit !important;
+src/app/components/blog/articles/WarmingEmailList.tsx:803://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:60:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:64:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:87:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:97:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:107:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:117:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:127:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:167:          font-family: monospace !important;
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:179:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:893://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:900://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:910://           font-family: inherit !important;
+src/app/components/blog/articles/FindOldestGmailEmails.tsx:931://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:59:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:63:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:86:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:96:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:106:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:116:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:126:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:175:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:183:          font-family: monospace !important;
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:996://         @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:1003://           font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:1013://           font-family: inherit !important;
+src/app/components/blog/articles/ExtendOutlookStorage.tsx:1034://           font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/BulkMailBestPractices.tsx:37:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap');
+src/app/components/blog/articles/BulkMailBestPractices.tsx:44:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/BulkMailBestPractices.tsx:54:          font-family: inherit !important;
+src/app/components/blog/articles/BulkMailBestPractices.tsx:75:          font-family: 'Manrope', sans-serif;
+src/app/components/blog/articles/WhySpamFolder.tsx:54:        @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap');
+src/app/components/blog/articles/WhySpamFolder.tsx:58:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WhySpamFolder.tsx:81:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WhySpamFolder.tsx:91:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WhySpamFolder.tsx:101:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WhySpamFolder.tsx:111:          font-family: 'Manrope', sans-serif !important;
+src/app/components/blog/articles/WhySpamFolder.tsx:121:          font-family: 'Manrope', sans-serif !important;
+
+--- stderr ---

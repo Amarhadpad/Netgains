@@ -1,0 +1,767 @@
+status: exited
+stdout file: /figaro/tool-output/bash/7/stdout (156329 bytes)
+stderr file: /figaro/tool-output/bash/7/stderr (0 bytes)
+exit code: 0
+
+OUTPUT TRUNCATED: the head-and-tail previews below are INCOMPLETE; the middle is omitted. Complete output is saved at the stdout/stderr paths above. If your task depends on omitted content, you MUST use `read` on the relevant file and follow its continuation offsets through the required content before generating or changing code. Do not guess or infer omitted content from the preview. Reading with bash again can truncate again.
+
+--- stdout (head + tail; full output in file above) ---
+===== src/app/components/blog/articles/AccessArchivedEmailOutage.tsx
+3:  articleLinkClass,
+4:  articleTableClass,
+10:      <p>
+15:        <a className={articleLinkClass} href="https://www.365fanatic.com/wp-content/uploads/2026/11/postincidentreport-mo1550821.pdf">Microsoft&apos;s incident report</a>{" "}
+16:        · <a className={articleLinkClass} href="https://learn.microsoft.com/en-us/purview/enable-archive-mailboxes">Microsoft&apos;s In-Place Archive documentation</a>
+18:      <p>
+24:        <a className={articleLinkClass} href="/blog/trove-m365-email-archiving/">About Trove.M365 Live Archive</a>
+40:          <li><a className={articleLinkClass} href="#what-is-netgains-trovem365">What is NetGains Trove.M365?</a></li>
+41:          <li><a className={articleLinkClass} href="#what-happened">What happened on November 12–13, 2026</a></li>
+42:          <li><a className={articleLinkClass} href="#live-archive-and-cold-storage">Live Archive and cold storage during an outage</a></li>
+43:          <li><a className={articleLinkClass} href="#how-to-open-trovem365">How to open Trove.M365 when Exchange Online is down</a></li>
+44:          <li><a className={articleLinkClass} href="#archive-options">Online Archive, Microsoft 365 Backup and Trove.M365</a></li>
+45:          <li><a className={articleLinkClass} href="#test-archive-access">How to test archive access before the next outage</a></li>
+46:          <li><a className={articleLinkClass} href="#frequently-asked-questions">Frequently asked questions</a></li>
+52:        <p><strong>NetGains Trove.M365 is an AI-powered live archive for Microsoft 365 email and Teams conversations.</strong> The archive is hosted on NetGains FlexCloud in India. Authorized staff can read and search captured information directly, and IT can use the same archive to manage retention and respond to discovery requests. <a className={articleLinkClass} href="/service/trove-m365/">Explore Trove.M365</a></p>
+55:          <table className={articleTableClass}>
+67:        <p>OneDrive archiving is built in. Confirm file capture availability for your deployment with NetGains. <a className={articleLinkClass} href="/blog/trove-m365-email-archiving/">More about Trove.M365 archiving</a></p>
+72:        <p>Microsoft&apos;s final report says the Exchange Online disruption lasted about a day and affected Outlook across regions, as well as features of Teams and other Microsoft 365 services that depend on Exchange. The impact varied by region, connection method and time. <a className={articleLinkClass} href="https://www.365fanatic.com/wp-content/uploads/2026/11/postincidentreport-mo1550821.pdf">Microsoft&apos;s final post-incident report</a></p>
+73:        <p>The disruption matters even when the message a team needs was sent days earlier. Sales may need to check the terms of a quotation, Finance may need a copy of an invoice, and Procurement may need the vendor&apos;s confirmation on a purchase order. Cisco ThousandEyes observed that some Outlook clients could still display previously downloaded messages. For mail beyond that local cache, staff need another readable copy. <a className={articleLinkClass} href="https://www.thousandeyes.com/blog/microsoft-365-outage-analysis-november-12-2026">Cisco ThousandEyes outage analysis</a></p>
+78:        <p>Many organizations use cold storage to retain large volumes of email over the long term. If the storage tier requires a restore, the time to read a message includes retrieval and the work of making the restored copy usable. Azure Blob Storage says standard-priority archive retrieval can take up to 15 hours for objects under 10 GB. AWS lists typical S3 Glacier Deep Archive retrieval times of within 12 hours for standard requests and within 48 hours for bulk requests. Large restores can take longer. <a className={articleLinkClass} href="https://learn.microsoft.com/en-us/azure/storage/blobs/archive-rehydrate-overview">Azure archive retrieval</a> · <a className={articleLinkClass} href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/restoring-objects-retrieval-options.html">Amazon S3 archive retrieval</a></p>
+79:        <p><strong>The Trove.M365 Live Archive is already a mailbox.</strong> Staff can open previously captured messages and attachments directly using webmail or IMAP, with no Outlook add-in. Microsoft 365 remains the system of record for the primary mailbox, and teams return to their usual inbox when it recovers. <a className={articleLinkClass} href="/blog/trove-m365-email-archiving/">Trove.M365 archiving guide</a></p>
+81:          <table className={articleTableClass}>
+104:        <p>If your mailbox is covered by a Trove.M365 archive policy, open the separate archive in webmail or select your configured Trove IMAP account in Outlook. You can read mail captured before the outage without running a restore.</p>
+107:          <li><strong>Find the message you need.</strong> Browse your existing folder structure or search by sender and date, then narrow by subject. Open the message and check any attachment you need. If the message is missing, ask IT to review the mailbox&apos;s archive policy and last successful capture. <a className={articleLinkClass} href="/blog/trove-m365-email-archiving/">How Trove.M365 live archiving works</a></li>
+110:        <p><strong>For IT teams tracking the outage</strong>, check <strong>Health → Service health</strong> in the Microsoft 365 admin center for Exchange Online updates. Record the incident ID in your team&apos;s incident log. Microsoft&apos;s public status page is also an option if admin center sign-in is affected. <a className={articleLinkClass} href="https://learn.microsoft.com/en-us/microsoft-365/enterprise/view-service-health?view=o365-worldwide">Microsoft 365 Service health guide</a> · <a className={articleLinkClass} href="https://status.cloud.microsoft/">Microsoft service status</a></p>
+111:        <blockquote className="border-l-4 border-[#0061bb] bg-blue-50 p-5"><strong>Other places to look.</strong> An already downloaded message may be available in classic Outlook&apos;s local cache. An <code>.eml</code> export you saved earlier can be opened in an approved email client. <a className={articleLinkClass} href="https://support.microsoft.com/en-us/outlook/turn-on-cached-exchange-mode">Microsoft&apos;s Cached Exchange Mode guide</a> · <a className={articleLinkClass} href="/blog/how-to-open-eml-file/">How to open an EML file</a></blockquote>
+117:          <table className={articleTableClass}>
+126:        <p><a className={articleLinkClass} href="https://learn.microsoft.com/en-us/purview/enable-archive-mailboxes">Microsoft&apos;s archive mailbox guide</a> · <a className={articleLinkClass} href="https://learn.microsoft.com/en-us/microsoft-365/backup/backup-restore-data?view=o365-worldwide">Microsoft 365 Backup restore guide</a> · <a className={articleLinkClass} href="/service/trove-m365/">Trove.M365</a></p>
+127:        <p>Trove captures mail on its configured archive schedule. During an Exchange outage, new messages sent to the regular Microsoft 365 address may be delayed at Microsoft. Once Microsoft delivers them and the archive&apos;s next successful capture runs, eligible messages can appear in Trove. <a className={articleLinkClass} href="https://www.365fanatic.com/wp-content/uploads/2026/11/postincidentreport-mo1550821.pdf">Microsoft&apos;s post-incident report on delayed mail delivery</a></p>
+147:        <blockquote className="border-l-4 border-[#0061bb] bg-blue-50 p-5"><strong>See the Live Archive in action.</strong> Ask NetGains to demonstrate how a user signs in to archive webmail, opens a message and retrieves its attachment while the Microsoft 365 mailbox is unavailable. <a className={articleLinkClass} href="/service/trove-m365/">Explore Trove.M365</a></blockquote>
+153:        <p>Microsoft&apos;s In-Place Archive, also called Online Archive, depends on Exchange Online. When an Exchange Online outage prevents you from connecting to that service, both your primary mailbox and your In-Place Archive can be unavailable. A separately hosted Trove.M365 Live Archive gives you another way to reach previously captured mail. <a className={articleLinkClass} href="https://learn.microsoft.com/en-us/purview/enable-archive-mailboxes">Microsoft&apos;s archive mailbox guide</a></p>
+155:        <p>Yes, when outgoing mail is enabled on the archive mailbox. The reply goes out from its archive address and the sent copy stays in that mailbox. Test the route before an outage so staff know which address recipients will see.</p>
+157:        <p>Microsoft has to deliver the message first. Trove can pick it up on a subsequent successful archive run if the mailbox and item are in scope. After service recovers, check for the messages your team expected to receive.</p>
+159:        <p>Restoring requires an applicable restore point and the services needed to complete the restore. If your goal is to read a specific message immediately, check for an already readable copy in a local cache, an approved archive or an export. <a className={articleLinkClass} href="https://learn.microsoft.com/en-us/microsoft-365/backup/backup-restore-data?view=o365-worldwide">Microsoft 365 Backup restore guide</a></p>
+162:      <p className="border-t border-gray-200 pt-6"><strong>Related reading</strong> · <a className={articleLinkClass} href="/blog/how-to-open-eml-file/">How to Open an EML File With or Without Outlook</a> · <a className={articleLinkClass} href="/blog/extend-outlook-storage-microsoft-365/">How to Extend Outlook Storage in Microsoft 365</a> · <a className={articleLinkClass} href="/blog/trove-m365-email-archiving/">Microsoft 365 Email Archiving</a></p>
+===== src/app/components/blog/articles/ApprovedArticleElements.tsx
+23:    <picture className="my-8 block">
+43:export const articleLinkClass =
+46:export const articleTableClass =
+===== src/app/components/blog/articles/AvoidGmailSpam.tsx
+28:    <BlogLayout
+29:      title="How to avoid Gmail marking your emails spam due to suspicious URLs"
+31:      author="NetGains CEO"
+32:      date="May 28, 2021"
+74:        /* Normal article paragraphs */
+75:        #avoid-gmail-spam-content .article-paragraph {
+94:        #avoid-gmail-spam-content .article-section {
+99:        #avoid-gmail-spam-content .article-section + .article-section {
+235:        <section className="article-section">
+236:          <p className="first-paragraph section-intro">
+240:          <p className="article-paragraph">
+256:                href="#authentication-setup"
+276:                href="#list-quality"
+296:                href="#content-best-practices"
+316:                href="#sender-reputation"
+336:                href="#engagement-strategies"
+356:                href="#monitoring-improvement"
+375:        <section className="article-section" id="authentication-setup">
+380:          <p className="section-intro">
+392:              <p className="article-paragraph">
+403:              <p className="article-paragraph">
+414:              <p className="article-paragraph">
+423:        <section className="article-section" id="list-quality">
+428:          <p className="section-intro">
+440:              <p className="article-paragraph">
+451:              <p className="article-paragraph">
+462:              <p className="article-paragraph">
+471:        <section className="article-section" id="content-best-practices">
+476:          <p className="section-intro">
+488:              <p className="article-paragraph">
+499:              <p className="article-paragraph">
+510:              <p className="article-paragraph">
+519:        <section className="article-section" id="sender-reputation">
+524:          <p className="section-intro">
+536:              <p className="article-paragraph">
+547:              <p className="article-paragraph">
+558:              <p className="article-paragraph">
+567:        <section className="article-section" id="engagement-strategies">
+572:          <p className="section-intro">
+584:              <p className="article-paragraph">
+595:              <p className="article-paragraph">
+606:              <p className="article-paragraph">
+615:        <section className="article-section" id="monitoring-improvement">
+620:          <p className="section-intro">
+632:              <p className="article-paragraph">
+643:              <p className="article-paragraph">
+654:              <p className="article-paragraph">
+663:        <section className="article-section" id="conclusion">
+668:          <p className="article-paragraph">
+669:            By implementing the strategies outlined in this article, you can significantly reduce the risk of your emails being marked as spam by Gmail and other email providers. Focus on authentication setup, list quality, content best practices, sender reputation management, engagement strategies, and continuous improvement to ensure high deliverability rates.
+===== src/app/components/blog/articles/AvoidSpamFilters.tsx
+29:    <BlogLayout
+30:      title="How to Avoid Spam Filters in Email Marketing"
+32:      author="NetGains Team"
+33:      date="March 15, 2024"
+157:          <p className="text-gray-900 leading-relaxed first-paragraph">
+173:                  href="#why-emails-flagged"
+192:                  href="#best-practices"
+211:                  href="#implement-authentication"
+230:                  href="#clean-email-list"
+249:                  href="#craft-content"
+268:                  href="#monitor-reputation"
+287:                  href="#optimize-send-patterns"
+306:                  href="#conclusion"
+331:          <p className="text-gray-900 leading-relaxed mb-5">
+366:          <p className="text-gray-900 leading-relaxed mb-5">
+392:          <p className="text-gray-900 leading-relaxed mb-5">
+411:          <p className="text-gray-900 leading-relaxed mb-6">
+455:          <p className="text-gray-900 leading-relaxed mb-5">
+474:          <p className="text-gray-900 leading-relaxed mb-5">
+493:          <p className="text-gray-900 leading-relaxed mb-5">
+497:          <p className="text-gray-900 leading-relaxed">
+509:          <p className="text-gray-900 leading-relaxed mb-5">
+513:          <p className="text-gray-900 leading-relaxed">
+541://     <BlogLayout
+542://       title="How to Avoid Spam Filters in Email Marketing"
+544://       author="NetGains Team"
+545://       date="March 15, 2024"
+604://           <p className="text-gray-900 font-semibold leading-relaxed first-paragraph">
+616://                 <a 
+617://                   href="#why-emails-flagged" 
+629://                 <a 
+630://                   href="#best-practices" 
+642://                 <a 
+643://                   href="#implement-authentication" 
+655://                 <a 
+656://                   href="#clean-email-list" 
+668://                 <a 
+669://                   href="#craft-content" 
+681://                 <a 
+682://                   href="#monitor-reputation" 
+694://                 <a 
+695://                   href="#optimize-send-patterns" 
+707://                 <a 
+708://                   href="#conclusion" 
+724://           <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+739://           <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+751://           <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+762://           <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+795://           <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+806://           <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+819://           <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+822://           <p className="text-gray-900 font-semibold leading-relaxed">
+829://           <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+832://           <p className="text-gray-900 font-semibold leading-relaxed">
+===== src/app/components/blog/articles/AvoidSpamFiltersEmailMarketing.tsx
+8:    <article className="bg-white">
+56:          <p className="text-lg leading-relaxed mb-4 first-paragraph">
+59:          <p className="text-lg leading-relaxed">
+70:              <a 
+71:                href="#understanding-filters" 
+83:              <a 
+84:                href="#authentication" 
+96:              <a 
+97:                href="#content-practices" 
+109:              <a 
+110:                href="#list-management" 
+122:              <a 
+123:                href="#infrastructure" 
+135:              <a 
+136:                href="#engagement" 
+148:              <a 
+149:                href="#testing" 
+165:          <p className="leading-relaxed mb-4">
+168:          <p className="leading-relaxed mb-4">
+171:          <p className="leading-relaxed mb-4">
+174:          <p className="leading-relaxed">
+182:          <p className="leading-relaxed mb-4">
+186:          <p className="leading-relaxed mb-4">
+190:          <p className="leading-relaxed mb-4">
+194:          <p className="leading-relaxed">
+202:          <p className="leading-relaxed mb-4">
+206:          <p className="leading-relaxed mb-4">
+210:          <p className="leading-relaxed mb-4">
+214:          <p className="leading-relaxed mb-4">
+218:          <p className="leading-relaxed">
+226:          <p className="leading-relaxed mb-4">
+230:          <p className="leading-relaxed mb-4">
+234:          <p className="leading-relaxed mb-4">
+238:          <p className="leading-relaxed mb-4">
+242:          <p className="leading-relaxed">
+250:          <p className="leading-relaxed mb-4">
+254:          <p className="leading-relaxed mb-4">
+258:          <p className="leading-relaxed mb-4">
+262:          <p className="leading-relaxed mb-4">
+266:          <p className="leading-relaxed">
+274:          <p className="leading-relaxed mb-4">
+278:          <p className="leading-relaxed mb-4">
+282:          <p className="leading-relaxed mb-4">
+286:          <p className="leading-relaxed mb-4">
+290:          <p className="leading-relaxed">
+298:          <p className="leading-relaxed mb-4">
+302:          <p className="leading-relaxed mb-4">
+306:          <p className="leading-relaxed mb-4">
+310:          <p className="leading-relaxed mb-4">
+314:          <p className="leading-relaxed">
+322:          <p className="leading-relaxed mb-4">
+325:          <p className="leading-relaxed mb-4">
+328:          <p className="leading-relaxed">
+333:    </article>
+===== src/app/components/blog/articles/BigDataStrategies.tsx
+28:    <BlogLayout
+29:      title="Big Data Strategies for Email Marketing"
+31:      author="NetGains Team"
+32:      date="August 20, 2024"
+169:          <p className="text-gray-900 leading-relaxed mb-6 first-paragraph">
+174:            <p className="text-gray-900 leading-relaxed mb-0">
+193:                href="#data-collection"
+209:                href="#predictive-analytics"
+225:                href="#micro-segmentation"
+241:                href="#dynamic-content"
+257:                href="#optimization"
+273:                href="#implementation"
+298:            <p className="text-gray-900 leading-relaxed mb-6">
+304:              <p className="text-gray-900 leading-relaxed mb-0">
+322:            <p className="text-gray-900 leading-relaxed mb-6">
+332:              <p className="text-gray-900 leading-relaxed mb-0">
+350:            <p className="text-gray-900 leading-relaxed mb-6">
+360:              <p className="text-gray-900 leading-relaxed mb-0">
+366:            <p className="text-gray-900 leading-relaxed mb-6">
+376:              <p className="text-gray-900 leading-relaxed mb-0">
+394:            <p className="text-gray-900 leading-relaxed mb-6">
+404:              <p className="text-gray-900 leading-relaxed mb-0">
+422:            <p className="text-gray-900 leading-relaxed mb-6">
+432:              <p className="text-gray-900 leading-relaxed mb-0">
+438:            <p className="text-gray-900 leading-relaxed mb-6">
+448:              <p className="text-gray-900 leading-relaxed mb-0">
+466:            <p className="text-gray-900 leading-relaxed mb-6">
+476:              <p className="text-gray-900 leading-relaxed mb-0">
+501:                <p className="text-gray-900 leading-relaxed mb-0">
+511:                <p className="text-gray-900 leading-relaxed mb-0">
+521:                <p className="text-gray-900 leading-relaxed mb-0">
+531:                <p className="text-gray-900 leading-relaxed mb-0">
+587://     <BlogLayout
+588://       title="Big Data Strategies for Email Marketing"
+590://       author="NetGains Team"
+591://       date="August 20, 2024"
+651://           <p className="text-gray-900 font-semibold leading-relaxed mb-6 first-paragraph">
+655://             <p className="text-gray-900 font-semibold leading-relaxed">
+667://               <a 
+668://                 href="#data-collection" 
+680://               <a 
+681://                 href="#predictive-analytics" 
+693://               <a 
+694://                 href="#micro-segmentation" 
+706://               <a 
+707://                 href="#dynamic-content" 
+719://               <a 
+720://                 href="#optimization" 
+732://               <a 
+733://                 href="#implementation" 
+753://             <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+758://               <p className="text-gray-900 font-semibold leading-relaxed">
+772://             <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+778://               <p className="text-gray-900 font-semibold leading-relaxed">
+792://             <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+798://               <p className="text-gray-900 font-semibold leading-relaxed">
+803://             <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+809://               <p className="text-gray-900 font-semibold leading-relaxed">
+823://             <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+829://               <p className="text-gray-900 font-semibold leading-relaxed">
+843://             <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+849://               <p className="text-gray-900 font-semibold leading-relaxed">
+854://             <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+860://               <p className="text-gray-900 font-semibold leading-relaxed">
+874://             <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+880://               <p className="text-gray-900 font-semibold leading-relaxed">
+894://                 <p className="text-gray-900 font-semibold leading-relaxed">
+900://                 <p className="text-gray-900 font-semibold leading-relaxed">
+906://                 <p className="text-gray-900 font-semibold leading-relaxed">
+912://                 <p className="text-gray-900 font-semibold leading-relaxed">
+===== src/app/components/blog/articles/BuildEmailList.tsx
+30:    <BlogLayout
+31:      title="How to Build a High-Quality Email List: 15 Proven Strategies"
+33:      author="NetGains Team"
+34:      date="September 10, 2024"
+123:        /* Clean article comparison blocks */
+177:                href="#quality-matters"
+187:                href="#lead-magnets"
+197:                href="#opt-in-forms"
+207:                href="#strategies"
+217:                href="#opt-in-comparison"
+227:                href="#list-health"
+239:          <p className="text-lg text-gray-900 leading-relaxed mb-6 first-paragraph">
+243:          <p className="text-lg text-gray-900 leading-relaxed">
+272:                <p className="text-gray-900 leading-relaxed mb-0">
+292:                <p className="text-gray-900 leading-relaxed mb-0">
+301:            <p className="text-gray-900 leading-relaxed mb-0">
+326:                <p className="text-gray-700 mb-4">
+485:                  <p className="text-sm text-gray-600">
+504:                  <p className="text-xs text-gray-500 text-center">
+650:                    <p className="text-sm text-gray-600">
+686:              <p className="text-gray-700 mb-5">
+694:                  <p className="text-sm text-green-900 mb-2">
+710:                  <p className="text-sm text-red-900 mb-2">
+737:              <p className="text-gray-700 mb-5">
+745:                  <p className="text-sm text-green-900 mb-2">
+759:                  <p className="text-sm text-red-900 mb-2">
+787:                <p className="text-sm text-green-900 mb-0">
+824:                  <p className="text-sm text-gray-700">
+842:                  <p className="text-sm text-gray-700">
+860:                  <p className="text-sm text-gray-700">
+878:                  <p className="text-sm text-gray-700">
+901:            <p className="text-lg text-orange-50 mb-6">
+942://     <BlogLayout
+943://       title="How to Build a High-Quality Email List: 15 Proven Strategies"
+945://       author="NetGains Team"
+946://       date="September 10, 2024"
+1010://               <a 
+1011://                 href="#quality-matters" 
+1019://               <a 
+1020://                 href="#lead-magnets" 
+1028://               <a 
+1029://                 href="#opt-in-forms" 
+1037://               <a 
+1038://                 href="#strategies" 
+1046://               <a 
+1047://                 href="#opt-in-comparison" 
+1055://               <a 
+1056://                 href="#list-health" 
+1067://           <p className="text-lg text-gray-900 font-semibold leading-relaxed mb-6 first-paragraph">
+1070://           <p className="text-lg text-gray-900 font-semibold leading-relaxed">
+1092://                 <p className="text-gray-900 font-s
+
+[truncated: omitted lines 324-1969 (105203 bytes, bytes 25564-130766)]
+
+relaxed mb-4">
+949://                 <p className="font-semibold text-blue-900 mb-2">Typical validation checks include:</p>
+959://           <p className="text-lg leading-relaxed">
+967://           <p className="text-lg leading-relaxed mb-4">
+979://           <p className="text-lg leading-relaxed mb-4">
+987://           <p className="text-lg leading-relaxed">
+995://           <p className="text-lg leading-relaxed mb-4">
+1001://               <p className="text-yellow-900">
+1006://           <p className="text-lg leading-relaxed mb-4">
+1018://           <p className="text-lg leading-relaxed">
+1026://           <p className="text-lg leading-relaxed mb-4">
+1029://           <p className="text-lg leading-relaxed mb-4">
+1043://           <p className="text-lg leading-relaxed mb-4">
+1046://           <p className="text-lg leading-relaxed mb-4">
+1055://           <p className="text-lg leading-relaxed">
+1063://           <p className="text-lg leading-relaxed mb-4">
+1066://           <p className="text-lg leading-relaxed mb-4">
+1070://             <p className="text-red-900 mb-2"><strong>Certificate issued for:</strong> api.company.com</p>
+1071://             <p className="text-red-900"><strong>Request sent to:</strong> internal-api.local</p>
+1073://           <p className="text-lg leading-relaxed">
+1081://           <p className="text-lg leading-relaxed mb-4">
+1088://                 <p className="font-semibold text-green-900 mb-2">Create a reusable validator that:</p>
+1097://           <p className="text-lg leading-relaxed">
+1105://           <p className="text-lg leading-relaxed mb-4">
+1108://           <p className="text-lg leading-relaxed mb-4">
+1118://           <p className="text-lg leading-relaxed">
+1126://           <p className="text-lg leading-relaxed mb-4">
+1134://           <p className="text-lg leading-relaxed">
+1142://           <p className="text-lg leading-relaxed mb-4">
+===== src/app/components/blog/articles/ShunPurchasingList.tsx
+18:    <BlogLayout
+19:      title="Why You Should Shun Purchasing Email Lists"
+21:      author="NetGains Team"
+22:      date="January 22, 2024"
+82:          <p className="text-lg text-gray-900 font-semibold leading-relaxed mb-6 first-paragraph">
+93:              <a 
+94:                href="#quality-concerns" 
+106:              <a 
+107:                href="#legal-risks" 
+119:              <a 
+120:                href="#deliverability-damage" 
+132:              <a 
+133:                href="#roi-impact" 
+145:              <a 
+146:                href="#better-alternatives" 
+162:          <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+170:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+174:                <p className="text-gray-900 font-semibold leading-relaxed">
+179:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+183:              <p className="text-gray-900 font-semibold leading-relaxed">
+191:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+194:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+198:                <p className="text-gray-900 font-semibold leading-relaxed">
+209:          <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+218:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+224:                <p className="text-gray-900 font-semibold leading-relaxed">
+229:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+235:                <p className="text-gray-900 font-semibold leading-relaxed">
+240:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+245:                <p className="text-gray-900 font-semibold leading-relaxed">
+254:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+258:                <p className="text-gray-900 font-semibold leading-relaxed">
+269:          <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+277:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+281:                <p className="text-gray-900 font-semibold leading-relaxed">
+292:          <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+300:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+306:                <p className="text-gray-900 font-semibold leading-relaxed">
+312:                <p className="text-lg text-gray-900 font-semibold leading-relaxed">
+323:          <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+331:              <p className="text-gray-900 font-semibold leading-relaxed mb-3">
+361:            <p className="text-lg text-gray-900 font-semibold leading-relaxed">
+===== src/app/components/blog/articles/TroveM365EmailArchiving.tsx
+51:      className="article-image"
+64:      <p className="image-caption">
+118:    <BlogLayout
+119:      title="Microsoft 365 Email Archiving: Why Modern Businesses Need More Than Storage"
+121:      author="NetGains Team"
+122:      date="September 2, 2026"
+139:        #trove-m365-article {
+144:        #trove-m365-article p {
+153:        #trove-m365-article h2 {
+162:        #trove-m365-article h3 {
+171:        #trove-m365-article .article-section {
+175:        #trove-m365-article .article-section:last-child {
+179:        #trove-m365-article .introduction {
+183:        #trove-m365-article .introduction p:last-child {
+187:        #trove-m365-article .table-of-contents {
+195:        #trove-m365-article .table-of-contents h3 {
+200:        #trove-m365-article .table-of-contents ol {
+205:        #trove-m365-article .table-of-contents li {
+213:        #trove-m365-article .table-of-contents li:last-child {
+217:        #trove-m365-article .table-of-contents a {
+222:        #trove-m365-article .table-of-contents a:hover {
+226:        #trove-m365-article .subsection-group {
+232:        #trove-m365-article .subsection {
+237:        #trove-m365-article .article-image {
+244:        #trove-m365-article .article-image img {
+255:        #trove-m365-article .article-image:hover img {
+259:        #trove-m365-article .image-caption {
+270:        #trove-m365-article ul {
+275:        #trove-m365-article li {
+283:        #trove-m365-article li:last-child {
+287:        #trove-m365-article .article-quote {
+293:        #trove-m365-article .article-quote p {
+299:        #trove-m365-article .article-cta {
+303:        #trove-m365-article .article-cta-buttons {
+310:        #trove-m365-article .article-cta-button {
+329:        #trove-m365-article .article-cta-button:hover {
+334:        #trove-m365-article .article-cta-button.secondary {
+339:        #trove-m365-article .article-cta-button.secondary:hover {
+343:        #trove-m365-article .comparison-table-wrapper {
+351:        #trove-m365-article .comparison-table {
+359:        #trove-m365-article .comparison-table th,
+360:        #trove-m365-article .comparison-table td {
+369:        #trove-m365-article .comparison-table th {
+375:        #trove-m365-article .comparison-table td {
+379:        #trove-m365-article .comparison-table tr:last-child td {
+458:          #trove-m365-article h2 {
+462:          #trove-m365-article h3 {
+466:          #trove-m365-article p,
+467:          #trove-m365-article li {
+471:          #trove-m365-article .article-section {
+475:          #trove-m365-article .article-image {
+479:          #trove-m365-article .image-caption {
+483:          #trove-m365-article .article-cta-button {
+487:          #trove-m365-article .table-of-contents {
+510:      <div id="trove-m365-article">
+517:          <p>
+526:          <p>
+537:          <p>
+567:              <a href="#what-is-email-archiving">
+573:              <a href="#why-m365-archiving">
+579:              <a href="#traditional-archiving">
+585:              <a href="#live-archive">
+591:              <a href="#ai-archiving">
+597:              <a href="#ediscovery">
+603:              <a href="#sentiment">
+609:              <a href="#compliance">
+615:              <a href="#security">
+621:              <a href="#teams-onedrive">
+627:              <a href="#financial-services">
+633:              <a href="#what-makes-trove-different">
+639:              <a href="#best-email-archiving">
+645:              <a href="#faq">
+657:          className="article-section"
+662:          <p>
+670:          <p>
+679:          <p>
+689:          <p>
+702:          className="article-section"
+709:          <p>
+717:          <p>
+725:          <p>
+736:          <p>
+742:          <div className="article-quote">
+743:            <p>
+756:          className="article-section"
+763:          <p>
+771:          <p>
+776:          <p>
+785:          <p>
+794:          <p>
+801:          <p>
+813:          className="article-section"
+818:          <p>
+825:          <p>
+831:          <p>
+842:          <p>
+844:            <a href="/blog/access-archived-email-microsoft-365-outage/">
+850:          <p>
+853:            <a href="/blog/how-to-open-eml-file/">
+858:          <p>
+873:          className="article-section"
+878:          <p>
+882:          <p>
+891:          <p>
+897:          <p>
+902:          <div className="article-quote">
+903:            <p>
+909:          <p>
+916:          <p>
+935:          className="article-section"
+942:          <p>
+949:          <p>
+960:          <p>
+975:          <p>
+987:          className="article-section"
+992:          <p>
+996:          <p>
+1001:          <p>
+1009:          <p>
+1025:          <p>
+===== src/app/components/blog/articles/UnsubscribeMistakes.tsx
+18:    <BlogLayout
+19:      title="Common Unsubscribe Mistakes to Avoid in Email Marketing"
+21:      author="NetGains Team"
+22:      date="December 18, 2023"
+82:          <p className="text-lg text-gray-900 font-semibold leading-relaxed mb-6 first-paragraph">
+87:            <p className="text-lg text-gray-900 font-semibold leading-relaxed">
+92:          <p className="text-gray-900 font-semibold leading-relaxed">
+103:              <a 
+104:                href="#hiding-link" 
+116:              <a 
+117:                href="#complex-process" 
+129:              <a 
+130:                href="#slow-processing" 
+142:              <a 
+143:                href="#login-required" 
+155:              <a 
+156:                href="#best-practices" 
+175:              <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+181:                <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+184:                <p className="text-gray-900 font-semibold leading-relaxed">
+193:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+196:              <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+202:                <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+205:                <p className="text-gray-900 font-semibold leading-relaxed">
+214:              <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+220:                <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+223:                <p className="text-gray-900 font-semibold leading-relaxed">
+232:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+235:              <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+241:                <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+244:                <p className="text-gray-900 font-semibold leading-relaxed">
+253:              <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+281:                <p className="text-gray-900 font-semibold leading-relaxed">Ensure the link is clearly visible and easily accessible</p>
+286:                <p className="text-gray-900 font-semibold leading-relaxed">Keep the process simple and straightforward</p>
+291:                <p className="text-gray-900 font-semibold leading-relaxed">Ensure requests are processed promptly</p>
+296:                <p className="text-gray-900 font-semibold leading-relaxed">Avoid requiring a login for unsubscribe</p>
+301:                <p className="text-gray-900 font-semibold leading-relaxed">Follow best practices to maintain a healthy subscriber list</p>
+311:            <p className="text-lg text-gray-900 font-semibold leading-relaxed">
+===== src/app/components/blog/articles/WarmingEmailList.tsx
+28:    <BlogLayout
+29:      title="How to Warm Up Your Email List for Better Deliverability"
+31:      author="NetGains Team"
+32:      date="November 28, 2023"
+194:            <p className="text-gray-900 leading-relaxed">
+199:          <p className="text-lg text-gray-900 leading-relaxed mb-6">
+204:            <p className="text-lg text-gray-900 leading-relaxed mb-0">
+221:                href="#what-is-warming"
+237:                href="#why-important"
+253:                href="#warming-schedule"
+269:                href="#best-practices"
+285:                href="#common-mistakes"
+307:          <p className="text-gray-900 leading-relaxed mb-6">
+311:          <p className="text-gray-900 leading-relaxed">
+324:          <p className="text-gray-900 leading-relaxed mb-6">
+328:          <p className="text-gray-900 leading-relaxed">
+341:          <p className="text-gray-900 leading-relaxed mb-8">
+354:              <p className="text-gray-900 leading-relaxed mb-4">
+358:              <p className="text-gray-900 leading-relaxed mb-6">
+368:                <p className="text-gray-900 leading-relaxed">
+374:              <p className="text-gray-900 leading-relaxed mb-4">
+378:              <p className="text-gray-900 leading-relaxed mb-4">
+388:                <p className="text-gray-900 leading-relaxed italic">
+394:              <p className="text-gray-900 leading-relaxed">
+410:              <p className="text-gray-900 leading-relaxed mb-6">
+416:                <p className="text-gray-900 leading-relaxed mb-2">
+420:                <p className="text-gray-900 leading-relaxed">
+426:              <p className="text-gray-900 leading-relaxed mb-6">
+434:              <p className="text-gray-900 leading-relaxed mb-4">
+440:                <p className="text-gray-900 leading-relaxed">
+446:              <p className="text-gray-900 leading-relaxed mb-4">
+452:                <p className="text-gray-900 leading-relaxed">
+470:              <p className="text-gray-900 leading-relaxed mb-6">
+500:                <p className="text-gray-900 leading-relaxed">
+518:              <p className="text-gray-900 leading-relaxed mb-6">
+525:                  <p className="text-gray-900 font-semibold mb-0">
+531:                  <p className="text-gray-900 font-semibold mb-0">
+537:                  <p className="text-gray-900 font-semibold mb-0">
+550:                <p className="text-gray-900 leading-relaxed">
+558:                <p className="text-gray-900 leading-relaxed">
+564:              <p className="text-gray-900 leading-relaxed mb-4">
+568:              <p className="text-gray-900 leading-relaxed italic">
+586:                <p className="text-lg text-gray-900 leading-relaxed mb-0">
+592:              <p className="text-gray-900 leading-relaxed mb-4">
+598:                <p className="text-gray-900 leading-relaxed mb-0">
+616:          <p className="text-gray-900 leading-relaxed mb-6">
+653:          <p className="text-gray-900 leading-relaxed mb-6">
+692:            <p className="text-lg text-gray-900 leading-relaxed mb-4">
+696:            <p className="text-lg text-gray-900 leading-relaxed">
+713:            <p className="text-gray-900 leading-relaxed text-lg mb-4">
+717:            <p className="text-gray-900 leading-relaxed">
+746://     <BlogLayout
+747://       title="How to Warm Up Your Email List for Better Deliverability"
+749://       author="NetGains Team"
+750://       date="November 28, 2023"
+825://             <p className="text-gray-900 font-semibold leading-relaxed">
+830://           <p className="text-lg text-gray-900 font-semibold leading-relaxed mb-6">
+835://             <p className="text-lg text-gray-900 font-semibold leading-relaxed">
+847://               <a 
+848://                 href="#what-is-warming" 
+860://               <a 
+861://                 href="#why-important" 
+873://               <a 
+874://                 href="#warming-schedule" 
+886://               <a 
+887://                 href="#best-practices" 
+899://               <a 
+900://                 href="#common-mistakes" 
+916://           <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+919://           <p className="text-gray-900 font-semibold leading-relaxed">
+927://           <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+930://           <p className="text-gray-900 font-semibold leading-relaxed">
+938://           <p className="text-gray-900 font-semibold leading-relaxed mb-8">
+947://               <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+950://               <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+956://                 <p className="text-gray-900 font-semibold leading-relaxed">
+961://               <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+964://               <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+970://                 <p className="text-gray-900 font-semibold leading-relaxed italic">
+975://               <p className="text-gray-900 font-semibold leading-relaxed">
+986://               <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+991://                 <p className="text-gray-900 font-semibold leading-relaxed mb-2">
+994://                 <p className="text-gray-900 font-semibold leading-relaxed">
+999://               <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+1004://               <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+1009://                 <p className="text-gray-900 font-semibold leading-relaxed">
+1014://               <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+1019://                 <p className="text-gray-900 font-semibold leading-relaxed">
+1031://               <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+1052://                 <p className="text-gray-900 font-semibold leading-relaxed">
+1064://               <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+1070://                   <p className="text-gray-900 font-semibold">Reintroduce Yourself</p>
+1073://                   <p className="text-gray-900 font-semibold">Provide Value</p>
+1076://                   <p className="text-gray-900 font-semibold">Get Excited</p>
+1082://                 <p className="text-gray-900 font-semibold leading-relaxed">
+1088://                 <p className="text-gray-900 font-semibold leading-relaxed">
+1093://               <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+1097://               <p className="text-gray-900 font-semibold leading-relaxed italic">
+1109://                 <p className="text-lg text-gray-900 font-semibold leading-relaxed">
+1114://               <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+1119://                 <p className="text-gray-900 font-semibold leading-relaxed text-lg">
+1130://           <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+1156://           <p className="text-gray-900 font-semibold leading-relaxed mb-6">
+1183://             <p className="text-lg text-gray-900 font-semibold leading-relaxed mb-4">
+1186://             <p className="text-lg text-gray-900 font-semibold leading-relaxed">
+1196://             <p className="text-gray-900 font-semibold leading-relaxed text-lg mb-4">
+1199://             <p className="text-gray-900 font-semibold leading-relaxed">
+===== src/app/components/blog/articles/WhySpamFolder.tsx
+35:    <BlogLayout
+36:      title="Why do my emails go to spam folder?"
+38:      author="NetGains Team"
+39:      date="October 30, 2023"
+135:        /* Remove visual heaviness from article containers */
+193:          <p className="text-lg text-gray-900 leading-relaxed mb-6 first-paragraph">
+197:          <p className="text-gray-900 leading-relaxed">
+216:                href="#sender-reputation"
+233:                href="#authentication-problems"
+250:                href="#content-flags"
+267:                href="#engagement-metrics"
+284:                href="#fixing-deliverability"
+316:              <p className="text-gray-900 leading-relaxed mb-0">
+329:              <p className="text-gray-900 leading-relaxed mb-0">
+342:              <p className="text-gray-900 leading-relaxed mb-0">
+346:              <p className="text-gray-900 leading-relaxed supporting-text">
+359:              <p className="text-gray-900 leading-relaxed mb-0">
+372:              <p className="text-gray-900 leading-relaxed mb-0">
+385:              <p className="text-gray-900 leading-relaxed">
+389:              <p className="text-gray-900 leading-relaxed supporting-text">
+402:              <p className="text-gray-900 leading-relaxed mb-0">
+415:              <p className="text-gray-900 leading-relaxed mb-0">
+428:              <p className="text-gray-900 leading-relaxed mb-0">
+441:              <p className="text-gray-900 leading-relaxed mb-0">
+466:              <p className="text-gray-900 leading-relaxed mb-0">
+479:              <p className="text-gray-900 leading-relaxed mb-0">
+492:              <p className="text-gray-900 leading-relaxed mb-0">
+517:              <p className="text-gray-900 leading-relaxed mb-0">
+530:              <p className="text-gray-900 leading-relaxed mb-0">
+543:              <p className="text-gray-900 leading-relaxed mb-0">
+556:              <p className="text-gray-900 leading-relaxed mb-0">
+569:              <p className="text-gray-900 leading-relaxed mb-0">
+594:              <p className="text-gray-900 leading-relaxed mb-0">
+607:              <p className="text-gray-900 leading-relaxed mb-0">
+620:              <p className="text-gray-900 leading-relaxed mb-0">
+633:              <p className="text-gray-900 leading-relaxed mb-0">
+658:              <p className="text-gray-900 leading-relaxed mb-0">
+671:              <p className="text-gray-900 leading-relaxed mb-0">
+684:              <p className="text-gray-900 leading-relaxed mb-0">
+697:              <p className="text-gray-900 leading-relaxed mb-0">
+710:              <p className="text-gray-900 leading-relaxed mb-0">
+765://     <BlogLayout
+766://       title="Why do my emails go to spam folder?"
+768://       author="NetGains Team"
+769://       date="October 30, 2023"
+830://           <p className="text-lg text-gray-900 font-semibold leading-relaxed mb-6">
+835://             <p className="text-gray-900 font-semibold leading-relaxed">
+847://               <a 
+848://                 href="#sender-reputation" 
+860://               <a 
+861://                 href="#authentication-problems" 
+873://               <a 
+874://                 href="#content-flags" 
+886://               <a 
+887://                 href="#engagement-metrics" 
+899://               <a 
+900://                 href="#fixing-deliverability" 
+921://               <p className="text-gray-900 font-semibold leading-relaxed">
+929://               <p className="text-gray-900 font-semibold leading-relaxed">
+937://               <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+941://                 <p className="text-gray-900 font-semibold leading-relaxed">
+950://               <p className="text-gray-900 font-semibold leading-relaxed">
+958://               <p className="text-gray-900 font-semibold leading-relaxed">
+966://               <p className="text-gray-900 font-semibold leading-relaxed mb-4">
+969://               <p className="text-gray-900 font-semibold leading-relaxed">
+977://               <p className="text-gray-900 font-semibold leading-relaxed">
+985://               <p className="text-gray-900 font-semibold leading-relaxed">
+993://               <p className="text-gray-900 font-semibold leading-relaxed">
+1001://               <p className="text-gray-900 font-semibold leading-relaxed">
+1016://               <p className="text-gray-900 font-semibold leading-relaxed">
+1024://               <p className="text-gray-900 font-semibold leading-relaxed">
+1032://               <p className="text-gray-900 font-semibold leading-relaxed">
+1047://               <p className="text-gray-900 font-semibold leading-relaxed">
+1055://               <p className="text-gray-900 font-semibold leading-relaxed">
+1063://               <p className="text-gray-900 font-semibold leading-relaxed">
+1071://               <p className="text-gray-900 font-semibold leading-relaxed">
+1079://               <p className="text-gray-900 font-semibold leading-relaxed">
+1094://               <p className="text-gray-900 font-semibold leading-relaxed">
+1102://               <p className="text-gray-900 font-semibold leading-relaxed">
+1110://               <p className="text-gray-900 font-semibold leading-relaxed">
+1118://               <p className="text-gray-900 font-semibold leading-relaxed">
+1133://               <p className="text-gray-900 font-semibold leading-relaxed">
+1141://               <p className="text-gray-900 font-semibold leading-relaxed">
+1149://               <p className="text-gray-900 font-semibold leading-relaxed">
+1157://               <p className="text-gray-900 font-semibold leading-relaxed">
+1165://               <p className="text-gray-900 font-semibold leading-relaxed">
+
+--- stderr ---
+
+
+Use `read` on the stdout/stderr paths above for the full output.

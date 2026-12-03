@@ -1,0 +1,360 @@
+status: exited
+stdout file: /figaro/tool-output/bash/2/stdout (339177 bytes)
+stderr file: /figaro/tool-output/bash/2/stderr (0 bytes)
+exit code: 0
+
+OUTPUT TRUNCATED: the head-and-tail previews below are INCOMPLETE; the middle is omitted. Complete output is saved at the stdout/stderr paths above. If your task depends on omitted content, you MUST use `read` on the relevant file and follow its continuation offsets through the required content before generating or changing code. Do not guess or infer omitted content from the preview. Reading with bash again can truncate again.
+
+--- stdout (head + tail; full output in file above) ---
+--- source/config analytics identifiers ---
+src/app/App.tsx:437:    return currentPage === 'email-archiving-solution-provider-mumbai-india.html' ||
+src/app/App.tsx:446:           currentPage === 'Services/Managed-Hosting-Services.html' ||
+src/app/App.tsx:470:    return currentPage === 'Services/Email-Marketing-Services.html' ||
+src/app/components/flexcloud/FAQFlexCloud.tsx:100:                    className="mt-4 text-gray-600 leading-relaxed"
+src/app/components/flexcloud/FAQFlexCloud.tsx:120:            className="inline-flex items-center justify-center px-6 sm:px-8 py-3 sm:py-4 rounded-lg bg-indigo-600 text-white font-medium hover:bg-indigo-700 transition-colors duration-150 text-sm sm:text-base min-h-[48px]"
+src/app/components/flexcloud/SecurityComplianceFlexCloud.tsx:82:                <div className="inline-flex items-center justify-center w-14 h-14 bg-indigo-100 rounded-xl mb-4">
+src/app/components/flexcloud/SecurityComplianceFlexCloud.tsx:86:                <p className="text-gray-600 leading-relaxed">{feature.description}</p>
+src/app/components/flexcloud/SecurityComplianceFlexCloud.tsx:97:          className="bg-gradient-to-br from-indigo-50 to-purple-50 border-2 border-indigo-200 rounded-2xl p-8 sm:p-10"
+src/app/components/flexcloud/TechnicalCapabilitiesFlexCloud.tsx:105:                  <div className="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center">
+src/app/components/flexcloud/TechnicalCapabilitiesFlexCloud.tsx:114:                      <div className="w-1.5 h-1.5 bg-indigo-600 rounded-full flex-shrink-0 mt-1.5"></div>
+src/app/components/flexcloud/GetStartedFlexCloud.tsx:69:                <p className="text-white/90 text-sm leading-relaxed">{step.description}</p>
+src/styles/layout.css:89:    padding-bottom: 2rem;
+src/styles/layout.css:95:      padding-bottom: 3rem;
+src/styles/layout.css:102:      padding-bottom: 4rem;
+src/styles/layout.css:108:    padding-bottom: 3rem;
+src/styles/layout.css:114:      padding-bottom: 4rem;
+src/styles/layout.css:121:      padding-bottom: 5rem;
+src/styles/layout.css:127:    padding-bottom: 4rem;
+src/styles/layout.css:133:      padding-bottom: 5rem;
+src/styles/layout.css:140:      padding-bottom: 6rem;
+src/styles/layout.css:289:  .hover-bg-subtle {
+src/styles/layout.css:293:  .hover-bg-subtle:hover {
+src/styles/layout.css:430:  .blog-article-wrapper > div {
+src/styles/layout.css:435:  .blog-article-wrapper article {
+src/styles/layout.css:437:    padding-bottom: 0 !important;
+src/styles/layout.css:441:  .blog-article-wrapper .max-w-\[740px\] {
+src/styles/layout.css:448:  .blog-article-wrapper .fixed {
+src/styles/layout.css:453:  .blog-article-wrapper .prose {
+src/styles/layout.css:463:  /* Reset prose styling for divs that have blog-specific classes */
+src/styles/layout.css:1753:  article.bg-white .bg-gradient-to-br *[class*="absolute"],
+src/styles/layout.css:1754:  article.bg-white .bg-gradient-to-br *[class*="relative"],
+src/styles/layout.css:1755:  article.bg-white .bg-gradient-to-br .absolute,
+src/styles/layout.css:1756:  article.bg-white .bg-gradient-to-br .relative {
+src/styles/layout.css:1760:  article.bg-white .bg-gradient-to-br *[class*="relative"]:not([class*="absolute"]),
+src/styles/layout.css:1761:  article.bg-white .bg-gradient-to-br .relative:not(.absolute),
+src/styles/layout.css:1762:  article.bg-white .bg-gradient-to-br > div {
+src/styles/layout.css:1766:  article.bg-white .bg-gradient-to-br *[class*="transform"],
+src/styles/layout.css:1767:  article.bg-white .bg-gradient-to-br *[class*="translate"],
+src/styles/layout.css:1768:  article.bg-white .bg-gradient-to-br *[class*="-translate"] {
+src/styles/layout.css:1836:  /* These two blog-specific infographic wrappers must be completely isolated from blog article CSS */
+src/styles/layout.css:1854:  .shun-purchasing-infographic-wrapper {
+src/styles/layout.css:1865:  article.bg-white .bg-gradient-to-br .absolute,
+src/styles/layout.css:1866:  article.bg-white .bg-gradient-to-br *[class*="absolute"],
+src/styles/layout.css:1869:  article.bg-white .shun-purchasing-infographic-wrapper .absolute,
+src/styles/layout.css:1870:  article.bg-white .shun-purchasing-infographic-wrapper *[class*="absolute"] {
+src/styles/layout.css:1875:  /* EXCEPTION: Exclude infographic wrappers (.bg-gradient-to-br), infographic-isolation-wrapper, shun-purchasing-infographic-wrapper, and their children */
+src/styles/layout.css:1876:  article.bg-white *:not(.fixed):not([class*="absolute"]):not(.bg-gradient-to-br):not(.bg-gradient-to-br *):not(.infographic-isolation-wrapper):not(.infographic-isolation-wrapper *):not(.shun-purchasing-infographic-wrapper):not(.shun-purchasing-infographic-wrapper *) {
+src/styles/layout.css:1960:    padding-bottom: 2rem !important;
+src/styles/layout.css:1998:  .ng-blog-body-isolated [class*="bg-emerald"] [class*="rounded"],
+src/styles/layout.css:2005:  .ng-blog-body-isolated .bg-gradient-to-br:not([class*="infographic"]),
+src/styles/layout.css:2006:  .ng-blog-body-isolated .bg-gradient-to-r:not([class*="infographic"]),
+src/styles/layout.css:2007:  .ng-blog-body-isolated .bg-gradient-to-l:not([class*="infographic"]) {
+src/styles/layout.css:2052:  .ng-blog-no-grey-bg *[class*="bg-neutral"],
+src/styles/layout.css:2056:  .ng-blog-no-grey-bg .bg-neutral-50 {
+src/app/components/flexcloud/ProblemSectionFlexCloud.tsx:76:                <p className="text-sm text-gray-600 leading-relaxed">{challenge.description}</p>
+src/app/components/dnssync/HeroDNSSync.tsx:12:    <section className="relative overflow-hidden bg-gradient-to-br from-cyan-50 via-blue-50 to-indigo-50 pt-8 sm:pt-10 lg:pt-12 pb-12 sm:pb-16 lg:pb-20">
+src/app/components/dnssync/HeroDNSSync.tsx:32:            <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed">
+src/app/components/dnssync/HeroDNSSync.tsx:47:              <Badge variant="secondary" className="px-3 py-1 bg-indigo-100 text-indigo-700 border-indigo-200">
+src/app/components/dnssync/HeroDNSSync.tsx:85:                    <div className="absolute inset-0 bg-gradient-to-br from-cyan-400 to-blue-500 rounded-xl sm:rounded-2xl blur-xl opacity-30"></div>
+src/app/components/dnssync/HeroDNSSync.tsx:86:                    <div className="relative bg-gradient-to-br from-cyan-500 to-blue-600 rounded-xl sm:rounded-2xl p-4 sm:p-6 shadow-lg">
+src/app/components/dnssync/HeroDNSSync.tsx:96:                  <div className="absolute top-1/2 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-cyan-300 to-transparent"></div>
+src/app/components/dnssync/HeroDNSSync.tsx:102:                  <div className="bg-gradient-to-br from-orange-50 to-orange-100 rounded-lg sm:rounded-xl p-3 sm:p-4 border-2 border-orange-200 text-center">
+src/app/components/dnssync/HeroDNSSync.tsx:111:                  <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-lg sm:rounded-xl p-3 sm:p-4 border-2 border-blue-200 text-center">
+src/app/components/dnssync/HeroDNSSync.tsx:120:                  <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-lg sm:rounded-xl p-3 sm:p-4 border-2 border-green-200 text-center">
+src/app/components/dnssync/HeroDNSSync.tsx:129:                  <div className="bg-gradient-to-br from-indigo-50 to-indigo-100 rounded-lg sm:rounded-xl p-3 sm:p-4 border-2 border-indigo-200 text-center">
+src/app/components/flexcloud/PricingFlexCloud.tsx:78:          <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/flexcloud/PricingFlexCloud.tsx:112:                <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
+src/app/components/flexcloud/PricingFlexCloud.tsx:151:          <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+src/app/components/flexcloud/CustomerSuccessFlexCloud.tsx:79:              <div className="w-10 h-10 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+src/app/components/flexcloud/CustomerSuccessFlexCloud.tsx:89:              <p className="text-gray-700 mb-6 leading-relaxed italic">
+src/app/components/dnssync/Stats.tsx:36:    <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-white to-cyan-50">
+src/app/components/dnssync/Stats.tsx:48:                  <div className={`w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 bg-gradient-to-br ${stat.color} rounded-xl flex items-center justify-center mx-auto mb-3 sm:mb-4 group-hover:scale-110 transition-transform duration-150 shadow-lg`}>
+src/app/components/dnssync/Stats.tsx:60:                  <div className="text-xs sm:text-sm text-gray-600 leading-relaxed">
+src/app/components/flexcloud/SolutionOverviewFlexCloud.tsx:79:                <div className="w-14 h-14 bg-indigo-600 rounded-xl flex items-center justify-center mb-4">
+src/app/components/flexcloud/SolutionOverviewFlexCloud.tsx:83:                <p className="text-gray-600 leading-relaxed">{pillar.description}</p>
+src/app/components/flexcloud/CoreFeaturesFlexCloud.tsx:108:          <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/flexcloud/CoreFeaturesFlexCloud.tsx:128:                  <div className="w-10 h-10 sm:w-12 sm:h-12 bg-indigo-100 rounded-lg flex items-center justify-center flex-shrink-0">
+src/app/components/flexcloud/CoreFeaturesFlexCloud.tsx:136:                <p className="text-xs sm:text-sm md:text-base text-gray-600 leading-relaxed mb-3 sm:mb-4">
+src/app/components/flexcloud/CoreFeaturesFlexCloud.tsx:143:                      <div className="w-1.5 h-1.5 bg-indigo-600 rounded-full flex-shrink-0"></div>
+src/app/pages/DebugPartnerPage.tsx:146:              className="px-6 py-3 bg-purple-600 text-white rounded-lg hover:bg-purple-700 font-semibold transition-colors"
+src/app/pages/DebugPartnerPage.tsx:191:                          'bg-yellow-100 text-yellow-800'
+src/app/components/dnssync/Pricing.tsx:105:    <section id="pricing" className="py-12 sm:py-16 lg:py-20 bg-gradient-to-br from-gray-50 via-blue-50 to-indigo-50">
+src/app/components/dnssync/Pricing.tsx:117:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/dnssync/Pricing.tsx:137:                    <div className="absolute top-0 left-0 right-0 bg-gradient-to-r from-blue-600 to-indigo-600 text-white text-center py-1.5 sm:py-2 text-xs sm:text-sm font-medium">
+src/app/components/dnssync/Pricing.tsx:145:                      <div className={`w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br ${plan.color} rounded-xl flex items-center justify-center mb-3 sm:mb-4`}>
+src/app/components/dnssync/Pricing.tsx:149:                      <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{plan.description}</p>
+src/app/components/dnssync/Pricing.tsx:166:                          ? 'bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white' 
+src/app/components/dnssync/Pricing.tsx:190:          <div className="bg-gradient-to-br from-gray-900 to-indigo-900 rounded-2xl p-6 sm:p-8 md:p-10 lg:p-12 text-white text-center">
+src/app/components/dnssync/Pricing.tsx:192:            <p className="text-base sm:text-lg md:text-xl text-gray-300 mb-5 sm:mb-6 max-w-3xl mx-auto leading-relaxed">
+src/app/components/flexcloud/ExecutiveSummaryFlexCloud.tsx:40:          <div className="bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-200 rounded-2xl p-6 sm:p-8">
+src/app/components/flexcloud/ExecutiveSummaryFlexCloud.tsx:42:              <p className="text-gray-700 leading-relaxed mb-4">
+src/app/components/flexcloud/ExecutiveSummaryFlexCloud.tsx:46:              <p className="text-gray-700 leading-relaxed mb-4">
+src/app/components/flexcloud/ExecutiveSummaryFlexCloud.tsx:50:              <p className="text-gray-700 leading-relaxed mb-4">
+src/app/components/flexcloud/ExecutiveSummaryFlexCloud.tsx:54:              <p className="text-gray-700 leading-relaxed">
+src/app/components/flexcloud/ExecutiveSummaryFlexCloud.tsx:82:                  <div className="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+src/app/components/flexcloud/ExecutiveSummaryFlexCloud.tsx:86:                  <p className="text-sm text-gray-600 leading-relaxed">{item.description}</p>
+src/app/components/flexcloud/PlatformServices.tsx:61:          <div className="inline-block bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full mb-4 font-semibold">
+src/app/components/flexcloud/PlatformServices.tsx:95:                <p className="text-sm text-gray-600 mb-4 leading-relaxed">
+src/app/components/dnssync/Testimonials.tsx:40:    <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-white via-gray-50 to-white">
+src/app/components/dnssync/Testimonials.tsx:52:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/dnssync/Testimonials.tsx:72:                <blockquote className="text-gray-700 mb-5 sm:mb-6 text-sm sm:text-base md:text-lg leading-relaxed">
+src/app/components/dnssync/Testimonials.tsx:78:                  <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-cyan-500 to-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
+src/app/components/dnssync/Testimonials.tsx:93:          <div className="mt-10 sm:mt-12 lg:mt-16 bg-gradient-to-br from-cyan-50 to-blue-50 rounded-2xl p-6 sm:p-8 md:p-10 lg:p-12 border-2 border-cyan-100">
+src/app/components/flexcloud/HeroFlexCloud.tsx:33:              <p className="text-base sm:text-lg md:text-xl text-gray-600 mb-6 sm:mb-8 leading-relaxed">
+src/app/components/dlp/CTA.tsx:16:          <p className="text-base sm:text-lg md:text-xl mb-6 sm:mb-8 text-gray-700 leading-relaxed">
+src/app/components/dlp/CTA.tsx:39:          <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#97;&#108;&#101;&#115;&#64;&#110;&#101;&#116;&#103;&#97;&#105;&#110;&#115;&#116;&#101;&#99;&#104;&#110;&#111;&#108;&#111;&#103;&#105;&#101;&#115;&#46;&#99;&#111;&#109;" className="text-gray-700 text-sm sm:text-base leading-relaxed block">
+src/app/components/dnssync/Problem.tsx:36:    <section className="py-16 bg-gradient-to-b from-white via-gray-50 to-white">
+src/app/components/dnssync/Problem.tsx:64:                    <div className={`w-14 h-14 bg-gradient-to-br ${problem.color} rounded-xl flex items-center justify-center flex-shrink-0 shadow-lg`}>
+src/app/components/dnssync/Problem.tsx:83:          <div className="bg-gradient-to-br from-cyan-600 via-blue-600 to-indigo-600 rounded-2xl p-8 md:p-12 text-white text-center">
+src/app/components/flexcloud/UseCasesFlexCloud.tsx:94:                  <div className="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center">
+src/app/components/flexcloud/UseCasesFlexCloud.tsx:103:                <p className="text-sm text-gray-600 mb-4 leading-relaxed">{useCase.description}</p>
+src/app/pages/ResellerPartnerPage.tsx:162:          <section className="relative bg-gradient-to-br from-gray-50 via-white to-gray-50 py-16 sm:py-20 lg:py-24 px-4 overflow-hidden">
+src/app/pages/ResellerPartnerPage.tsx:186:                  <p className="text-lg sm:text-xl text-gray-600 mb-8 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:231:                  <div className="relative bg-gradient-to-br from-white to-gray-50 rounded-2xl p-8 shadow-2xl border border-gray-200">
+src/app/pages/ResellerPartnerPage.tsx:233:                    <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#0061bb] via-[#4d90cf] to-[#cf8c4d] rounded-t-2xl"></div>
+src/app/pages/ResellerPartnerPage.tsx:319:                  <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:338:                  <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:357:                  <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:376:                  <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:395:                  <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:414:                  <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:442:                <div className="hidden md:block absolute top-16 left-1/6 right-1/6 h-0.5 bg-gradient-to-r from-[#0061bb] via-[#66a0d6] to-[#cf8c4d]" style={{ top: '64px' }}></div>
+src/app/pages/ResellerPartnerPage.tsx:453:                    <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#0061bb] to-[#4d90cf] flex items-center justify-center mb-6 mx-auto shadow-lg">
+src/app/pages/ResellerPartnerPage.tsx:459:                    <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:474:                    <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#66a0d6] to-[#80b0dd] flex items-center justify-center mb-6 mx-auto shadow-lg">
+src/app/pages/ResellerPartnerPage.tsx:480:                    <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:495:                    <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#cf8c4d] to-[#d69c66] flex items-center justify-center mb-6 mx-auto shadow-lg">
+src/app/pages/ResellerPartnerPage.tsx:501:                    <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:521:                  <div className="bg-gradient-to-br from-white to-gray-50 rounded-2xl p-8 sm:p-10 border-2 border-gray-200 shadow-xl">
+src/app/pages/ResellerPartnerPage.tsx:523:                    <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-[#0061bb] via-[#4d90cf] to-[#cf8c4d] rounded-t-2xl"></div>
+src/app/pages/ResellerPartnerPage.tsx:660:          <section className="bg-gradient-to-br from-gray-50 to-white py-16 sm:py-20 px-4 border-y border-gray-200">
+src/app/pages/ResellerPartnerPage.tsx:734:                    <div className="w-16 h-16 rounded-full bg-gradient-to-br from-[#0061bb] to-[#4d90cf] flex items-center justify-center text-white text-2xl font-bold flex-shrink-0">
+src/app/pages/ResellerPartnerPage.tsx:749:                  <p className="text-gray-700 text-lg leading-relaxed italic">
+src/app/pages/ResellerPartnerPage.tsx:782:                  className="bg-gradient-to-br from-white to-gray-50 rounded-2xl p-8 border-2 border-gray-200 hover:border-[#0061bb] hover:shadow-xl transition-all duration-300"
+src/app/pages/ResellerPartnerPage.tsx:790:                  <p className="text-gray-600 leading-relaxed mb-6">
+src/app/pages/ResellerPartnerPage.tsx:815:                  className="bg-gradient-to-br from-white to-gray-50 rounded-2xl p-8 border-2 border-gray-200 hover:border-[#66a0d6] hover:shadow-xl transition-all duration-300"
+src/app/pages/ResellerPartnerPage.tsx:823:                  <p className="text-gray-600 leading-relaxed mb-6">
+src/app/pages/ResellerPartnerPage.tsx:848:                  className="bg-gradient-to-br from-white to-gray-50 rounded-2xl p-8 border-2 border-gray-200 hover:border-[#cf8c4d] hover:shadow-xl transition-all duration-300"
+src/app/pages/ResellerPartnerPage.tsx:856:                  <p className="text-gray-600 leading-relaxed mb-6">
+src/app/pages/ResellerPartnerPage.tsx:911:                      <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:932:                      <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:953:                      <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:974:                      <p className="text-gray-600 leading-relaxed">
+src/app/pages/ResellerPartnerPage.tsx:1007:                className="bg-gradient-to-br from-white to-gray-50 rounded-2xl p-8 sm:p-10 border-2 border-gray-200 shadow-xl"
+src/app/pages/ResellerPartnerPage.tsx:1210:          <section className="relative bg-gradient-to-br from-[#0061bb] to-[#4d90cf] py-16 sm:py-20 px-4 overflow-hidden">
+src/app/pages/ResellerPartnerPage.tsx:1227:              <p className="text-lg sm:text-xl text-white/90 mb-10 leading-relaxed max-w-2xl mx-auto">
+src/app/pages/ResellerPartnerPage.tsx:1241:                  className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-transparent text-white font-semibold rounded-lg border-2 border-white hover:bg-white/10 transition-all duration-200"
+src/app/components/dnssync/Features.tsx:56:    <section id="features" className="py-12 sm:py-16 lg:py-20 bg-gradient-to-br from-gray-50 via-blue-50 to-cyan-50">
+src/app/components/dnssync/Features.tsx:68:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/dnssync/Features.tsx:94:                    <div className={`w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br ${gradientColors[index]} rounded-xl flex items-center justify-center flex-shrink-0 shadow-lg group-hover:scale-110 transition-transform duration-150`}>
+src/app/components/dnssync/Features.tsx:104:                  <p className="text-sm sm:text-base text-gray-600 mb-3 sm:mb-4 leading-relaxed">{feature.description}</p>
+src/app/components/dlp/Stats.tsx:28:              <div className="text-sm sm:text-base text-gray-700 leading-relaxed">{stat.label}</div>
+src/app/components/flexcloud/DeploymentOptionsFlexCloud.tsx:83:                <p className="text-gray-600 mb-6 leading-relaxed">{option.description}</p>
+src/app/components/dnssync/AdvancedCapabilities.tsx:80:                        <div className="w-1.5 h-1.5 bg-indigo-600 rounded-full mt-2 flex-shrink-0"></div>
+src/app/components/dlp/HeroDLP.tsx:30:            <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed">
+src/app/pages/NotFoundPage.tsx:11:    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center px-4">
+src/app/components/dlp/Integrations.tsx:19:            <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed">
+src/app/components/dlp/Integrations.tsx:34:            <p className="text-base sm:text-lg md:text-xl text-gray-900 leading-relaxed">
+src/app/components/dnssync/TestimonialsInteractive.tsx:80:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/dnssync/TestimonialsInteractive.tsx:124:                  <blockquote className="text-gray-700 mb-6 sm:mb-8 text-base sm:text-lg md:text-xl lg:text-2xl leading-relaxed relative z-10">
+src/app/components/dnssync/TestimonialsInteractive.tsx:207:                <blockquote className="text-gray-700 mb-4 text-xs sm:text-sm leading-relaxed line-clamp-3">
+src/app/components/dlp/DLPModule.tsx:50:    <section className="py-8 bg-gradient-to-b from-purple-50 to-white">
+src/app/components/dlp/DLPModule.tsx:54:            <div className="inline-flex items-center gap-2 bg-purple-100 text-purple-700 px-4 py-2 rounded-full mb-6">
+src/app/components/dlp/DLPModule.tsx:74:                    <div className="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center">
+src/app/components/dlp/DLPModule.tsx:96:                <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4 mx-auto">
+src/app/components/dlp/DLPModule.tsx:108:                <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4 mx-auto">
+src/app/components/dlp/DLPModule.tsx:120:                <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4 mx-auto">
+src/app/components/dlp/DLPModule.tsx:132:          <div className="bg-gradient-to-r from-purple-600 to-purple-700 rounded-2xl p-8 text-white text-center">
+src/app/components/dlp/DLPModule.tsx:140:            <Button size="lg" className="bg-white text-purple-600 hover:bg-purple-50">
+src/app/components/promo/PromoHero.tsx:6:    <section className="relative bg-gradient-to-b from-gray-50 to-white pt-12 pb-24 overflow-hidden">
+src/app/components/promo/PromoHero.tsx:10:          <div className="inline-flex items-center gap-2 px-4 py-2 bg-orange-100 border border-orange-200 rounded-full mb-8">
+src/app/components/promo/PromoHero.tsx:29:            <Button size="lg" className="bg-orange-500 hover:bg-orange-600 text-lg px-8">
+src/app/components/promo/PromoHero.tsx:36:              className="border-2 border-orange-500 text-orange-600 hover:bg-orange-50 hover:text-orange-700 text-lg px-8"
+src/app/components/promo/PromoHero.tsx:46:              <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mb-4 mx-auto">
+src/app/components/promo/PromoHero.tsx:54:              <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mb-4 mx-auto">
+src/app/components/promo/PromoHero.tsx:62:              <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mb-4 mx-auto">
+src/app/components/promo/PromoHero.tsx:70:              <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mb-4 mx-auto">
+src/app/components/dnssync/PricingInteractive.tsx:304:                className="border-2 border-white bg-transparent text-white hover:bg-white/10 shadow-lg"
+src/app/components/dlp/Testimonials.tsx:6:    <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50">
+src/app/components/dlp/Testimonials.tsx:19:              <p className="text-lg sm:text-xl md:text-2xl text-gray-900 mb-6 sm:mb-8 leading-relaxed">
+src/app/components/promo/PromoCTA.tsx:15:          <div clas
+
+[truncated: omitted lines 182-2063 (288051 bytes, bytes 25564-313614)]
+
+/CareersCTA.tsx:13:    <section className="py-8 bg-orange-600" data-careers-cta>
+src/app/components/landing/FloatingQuickFinder.tsx:63:            <div className="bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-4 py-3 flex items-center justify-between">
+src/app/components/landing/FloatingQuickFinder.tsx:83:                className="w-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-4 py-2.5 rounded-xl font-semibold shadow-lg hover:shadow-xl transition-all flex items-center justify-center gap-2"
+src/app/components/landing/LandingTrustCompliance.tsx:87:            <p className="text-base sm:text-lg md:text-xl text-[#4A4A4A] max-w-3xl mx-auto leading-relaxed">
+src/app/components/landing/LandingTrustCompliance.tsx:94:            <p className="text-[#4A4A4A] max-w-6xl mx-auto leading-relaxed text-[20px]">
+src/app/components/careers/ApplyNowModal.tsx:248:                  className="flex items-center gap-2 px-4 py-2 bg-orange-50 border border-orange-200 text-orange-700 rounded-md cursor-pointer hover:bg-orange-100 transition-colors"
+src/app/components/careers/ApplyNowModal.tsx:291:                className="flex-1 bg-orange-600 hover:bg-orange-700 text-white"
+src/app/components/careers/ApplyNowModal.tsx:302:                className="border-orange-600 text-orange-600 hover:bg-orange-50"
+src/app/components/m3c/HeroSection.tsx:12:    <section className="relative bg-gradient-to-br from-orange-50 via-amber-50 to-orange-100/30 py-16">
+src/app/components/m3c/HeroSection.tsx:23:                <Badge className="bg-emerald-100 text-emerald-700 border-emerald-200 hover:bg-emerald-100 px-3 py-1.5">
+src/app/components/m3c/HeroSection.tsx:35:              <p className="text-lg md:text-xl text-gray-600 mb-8 max-w-3xl leading-relaxed">
+src/app/components/m3c/HeroSection.tsx:40:                <Button size="lg" className="bg-orange-600 hover:bg-orange-700 text-white px-6 py-3 h-auto" onClick={() => onNavigate?.("contact?service=m3c")}>
+src/app/components/contact/ContactPage.tsx:376:      <div className="min-h-screen bg-gradient-to-br from-blue-50 via-indigo-50 to-purple-50 pt-16 sm:pt-20 md:pt-24 pb-12 sm:pb-16 md:pb-20">
+src/app/components/ui/popover.tsx:33:          "bg-popover text-popover-foreground data-[state=open]:animate-in data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=open]:fade-in-0 data-[state=closed]:zoom-out-95 data-[state=open]:zoom-in-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2 z-50 w-72 origin-(--radix-popover-content-transform-origin) rounded-md border p-4 shadow-md outline-hidden",
+src/app/components/m3c/FinalCTASection.tsx:21:          <p className="text-base sm:text-lg md:text-xl mb-6 sm:mb-8 text-gray-700 leading-relaxed">
+src/app/components/ui/input-otp.tsx:54:        "data-[active=true]:border-ring data-[active=true]:ring-ring/50 data-[active=true]:aria-invalid:ring-destructive/20 dark:data-[active=true]:aria-invalid:ring-destructive/40 aria-invalid:border-destructive data-[active=true]:aria-invalid:border-destructive dark:bg-input/30 border-input relative flex h-9 w-9 items-center justify-center border-y border-r text-sm bg-input-background transition-all outline-none first:rounded-l-md first:border-l last:rounded-r-md data-[active=true]:z-10 data-[active=true]:ring-[3px]",
+src/app/components/ui/input-otp.tsx:62:          <div className="animate-caret-blink bg-foreground h-4 w-px duration-1000" />
+src/app/components/m3c/M3CProblems.tsx:29:    <section className="py-20 bg-gradient-to-b from-white to-orange-50">
+src/app/components/m3c/M3CProblems.tsx:49:                        <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center">
+src/app/components/m3c/M3CIntegrations.tsx:20:    <section id="integrations" className="py-12 sm:py-16 lg:py-20 bg-orange-50">
+src/app/components/m3c/M3CIntegrations.tsx:27:            <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed">
+src/app/components/m3c/M3CIntegrations.tsx:41:          <div className="bg-orange-50 border-2 border-orange-200 rounded-xl p-6 sm:p-8 text-center">
+src/app/components/m3c/M3CIntegrations.tsx:42:            <p className="text-base sm:text-lg md:text-xl text-gray-900 leading-relaxed">
+src/app/components/m3c/TestimonialsSection.tsx:34:            <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed">
+src/app/components/m3c/TestimonialsSection.tsx:48:                  <p className="text-gray-700 mb-5 sm:mb-6 italic text-sm sm:text-base leading-relaxed">"{testimonial.quote}"</p>
+src/app/components/pricing/MIGRATION_GUIDE.md:128:    <div className="pricing-section">
+src/app/components/pricing/MIGRATION_GUIDE.md:182:    <div className="pricing-section">
+src/app/components/shared/FAQ.tsx:44:            <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed max-w-2xl mx-auto">
+src/app/components/shared/FAQ.tsx:77:                    className="px-4 sm:px-6 pb-4 sm:pb-5 text-sm sm:text-base text-gray-600 leading-relaxed border-t border-gray-100 pt-3 sm:pt-4"
+src/app/components/shared/FeatureCard.tsx:34:      <p className="text-gray-700 leading-relaxed text-xs sm:text-sm">
+src/app/components/shared/StatCard.tsx:19:      <div className="text-gray-700 font-medium text-xs sm:text-sm md:text-base leading-relaxed">
+src/app/components/googleworkspace/GoogleWorkspaceStatsInteractive.tsx:39:    <section className="py-12 bg-gradient-to-b from-white via-gray-50 to-white border-y border-gray-200">
+src/app/components/googleworkspace/GoogleWorkspaceStatsInteractive.tsx:119:      <div className="text-gray-600 text-xs sm:text-sm px-2 leading-relaxed">
+src/app/components/shared/AboutService.tsx:30:    <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-gray-50 to-white relative overflow-hidden">
+src/app/components/shared/AboutService.tsx:82:                    <p className="text-base sm:text-lg text-gray-700 leading-relaxed flex-1 pt-1.5 text-left">
+src/app/components/shared/Header.tsx:575:                                        <p className="text-sm text-[#7A7A7A] leading-relaxed mb-4 min-h-[40px]">
+src/app/components/shared/Header.tsx:621:                                        <p className="text-sm text-[#7A7A7A] leading-relaxed mb-4 min-h-[40px]">
+src/app/components/shared/Header.tsx:665:                                        <p className="text-sm text-[#7A7A7A] leading-relaxed mb-4 min-h-[40px]">
+src/app/components/shared/Header.tsx:709:                                        <p className="text-sm text-[#7A7A7A] leading-relaxed mb-4 min-h-[40px]">
+src/app/components/shared/Header.tsx:753:                                        <p className="text-sm text-[#7A7A7A] leading-relaxed mb-4 min-h-[40px]">
+src/app/components/shared/Header.tsx:797:                                        <p className="text-sm text-[#7A7A7A] leading-relaxed mb-4 min-h-[40px]">
+src/app/components/shared/Header.tsx:858:                      <div className="w-11 h-11 bg-indigo-50 rounded-lg flex items-center justify-center flex-shrink-0 mt-0.5">
+src/app/components/shared/Header.tsx:1154:                    <div className="w-10 h-10 bg-indigo-50 rounded-lg flex items-center justify-center">
+src/app/components/shared/Header.tsx:1181:                  <div className="w-10 h-10 bg-orange-50 rounded-lg flex items-center justify-center">
+src/app/components/shared/SectionHeader.tsx:43:        <p className={`text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl ${margins} leading-relaxed`}>
+src/app/components/shared/ContactButton.tsx:31:    secondary: "bg-orange-600 hover:bg-orange-700 text-white",
+src/app/components/googleworkspace/GoogleWorkspaceFeatures.tsx:55:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/googleworkspace/GoogleWorkspaceFeatures.tsx:67:                <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-blue-100 to-green-100 rounded-lg flex items-center justify-center mb-3 sm:mb-4">
+src/app/components/googleworkspace/GoogleWorkspaceFeatures.tsx:71:                <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{feature.description}</p>
+src/app/components/shared/FeatureCardWithList.tsx:39:      <p className="text-sm sm:text-base text-gray-600 leading-relaxed mb-3 sm:mb-4">
+src/app/components/googleworkspace/GoogleWorkspaceStats.tsx:16:                <div className="text-3xl sm:text-4xl md:text-5xl mb-2 bg-gradient-to-r from-blue-600 via-green-600 to-yellow-600 bg-clip-text text-transparent font-bold leading-tight">{stat.value}</div>
+src/app/components/googleworkspace/GoogleWorkspaceStats.tsx:17:                <div className="text-sm sm:text-base text-gray-600 leading-relaxed">{stat.label}</div>
+src/app/components/shared/TestimonialCard.tsx:25:      className="border-2 rounded-2xl bg-gradient-to-br from-white to-gray-50 shadow-lg hover:shadow-xl transition-all duration-150 p-5 sm:p-6 md:p-8"
+src/app/components/shared/TestimonialCard.tsx:35:      <p className="text-base sm:text-lg md:text-xl text-gray-900 mb-5 sm:mb-6 leading-relaxed font-medium">
+src/app/components/shared/Button.tsx:35:        return "bg-transparent text-gray-900 font-medium border-2 hover:bg-gray-50";
+src/app/components/shared/Button.tsx:37:        return "bg-transparent text-gray-700 hover:bg-gray-100";
+src/app/components/shared/PricingCard.tsx:43:        <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+src/app/components/shared/PricingCard.tsx:80:            <span className="text-sm sm:text-base text-gray-700 leading-relaxed">
+src/app/components/googleworkspace/GoogleWorkspaceWhyNetgains.tsx:46:    <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-white via-blue-50/20 to-white relative overflow-hidden">
+src/app/components/shared/Footer.tsx:148:            <p className={`${textClass} max-w-md mb-6 leading-relaxed`}>
+src/app/components/googleworkspace/GoogleWorkspacePricing.tsx:86:            <Badge className="bg-gradient-to-r from-blue-100 to-green-100 text-green-700 border-green-200 hover:bg-gradient-to-r hover:from-blue-100 hover:to-green-100 mb-3 sm:mb-4">
+src/app/components/googleworkspace/GoogleWorkspacePricing.tsx:92:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/googleworkspace/GoogleWorkspacePricing.tsx:143:                        <span className="text-xs sm:text-sm text-gray-700 leading-relaxed">{feature}</span>
+src/app/components/googleworkspace/GoogleWorkspacePricing.tsx:152:          <Card className="bg-gradient-to-r from-blue-50 to-green-50 border-green-200">
+src/app/components/googleworkspace/GoogleWorkspacePricing.tsx:176:                  <p className="text-base sm:text-lg text-gray-700 mb-4 sm:mb-6 leading-relaxed">
+src/app/components/googleworkspace/GoogleWorkspaceMigration.tsx:48:    <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-white via-green-50/20 to-white relative overflow-hidden">
+src/app/components/googleworkspace/GoogleWorkspaceMigration.tsx:54:            <Badge className="bg-gradient-to-r from-blue-100 to-green-100 text-green-700 border-green-200 hover:bg-gradient-to-r hover:from-blue-100 hover:to-green-100 mb-3 sm:mb-4">
+src/app/components/googleworkspace/GoogleWorkspaceMigration.tsx:60:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/googleworkspace/GoogleWorkspaceMigration.tsx:72:                    <div className="w-10 h-10 sm:w-12 sm:h-12 bg-gradient-to-br from-blue-100 to-green-100 rounded-lg flex items-center justify-center mb-3 sm:mb-4">
+src/app/components/googleworkspace/GoogleWorkspaceTestimonialsInteractive.tsx:46:    <section className="py-20 bg-gradient-to-b from-white via-blue-50/20 to-white relative overflow-visible md:overflow-hidden">
+src/app/components/googleworkspace/GoogleWorkspaceTestimonialsInteractive.tsx:72:              <Badge className="bg-gradient-to-r from-blue-100 to-green-100 text-green-700 border-green-200 hover:bg-gradient-to-r hover:from-blue-100 hover:to-green-100 mb-4">
+src/app/components/googleworkspace/GoogleWorkspaceTestimonialsInteractive.tsx:140:                          className={`w-12 h-12 bg-gradient-to-br ${testimonial.color} rounded-full flex items-center justify-center text-white flex-shrink-0 shadow-lg`}
+src/app/components/googleworkspace/GoogleWorkspaceHero.tsx:9:        <div className="absolute left-0 w-1/4 h-full bg-gradient-to-r from-blue-500/10 to-transparent" />
+src/app/components/googleworkspace/GoogleWorkspaceHero.tsx:10:        <div className="absolute left-1/4 w-1/4 h-full bg-gradient-to-r from-red-500/10 to-transparent" />
+src/app/components/googleworkspace/GoogleWorkspaceHero.tsx:11:        <div className="absolute left-2/4 w-1/4 h-full bg-gradient-to-r from-yellow-500/10 to-transparent" />
+src/app/components/googleworkspace/GoogleWorkspaceHero.tsx:12:        <div className="absolute right-0 w-1/4 h-full bg-gradient-to-l from-green-500/10 to-transparent" />
+src/app/components/googleworkspace/GoogleWorkspaceHero.tsx:31:                <span className="bg-gradient-to-r from-blue-600 via-red-600 to-yellow-600 bg-clip-text text-transparent">Google Workspace</span>
+src/app/components/googleworkspace/GoogleWorkspaceHero.tsx:38:              <p className="text-base sm:text-lg md:text-xl text-gray-600 mb-6 sm:mb-8 leading-relaxed">
+src/app/components/googleworkspace/GoogleWorkspaceHero.tsx:72:                    <div className="w-12 h-12 bg-gradient-to-r from-blue-600 via-red-600 via-yellow-600 to-green-600 rounded-lg flex items-center justify-center text-white flex-shrink-0">
+src/app/components/googleworkspace/GoogleWorkspaceTestimonials.tsx:38:    <section className="py-12 sm:py-16 lg:py-20 bg-gradient-to-b from-white via-blue-50/20 to-white relative overflow-hidden">
+src/app/components/googleworkspace/GoogleWorkspaceTestimonials.tsx:44:            <Badge className="bg-gradient-to-r from-blue-100 to-green-100 text-green-700 border-green-200 hover:bg-gradient-to-r hover:from-blue-100 hover:to-green-100 mb-3 sm:mb-4">
+src/app/components/googleworkspace/GoogleWorkspaceTestimonials.tsx:50:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/googleworkspace/GoogleWorkspaceTestimonials.tsx:66:                    <div className="w-12 h-12 bg-gradient-to-br from-blue-100 to-green-100 rounded-full flex items-center justify-center text-green-600 flex-shrink-0">
+src/app/components/googleworkspace/GoogleWorkspaceTestimonials.tsx:80:          <Card className="bg-gradient-to-r from-blue-50 via-green-50 to-yellow-50 border-green-200">
+src/app/components/googleworkspace/GoogleWorkspaceHeroInteractive.tsx:46:        className="absolute left-0 w-1/4 h-full bg-gradient-to-r from-blue-500/10 to-transparent pointer-events-none hidden md:block"
+src/app/components/googleworkspace/GoogleWorkspaceHeroInteractive.tsx:52:        className="absolute left-1/4 w-1/4 h-full bg-gradient-to-r from-red-500/10 to-transparent pointer-events-none hidden md:block"
+src/app/components/googleworkspace/GoogleWorkspaceHeroInteractive.tsx:58:        className="absolute left-2/4 w-1/4 h-full bg-gradient-to-r from-yellow-500/10 to-transparent pointer-events-none hidden md:block"
+src/app/components/googleworkspace/GoogleWorkspaceHeroInteractive.tsx:64:        className="absolute right-0 w-1/4 h-full bg-gradient-to-l from-green-500/10 to-transparent pointer-events-none hidden md:block"
+src/app/components/googleworkspace/GoogleWorkspaceHeroInteractive.tsx:272:                              <Icon className={`w-6 h-6 mx-auto mb-1 bg-gradient-to-br ${app.color} bg-clip-text`} 
+src/app/components/googleworkspace/GoogleWorkspacePricingInteractive.tsx:112:      <Badge className="bg-gradient-to-r from-blue-100 to-green-100 text-green-700 border-green-200 hover:bg-gradient-to-r hover:from-blue-100 hover:to-green-100 mb-4">
+src/app/components/googleworkspace/GoogleWorkspaceCTA.tsx:27:                <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed">
+src/app/components/googleworkspace/GoogleWorkspaceCTA.tsx:38:                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">Select the right Google Workspace plan for your business size</p>
+src/app/components/googleworkspace/GoogleWorkspaceCTA.tsx:46:                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">We handle everything — data transfer, DNS, user setup</p>
+src/app/components/googleworkspace/GoogleWorkspaceCTA.tsx:54:                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">Start collaborating with 24/7 NetGains support</p>
+src/app/components/googleworkspace/GoogleWorkspaceCTA.tsx:78:                <p className="text-center text-sm sm:text-base text-gray-700 mb-4 sm:mb-6 leading-relaxed">
+src/app/components/microsoft365v1/Microsoft365Testimonials.tsx:50:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/microsoft365v1/Microsoft365Testimonials.tsx:64:                  <p className="text-sm sm:text-base text-gray-700 mb-5 sm:mb-6 italic leading-relaxed">"{testimonial.content}"</p>
+src/app/components/microsoft365v1/Microsoft365Testimonials.tsx:102:                <p className="text-sm sm:text-base text-gray-600 leading-relaxed">
+src/app/components/microsoft365v1/Microsoft365Migration.tsx:56:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/microsoft365v1/Microsoft365Migration.tsx:77:                    <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">{step.description}</p>
+src/app/components/microsoft365v1/Microsoft365CTA.tsx:22:                <p className="text-base sm:text-lg md:text-xl text-gray-600 leading-relaxed">
+src/app/components/microsoft365v1/Microsoft365CTA.tsx:33:                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">Select the right Microsoft 365 plan for your business size</p>
+src/app/components/microsoft365v1/Microsoft365CTA.tsx:41:                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">We handle everything — data transfer, DNS, user setup</p>
+src/app/components/microsoft365v1/Microsoft365CTA.tsx:49:                  <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">Start collaborating with 24/7 NetGains support</p>
+src/app/components/microsoft365v1/Microsoft365CTA.tsx:73:                <p className="text-center text-sm sm:text-base text-gray-700 mb-4 sm:mb-5 leading-relaxed">
+src/app/components/microsoft365v1/Microsoft365Hero.tsx:38:              <p className="text-base sm:text-lg md:text-xl text-gray-600 mb-6 sm:mb-8 leading-relaxed">
+src/app/components/smarthybrid/SmartHybridComparison.tsx:52:            <Badge style={{ backgroundColor: 'rgba(8, 153, 73, 0.1)', color: '#089949', borderColor: '#089949' }} className="border hover:bg-current mb-4">
+src/app/components/smarthybrid/SmartHybridComparison.tsx:72:                        <Badge className="text-white border-0 hover:bg-current text-xs" style={{ backgroundColor: '#089949' }}>
+src/app/components/microsoft365v1/Microsoft365WhyNetGains.tsx:60:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/microsoft365v1/Microsoft365WhyNetGains.tsx:73:                  <p className="text-sm sm:text-base text-gray-600 mb-3 leading-relaxed">{benefit.description}</p>
+src/app/components/microsoft365v1/Microsoft365WhyNetGains.tsx:87:                <p className="text-sm sm:text-base text-gray-700 mb-4 leading-relaxed">
+src/app/components/microsoft365v1/Microsoft365Pricing.tsx:92:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/microsoft365v1/Microsoft365Pricing.tsx:143:                        <span className="text-xs sm:text-sm text-gray-700 leading-relaxed">{feature}</span>
+src/app/components/microsoft365v1/Microsoft365Pricing.tsx:176:                  <p className="text-base sm:text-lg text-gray-700 mb-4 sm:mb-5 leading-relaxed">
+src/app/components/microsoft365v1/Microsoft365Comparison.tsx:83:            <p className="text-base sm:text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+src/app/components/microsoft365v1/Microsoft365Comparison.tsx:156:            <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
+src/app/components/smarthybrid/SmartHybridPricing.tsx:42:              <Badge style={{ backgroundColor: 'rgba(8, 153, 73, 0.1)', color: '#089949', borderColor: '#089949' }} className="border hover:bg-current mb-4">
+src/app/components/smarthybrid/SmartHybridTestimonials.tsx:42:            <Badge style={{ backgroundColor: 'rgba(8, 153, 73, 0.1)', color: '#089949', borderColor: '#089949' }} className="border hover:bg-current mb-4">
+src/app/components/smarthybrid/SmartHybridTestimonials.tsx:65:                    <Badge className="text-white border-0 hover:bg-current px-6 py-2" style={{ backgroundColor: '#089949' }}>
+src/app/components/smarthybrid/SmartHybridFAQ.tsx:52:            <Badge style={{ backgroundColor: 'rgba(8, 153, 73, 0.1)', color: '#089949', borderColor: '#089949' }} className="border hover:bg-current mb-4">
+src/app/components/smarthybrid/SmartHybridFeatures.tsx:86:            <Badge style={{ backgroundColor: 'rgba(8, 153, 73, 0.1)', color: '#089949', borderColor: '#089949' }} className="border hover:bg-current mb-4">
+src/app/components/smarthybrid/SmartHybridHero.tsx:15:        <div className="absolute left-0 w-1/3 h-full bg-gradient-to-r from-blue-600/10 to-blue-400/5" />
+src/app/components/smarthybrid/SmartHybridHero.tsx:16:        <div className="absolute left-1/3 w-1/3 h-full bg-gradient-to-r from-yellow-400/5 via-red-400/5 to-green-400/5" />
+src/app/components/smarthybrid/SmartHybridHero.tsx:17:        <div className="absolute right-0 w-1/3 h-full bg-gradient-to-l from-green-600/10 to-green-400/5" />
+src/app/components/smarthybrid/SmartHybridHowItWorks.tsx:38:            <Badge style={{ backgroundColor: 'rgba(8, 153, 73, 0.1)', color: '#089949', borderColor: '#089949' }} className="border hover:bg-current mb-4">
+src/app/components/smarthybrid/SmartHybridCTA.tsx:72:            <Badge style={{ backgroundColor: 'rgba(8, 153, 73, 0.1)', color: '#089949', borderColor: '#089949' }} className="border hover:bg-current mb-4">
+src/app/components/smarthybrid/SmartHybridPlatformToggle.tsx:87:            <Badge style={{ backgroundColor: 'rgba(8, 153, 73, 0.1)', color: '#089949', borderColor: '#089949' }} className="border hover:bg-current mb-4">
+src/app/components/ui/toggle.tsx:10:  "inline-flex items-center justify-center gap-2 rounded-md text-sm font-medium hover:bg-muted hover:text-muted-foreground disabled:pointer-events-none disabled:opacity-50 data-[state=on]:bg-accent data-[state=on]:text-accent-foreground [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 [&_svg]:shrink-0 focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] outline-none transition-[color,box-shadow] aria-invalid:ring-destructive/20 dark:aria-invalid:ring-destructive/40 aria-invalid:border-destructive whitespace-nowrap",
+src/app/components/ui/toggle.tsx:14:        default: "bg-transparent",
+src/app/components/ui/toggle.tsx:16:          "border border-input bg-transparent hover:bg-accent hover:text-accent-foreground",
+src/app/components/ui/tooltip.tsx:49:          "bg-primary text-primary-foreground animate-in fade-in-0 zoom-in-95 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:zoom-out-95 data-[side=bottom]:slide-in-from-top-2 data-[side=left]:slide-in-from-right-2 data-[side=right]:slide-in-from-left-2 data-[side=top]:slide-in-from-bottom-2 z-50 w-fit origin-(--radix-tooltip-content-transform-origin) rounded-md px-3 py-1.5 text-xs text-balance",
+src/app/components/ui/tooltip.tsx:55:        <TooltipPrimitive.Arrow className="bg-primary fill-primary z-50 size-2.5 translate-y-[calc(-50%_-_2px)] rotate-45 rounded-[2px]" />
+--- environment variable names only ---
+--- index head ---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- NetGains Brand Favicon - Loaded dynamically via /src/utils/faviconLoader.ts -->
+    <!-- Uses: @/assets/9d987fc27ed463c64428b6248cf51d1d8093bba6.png -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+    <title>NetGains Technologies - Enterprise Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    
+    <!-- Early Favicon Setup: Remove any cached/default favicons immediately -->
+    <script>
+      (function() {
+        // Remove any existing favicon links immediately
+        var existingLinks = document.querySelectorAll('link[rel*="icon"]');
+        existingLinks.forEach(function(link) {
+          link.remove();
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
+--- stderr ---
+
+
+Use `read` on the stdout/stderr paths above for the full output.

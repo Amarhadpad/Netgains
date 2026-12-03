@@ -1,0 +1,336 @@
+handle: bash:16
+pid: 16857
+status: exited
+stdout file: /figaro/tool-output/bash/16/stdout (140726 bytes)
+stderr file: /figaro/tool-output/bash/16/stderr (0 bytes)
+exit code: 0
+
+OUTPUT TRUNCATED: the head-and-tail previews below are INCOMPLETE; the middle is omitted. Complete output is saved at the stdout/stderr paths above. If your task depends on omitted content, you MUST use `read` on the relevant file and follow its continuation offsets through the required content before generating or changing code. Do not guess or infer omitted content from the preview. Reading with bash again can truncate again.
+
+--- stdout (head + tail; full output in file above) ---
+
+> @figma/my-make-file@0.0.1 build /workspaces/default/code/Netgains_website
+> vite build
+
+vite v6.3.5 building for production...
+transforming...
+✓ 2539 modules transformed.
+rendering chunks...
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://www.netgainstechnologies.com/#website","url":"https://www.netgainstechnologies.com/","name":"NetGains Technologies","description":"NetGains delivers enterprise email, Microsoft 365, Google Workspace, cloud infrastructure and security solutions with India-hosted support.","publisher":{"@id":"https://www.netgainstechnologies.com/#organization"},"inLanguage":"en"}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"About NetGains - Enterprise Messaging & Compliance Solutions","item":"https://www.netgainstechnologies.com/about/"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Careers at NetGains Technologies - Join Our Team","item":"https://www.netgainstechnologies.com/careers/"}]}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Careers at NetGains Technologies - Join Our Team","description":"Join NetGains Technologies and work on cutting-edge email infrastructure, deliverability, and enterprise SaaS solutions. We value dedication, continuous learning, and professional growth. Discover career opportunities with a company that invests in its people.","url":"https://www.netgainstechnologies.com/careers/","mainEntity":{"@type":"Organization","name":"NetGains Technologies Pvt. Ltd.","url":"https://www.netgainstechnologies.com","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/logo.png"},"sameAs":["https://www.linkedin.com/company/netgains-technologies"],"description":"NetGains Technologies is a leading provider of email infrastructure, deliverability, and enterprise SaaS solutions. We're built by dedicated individuals who embrace learning, ownership, and continuous improvement.","address":{"@type":"PostalAddress","addressLocality":"India","addressCountry":"IN"}},"about":[{"@type":"Thing","name":"Career Development"},{"@type":"Thing","name":"Professional Growth"},{"@type":"Thing","name":"Email Technology Careers"},{"@type":"Thing","name":"Enterprise Software Development"}],"breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com"},{"@type":"ListItem","position":2,"name":"Careers","item":"https://www.netgainstechnologies.com/careers/"}]}}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Contact NetGains Technologies","item":"https://www.netgainstechnologies.com/contact/"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Solutions - NetGains Cloud Solutions for Every Business","item":"https://www.netgainstechnologies.com/solutions/"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Privacy Policy","item":"https://www.netgainstechnologies.com/privacypolicy/"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Terms of Service","item":"https://www.netgainstechnologies.com/termsofservice/"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Cookie Policy","item":"https://www.netgainstechnologies.com/cookiepolicy/"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Reseller & Partner Program - NetGains Enterprise SaaS Solutions","item":"https://www.netgainstechnologies.com/resellerpartner/"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Pricing and Product Demo","item":"https://www.netgainstechnologies.com/pricingdemo/"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Get Started with NetGains Technologies","item":"https://www.netgainstechnologies.com/getstarted/"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Service","item":"https://www.netgainstechnologies.com/service/"},{"@type":"ListItem","position":3,"name":"Microsoft 365 Services for Business","item":"https://www.netgainstechnologies.com/service/microsoft365/"}]}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why should I buy Microsoft 365 from NetGains instead of directly from Microsoft?","acceptedAnswer":{"@type":"Answer","text":"Microsoft 365 costs the same regardless of where you buy. But when you buy direct from Microsoft, you get basic online support with 24-48 hour response times. With NetGains, you get 24/7 phone support in Hindi & English, free migration, dedicated account manager, and SpamFence security integration — all at no extra cost."}},{"@type":"Question","name":"How long does migration from Gmail/Google Workspace take?","acceptedAnswer":{"@type":"Answer","text":"Most migrations complete in 5-7 days. We follow a proven process: Day 1 (discovery), Day 2-3 (setup), Day 4-5 (data migration), Day 6-7 (user onboarding). For urgent migrations, we can complete everything over a weekend. Zero downtime guaranteed."}},{"@type":"Question","name":"Will I lose any emails during migration?","acceptedAnswer":{"@type":"Answer","text":"No. We guarantee zero data loss. Our migration process includes multiple verification steps to ensure every email, attachment, contact, and calendar entry is transferred. We also maintain your original email system as backup for 30 days post-migration."}},{"@type":"Question","name":"What happens if I have issues after migration?","acceptedAnswer":{"@type":"Answer","text":"Every migration includes 90 days of dedicated post-migration support. Call us anytime — day or night — and our engineers will help. Most issues are resolved in under 30 minutes."}},{"@type":"Question","name":"Can I mix different Microsoft 365 plans for different users?","acceptedAnswer":{"@type":"Answer","text":"Yes! You can assign different plans to different users based on their needs. For example, executives can get Business Premium (advanced security) while staff gets Business Basic (web apps only). We help you optimize licensing costs."}},{"@type":"Question","name":"What's the difference between Business Standard and Business Premium?","acceptedAnswer":{"@type":"Answer","text":"Business Standard includes desktop Office apps, Outlook, Teams, and 1TB storage. Business Premium adds advanced security: threat protection, mobile device management (MDM), Azure Information Protection, and conditional access policies. Choose Premium if you handle sensitive data or need mobile device security."}},{"@type":"Question","name":"Do you provide training for our team?","acceptedAnswer":{"@type":"Answer","text":"Yes, free training is included. We conduct live training sessions (in-person or virtual) covering Outlook, Teams, OneDrive, and SharePoint. We also provide video tutorials and quick reference guides. Additional advanced training available at extra cost."}},{"@type":"Question","name":"Can we try Microsoft 365 before committing?","acceptedAnswer":{"@type":"Answer","text":"Absolutely! We provide a 30-day free trial with full functionality. We'll migrate a test group of users so you can evaluate everything before committing. No credit card required for trial."}},{"@type":"Question","name":"What if we need to add or remove users later?","acceptedAnswer":{"@type":"Answer","text":"You can add or remove users anytime. On annual plans, new users are prorated. Removed users' data is archived for 90 days. Just email your account manager or call support — changes are implemented within 2 hours during business hours."}},{"@type":"Question","name":"Is SpamFence security really necessary? Microsoft 365 has built-in security.","acceptedAnswer":{"@type":"Answer","text":"Microsoft's Exchange Online Protection (EOP) catches about 70% of spam and threats. SpamFence catches 99.9% including zero-day threats, ransomware, and sophisticated phishing. For most businesses, SpamFence pays for itself by preventing just one successful attack."}},{"@type":"Question","name":"What payment terms do you offer?","acceptedAnswer":{"@type":"Answer","text":"We offer monthly and annual billing. Annual plans save 14% (equivalent to 2 months free). For businesses with 50+ users, we offer quarterly payment terms. We accept bank transfer, credit card, and for established businesses, we can provide 30-day payment terms."}},{"@type":"Question","name":"What happens to our data if we decide to leave Microsoft 365?","acceptedAnswer":{"@type":"Answer","text":"Your data is always yours. We provide free export of all emails, contacts, calendars, and OneDrive files in standard formats. We also assist with migration to your new platform. No lock-in, no data hostage situations."}}]}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Microsoft 365 Business Services India","description":"Enterprise Microsoft 365 services with business email, Teams collaboration, advanced security, and seamless migration support from NetGains.","brand":{"@type":"Brand","name":"Microsoft 365"},"provider":{"@id":"https://www.netgainstechnologies.com/#organization"},"offers":[{"@type":"Offer","name":"Microsoft 365 Business Basic"},{"@type":"Offer","name":"Microsoft 365 Business Standard"},{"@type":"Offer","name":"Microsoft 365 Business Premium"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Service","item":"https://www.netgainstechnologies.com/service/"},{"@type":"ListItem","position":3,"name":"Google Workspace India","item":"https://www.netgainstechnologies.com/service/google-workspace/"}]}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What makes NetGains Google Workspace different from buying directly from Google?","acceptedAnswer":{"@type":"Answer","text":"NetGains provides Google Workspace with Indian data residency, ensuring compliance with data localization laws and GDPR. We offer 24/7 local language support in English, Hindi, and regional languages, dedicated account management, and personalized onboarding. Our competitive pricing includes INR billing, local payment methods, and flexible contract terms. We also provide value-added services like advanced email security, backup solutions, migration assistance, and ongoing optimization that aren't available when purchasing directly from Google."}},{"@type":"Question","name":"How long does Google Workspace migration take and is there downtime?","acceptedAnswer":{"@type":"Answer","text":"Most Google Workspace migrations complete within 1-2 weeks with zero downtime. We handle migrations from Microsoft 365, legacy Exchange servers, IMAP/POP3 systems, and other email platforms. Our process includes pre-migration planning, DNS configuration, mailbox migration, data verification, and user training. During migration, your existing email continues working normally. We typically perform the actual data transfer during off-peak hours to minimize any impact on productivity."}},{"@type":"Question","name":"Which Google Workspace plan is right for our organization?","acceptedAnswer":{"@type":"Answer","text":"Business Starter provides essential apps like Gmail, Drive (30GB), Meet, and Calendar for small teams. Business Standard adds more storage (2TB), enhanced security, and professional video conferencing. Business Plus includes advanced security features, Vault for eDiscovery, and enhanced support. Enterprise plans offer unlimited storage, advanced compliance, security analytics, and custom solutions. Our team provides detailed assessment and recommendations based on your specific business needs, industry, and growth plans."}},{"@type":"Question","name":"Is our data secure with Google Workspace and what compliance standards are supported?","acceptedAnswer":{"@type":"Answer","text":"Google Workspace provides enterprise-grade security including encryption at rest and in transit, two-factor authentication, advanced threat protection, and DLP. The platform complies with ISO 27001, SOC 2/3, GDPR, HIPAA, and PCI DSS standards. NetGains enhances security with additional email filtering, backup and archival solutions, security monitoring, and incident response support. Data is stored in Google's data centers with options for Indian data residency to meet local compliance requirements."}},{"@type":"Question","name":"What support does NetGains provide with Google Workspace?","acceptedAnswer":{"@type":"Answer","text":"NetGains offers comprehensive support including 24/7 technical assistance via phone, email, and chat, dedicated account managers, regular health check reviews, proactive monitoring, user training programs, and quarterly business reviews. We provide faster response times than Google's direct support, with local language assistance and understanding of Indian business requirements. Our support team helps with configuration, troubleshooting, optimization, and ensuring your organization maximizes Google Workspace benefits."}},{"@type":"Question","name":"Can Google Workspace integrate with our existing business applications?","acceptedAnswer":{"@type":"Answer","text":"Yes, Google Workspace integrates seamlessly with thousands of business applications through Google Workspace Marketplace and custom APIs. Native integrations include Salesforce, SAP, Microsoft applications, Slack, Zoom, Dropbox, and major CRM/ERP systems. Google Apps Script and API access enable custom integrations and workflow automation. Our team helps design and implement integrations connecting Google Workspace with your existing tools, databases, and business processes to create a unified digital workplace."}}]}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Google Workspace India","description":"Authorized Google Cloud Partner in India. Secure Google Workspace with Indian data residency, 24/7 local support, INR billing, and zero-downtime migration.","brand":{"@type":"Brand","name":"Google Workspace"},"provider":{"@id":"https://www.netgainstechnologies.com/#organization"},"offers":[{"@type":"Offer","name":"Google Workspace Business Starter"},{"@type":"Offer","name":"Google Workspace Business Standard"},{"@type":"Offer","name":"Google Workspace Business Plus"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Service","item":"https://www.netgainstechnologies.com/service/"},{"@type":"ListItem","position":3,"name":"OfficeConnect - Enterprise Email & Collaboration Platform","item":"https://www.netgainstechnologies.com/service/officeconnect/"}]}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"OfficeConnect","applicationCategory":"BusinessApplication","provider":{"@id":"https://www.netgainstechnologies.com/#organization"},"description":"OfficeConnect is an enterprise-grade email and collaboration platform that combines business email, team chat, video conferencing, and productivity tools in one unified solution. Perfect for businesses seeking seamless communication and collaboration.","featureList":["Business Email Hosting","Team Chat & Messaging","HD Video Conferencing","Shared Calendars","Document Collaboration","Cloud Storage","Mobile Apps","24/7 Support"],"operatingSystem":"Windows, macOS, Linux, iOS, Android"}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Service","item":"https://www.netgainstechnologies.com/service/"},{"@type":"ListItem","position":3,"name":"SmartHybrid - Cost-Effective Hybrid Email","item":"https://www.netgainstechnologies.com/service/smarthybrid/"}]}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"SmartHybrid","serviceType":"Hybrid Email Platform Integration","provider":{"@id":"https://www.netgainstechnologies.com/#organization"},"areaServed":{"@type":"Country","name":"India"},"description":"SmartHybrid is a cost-smart hybrid email solution that seamlessly integrates with Google Workspace and Microsoft 365, allowing businesses to optimize licensing costs by giving power users premium mailboxes while keeping other employees on efficient OfficeConnect accounts. One domain, one admin panel, smarter licensing.","additionalProperty":[{"@type":"PropertyValue","name":"Cost Savings","value":"Up to 60% reduction in licensing costs"},{"@type":"PropertyValue","name":"Support","value":"24x7 Customer Support"},{"@type":"PropertyValue","name":"Data Location","value":"Hosted in India"}]}</script>
+HELMET SCRIPT: <script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.netgainstechnologies.com/#organization","name":"NetGains Technologies","url":"https://www.netgainstechnologies.com/","logo":{"@type":"ImageObject","url":"https://www.netgainstechnologies.com/og-image.png"}}</script><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.netgainstechnologies.com/"},{"@type":"ListItem","position":2,"name":"Servi
+
+[truncated: omitted lines 24-189 (89597 bytes, bytes 25565-115161)]
+
+                                                   104.22 kB │ gzip:  13.24 kB
+dist/service/smarthybrid/index.html                                       105.41 kB │ gzip:  14.68 kB
+dist/assets/m3c-quantum-transactional-email-CD5usYbj.webp                 107.45 kB
+dist/assets/564e75b7e6c9aa35068fa459d802c4879ce92cc0-DqyxhDww.webp        107.86 kB
+dist/assets/Teams_Intelligence_hub-DKPoNtzW.webp                          109.81 kB
+dist/assets/bc86c944a748f2ac7f12bc587bab34fe74c9c115-BWjD1TTc.webp        110.34 kB
+dist/assets/6ea5f1dac32371a58d621d82317f469d82e608d7-qtlki7RC.webp        112.15 kB
+dist/service/m3c-quantum/index.html                                       112.71 kB │ gzip:  15.50 kB
+dist/service/m3c-promo/index.html                                         113.20 kB │ gzip:  15.30 kB
+dist/service/spamfence/index.html                                         114.71 kB │ gzip:  16.94 kB
+dist/assets/414a8611ed7bdf46466f3802711c118c0265c02e-bPVXXTTF.webp        115.79 kB
+dist/assets/bd1711b31cee55f8ae3cb6842c513c52e86773d4-CeJFQ5lo.webp        119.02 kB
+dist/assets/fe6b9e73c73df9720c30e78f9d675e2fd3530ab4-CkM-VqTY.webp        122.47 kB
+dist/assets/7bd33b0413bef8cc4c71d7c77648d67c916a80da-DANBRJLc.webp        128.75 kB
+dist/index.html                                                           136.53 kB │ gzip:  29.62 kB
+dist/assets/e5461ff2e3df33c52ccdde8edb2125d563b50e09-DSJWD2Vr.webp        148.65 kB
+dist/assets/officeconnect-inbox-D3xXVQY1.webp                             150.09 kB
+dist/resource/email-architecture/index.html                               155.26 kB │ gzip:  18.07 kB
+dist/service/google-workspace/index.html                                  158.72 kB │ gzip:  20.13 kB
+dist/assets/user_mapping-BFufHKM1.webp                                    162.14 kB
+dist/solutions/index.html                                                 168.09 kB │ gzip:  23.86 kB
+dist/assets/199d99186ffd7006eb6273be35336bd2aa919c58-DibuKIRH.webp        173.09 kB
+dist/service/trove/index.html                                             174.29 kB │ gzip:  15.81 kB
+dist/service/microsoft365/index.html                                      179.70 kB │ gzip:  19.43 kB
+dist/service/dnssync/index.html                                           183.19 kB │ gzip:  20.94 kB
+dist/service/trove-m365/index.html                                        183.79 kB │ gzip:  22.76 kB
+dist/service/flexcloud-platform/index.html                                188.66 kB │ gzip:  22.34 kB
+dist/careers/index.html                                                   210.41 kB │ gzip:  20.64 kB
+dist/assets/732fdb56f6c4ce05da8ab5401d9340e7bd395891-H-dd1LH9.webp        219.45 kB
+dist/assets/fca9650c264573caf8cf3ced0f5cea4058fa449e-DMJ8PlmO.webp        269.35 kB
+dist/service/officeconnect/index.html                                     404.98 kB │ gzip:  36.75 kB
+dist/assets/OfficeConnectPage-DyOlHKTz.css                                  1.56 kB │ gzip:   0.45 kB
+dist/assets/AboutPage-pJs61Nb3.css                                          1.71 kB │ gzip:   0.46 kB
+dist/assets/index-DWxFlpCH.css                                            305.56 kB │ gzip:  41.96 kB
+dist/assets/9d987fc27ed463c64428b6248cf51d1d8093bba6-BwuaRfxL.js            0.09 kB │ gzip:   0.11 kB
+dist/assets/index-3pb7Cvg9.js                                               0.12 kB │ gzip:   0.12 kB
+dist/assets/info-CkFMcXHK.js                                                0.29 kB │ gzip:   0.27 kB
+dist/assets/check-Dd8GXr9h.js                                               0.29 kB │ gzip:   0.24 kB
+dist/assets/chevron-left-Cwph5Mxn.js                                        0.30 kB │ gzip:   0.25 kB
+dist/assets/message-circle-d5_fdmZ7.js                                      0.32 kB │ gzip:   0.26 kB
+dist/assets/plus-1GmMsgli.js                                                0.32 kB │ gzip:   0.25 kB
+dist/assets/arrow-down-CwRYqUm6.js                                          0.34 kB │ gzip:   0.26 kB
+dist/assets/arrow-left-CmX9CKUz.js                                          0.34 kB │ gzip:   0.27 kB
+dist/assets/search-CsFLbc-L.js                                              0.34 kB │ gzip:   0.27 kB
+dist/assets/ban-Dpi2YqLV.js                                                 0.34 kB │ gzip:   0.27 kB
+dist/assets/gauge-C8lTEokb.js                                               0.35 kB │ gzip:   0.27 kB
+dist/assets/clock-OyNMEL7R.js                                               0.35 kB │ gzip:   0.27 kB
+dist/assets/message-square-BoGlocLd.js                                      0.35 kB │ gzip:   0.27 kB
+dist/assets/code-C03n-uRk.js                                                0.35 kB │ gzip:   0.27 kB
+dist/assets/circle-check-big-Kwbqh7TR.js                                    0.36 kB │ gzip:   0.28 kB
+dist/assets/user-ClMvZ9e7.js                                                0.36 kB │ gzip:   0.28 kB
+dist/assets/megaphone-ykjt_5-E.js                                           0.36 kB │ gzip:   0.28 kB
+dist/assets/smartphone-BAL5xW0t.js                                          0.37 kB │ gzip:   0.29 kB
+dist/assets/circle-x-C6zhVfNm.js                                            0.37 kB │ gzip:   0.28 kB
+dist/assets/code-xml-CdHBCdWj.js                                            0.38 kB │ gzip:   0.28 kB
+dist/assets/trending-down-DDBMeQNy.js                                       0.38 kB │ gzip:   0.28 kB
+dist/assets/laptop-9HinE_I_.js                                              0.39 kB │ gzip:   0.29 kB
+dist/assets/target-BAVXmp4w.js                                              0.39 kB │ gzip:   0.26 kB
+dist/assets/square-check-big-mMZwhx3Y.js                                    0.40 kB │ gzip:   0.30 kB
+dist/assets/circle-help-CcmI0ljG.js                                         0.40 kB │ gzip:   0.30 kB
+dist/assets/activity-Dl66y2IL.js                                            0.40 kB │ gzip:   0.30 kB
+dist/assets/headphones-RZ78wmYB.js                                          0.41 kB │ gzip:   0.29 kB
+dist/assets/link-2-BPoHD3wr.js                                              0.41 kB │ gzip:   0.31 kB
+dist/assets/video-D5xB2LxG.js                                               0.42 kB │ gzip:   0.32 kB
+dist/assets/circle-alert-DdQnryrd.js                                        0.42 kB │ gzip:   0.29 kB
+dist/assets/external-link-DMYEXJRs.js                                       0.42 kB │ gzip:   0.30 kB
+dist/assets/eye-DS2hUsVx.js                                                 0.42 kB │ gzip:   0.30 kB
+dist/assets/chart-column-CRHxXhay.js                                        0.42 kB │ gzip:   0.30 kB
+dist/assets/funnel-CKRm9VJm.js                                              0.42 kB │ gzip:   0.31 kB
+dist/assets/archive-DQUiDT6_.js                                             0.42 kB │ gzip:   0.31 kB
+dist/assets/map-pin-DlkxHaWm.js                                             0.42 kB │ gzip:   0.32 kB
+dist/assets/user-check-B5PX70Qo.js                                          0.42 kB │ gzip:   0.32 kB
+dist/assets/upload-BmysNGs7.js                                              0.43 kB │ gzip:   0.32 kB
+dist/assets/calendar-CoZvdlYE.js                                            0.43 kB │ gzip:   0.30 kB
+dist/assets/monitor-B91xC56Z.js                                             0.43 kB │ gzip:   0.31 kB
+dist/assets/download-DpcDjmkm.js                                            0.43 kB │ gzip:   0.32 kB
+dist/assets/triangle-alert-2UQ0IuHs.js                                      0.44 kB │ gzip:   0.31 kB
+dist/assets/file-check-CuF1Qvm2.js                                          0.44 kB │ gzip:   0.30 kB
+dist/assets/award-BJu0ePTD.js                                               0.44 kB │ gzip:   0.33 kB
+dist/assets/image-lKj1Yah8.js                                               0.44 kB │ gzip:   0.32 kB
+dist/assets/list-checks-DnCT-oE2.js                                         0.45 kB │ gzip:   0.29 kB
+dist/assets/lightbulb-zcBwv8-3.js                                           0.45 kB │ gzip:   0.32 kB
+dist/assets/inbox-F0tsE554.js                                               0.46 kB │ gzip:   0.33 kB
+dist/assets/shopping-cart-BzzB-3Nu.js                                       0.46 kB │ gzip:   0.33 kB
+dist/assets/house-CiWnh948.js                                               0.46 kB │ gzip:   0.32 kB
+dist/assets/send-7vNlD02b.js                                                0.46 kB │ gzip:   0.33 kB
+dist/assets/bell-tCUsiQW9.js                                                0.46 kB │ gzip:   0.34 kB
+dist/assets/folder-open-Cq6TxDsI.js                                         0.46 kB │ gzip:   0.32 kB
+dist/assets/clipboard-check-DCC4bGUR.js                                     0.47 kB │ gzip:   0.33 kB
+dist/assets/user-x-D-Lbij0c.js                                              0.48 kB │ gzip:   0.33 kB
+dist/assets/shield-check-CesuHnBv.js                                        0.49 kB │ gzip:   0.35 kB
+dist/assets/square-pen-CxNNkMn-.js                                          0.49 kB │ gzip:   0.34 kB
+dist/assets/refresh-cw-C-ugyZC_.js                                          0.49 kB │ gzip:   0.33 kB
+dist/assets/file-search-D38093lT.js                                         0.50 kB │ gzip:   0.34 kB
+dist/assets/graduation-cap-C6l-tvD1.js                                      0.50 kB │ gzip:   0.35 kB
+dist/assets/faviconLoader-sCkJJDxi.js                                       0.51 kB │ gzip:   0.39 kB
+dist/assets/key-round-D7i3p7Hs.js                                           0.52 kB │ gzip:   0.36 kB
+dist/assets/webhook-lSCBI3ul.js                                             0.52 kB │ gzip:   0.38 kB
+dist/assets/shield-alert-CRsmrqSG.js                                        0.52 kB │ gzip:   0.37 kB
+dist/assets/index-Ba2Cj4qK.js                                               0.53 kB │ gzip:   0.38 kB
+dist/assets/trash-2-BEqoBwIv.js                                             0.53 kB │ gzip:   0.35 kB
+dist/assets/scale-B9YKyLmj.js                                               0.53 kB │ gzip:   0.34 kB
+dist/assets/quote-X7uVMdbv.js                                               0.56 kB │ gzip:   0.31 kB
+dist/assets/hard-drive-0gqSGMdJ.js                                          0.56 kB │ gzip:   0.37 kB
+dist/assets/phone-DZLIKcNy.js                                               0.56 kB │ gzip:   0.36 kB
+dist/assets/file-pen-line-CnuMNAhS.js                                       0.57 kB │ gzip:   0.37 kB
+dist/assets/rocket-C7Cpenth.js                                              0.62 kB │ gzip:   0.41 kB
+dist/assets/star-Ckb7xPfC.js                                                0.64 kB │ gzip:   0.40 kB
+dist/assets/sparkles-DI_Zd0ZV.js                                            0.68 kB │ gzip:   0.40 kB
+dist/assets/index-B7jV8Bn7.js                                               0.74 kB │ gzip:   0.41 kB
+dist/assets/use-in-view-DY9ajPmf.js                                         0.80 kB │ gzip:   0.47 kB
+dist/assets/17c88688c0922c3782949d9a387ec06b20716c32-DMNubF2P.js            0.82 kB │ gzip:   0.51 kB
+dist/assets/label-CXuGyKLd.js                                               0.84 kB │ gzip:   0.54 kB
+dist/assets/settings-CO9j9iHH.js                                            0.90 kB │ gzip:   0.45 kB
+dist/assets/brain-BoRXLlOD.js                                               0.90 kB │ gzip:   0.46 kB
+dist/assets/input-Ck3cdI_i.js                                               0.97 kB │ gzip:   0.55 kB
+dist/assets/StatCard-2ogj80ce.js                                            1.00 kB │ gzip:   0.47 kB
+dist/assets/user-plus-DPrCJYVm.js                                           1.03 kB │ gzip:   0.50 kB
+dist/assets/textarea-DQlImk_6.js                                            1.07 kB │ gzip:   0.66 kB
+dist/assets/ImageWithFallback-DRxYNWTg.js                                   1.24 kB │ gzip:   0.56 kB
+dist/assets/ApprovedArticleElements-CaiOQUMp.js                             1.31 kB │ gzip:   0.62 kB
+dist/assets/card-D5sAVFXs.js                                                1.34 kB │ gzip:   0.49 kB
+dist/assets/badge-l7yW59Yt.js                                               1.34 kB │ gzip:   0.67 kB
+dist/assets/index-DEEV8pyk.js                                               1.40 kB │ gzip:   0.71 kB
+dist/assets/ProductDeckAccess-CIWNSqKO.js                                   1.55 kB │ gzip:   0.66 kB
+dist/assets/index-TVZdDiBB.js                                               1.67 kB │ gzip:   0.76 kB
+dist/assets/index-BWO6An3v.js                                               1.68 kB │ gzip:   0.79 kB
+dist/assets/SectionHeader-BxFtHl26.js                                       1.76 kB │ gzip:   0.64 kB
+dist/assets/accordion-1BrBd9uu.js                                           2.22 kB │ gzip:   0.75 kB
+dist/assets/Breadcrumb-DTJnKj9d.js                                          3.39 kB │ gzip:   1.03 kB
+dist/assets/table-BTHOZfc7.js                                               3.63 kB │ gzip:   0.97 kB
+dist/assets/BlogLayout-DZ004bJb.js                                          3.65 kB │ gzip:   1.27 kB
+dist/assets/FAQ-DksqKgDb.js                                                 5.49 kB │ gzip:   1.40 kB
+dist/assets/AboutService-XjfoKFrW.js                                        5.57 kB │ gzip:   1.38 kB
+dist/assets/BlogSection-DqsVjVRq.js                                         5.69 kB │ gzip:   1.04 kB
+dist/assets/DocumentationPage-BfWg9WxS.js                                   6.50 kB │ gzip:   1.67 kB
+dist/assets/CookiePolicyPage-HI5e71XQ.js                                    8.45 kB │ gzip:   1.47 kB
+dist/assets/PrivacyPolicyPage-OdSPP1zl.js                                   8.46 kB │ gzip:   1.50 kB
+dist/assets/TermsOfServicePage-DKZyv50T.js                                  8.57 kB │ gzip:   1.56 kB
+dist/assets/NotFoundPage-B83jbq4c.js                                        8.72 kB │ gzip:   1.47 kB
+dist/assets/index-RrOEtSAI.js                                               9.67 kB │ gzip:   3.54 kB
+dist/assets/QuickFinderPage-CvgO898G.js                                    10.19 kB │ gzip:   2.28 kB
+dist/assets/EmailSpamDiagram-DB3pQRyb.js                                   11.17 kB │ gzip:   2.23 kB
+dist/assets/DoubleOptInInfographic-Bdl3nA85.js                             11.61 kB │ gzip:   1.94 kB
+dist/assets/DebugPartnerPage-DeemNtwy.js                                   11.94 kB │ gzip:   2.30 kB
+dist/assets/OutlookStorageInfographic-Ksv05O0A.js                          12.21 kB │ gzip:   1.66 kB
+dist/assets/EmailListBuildingInfographic-BSG-jsZM.js                       12.51 kB │ gzip:   2.42 kB
+dist/assets/EmailInfrastructureInfographic-DMi2YSeQ.js                     13.76 kB │ gzip:   2.10 kB
+dist/assets/Footer-CFCT85yh.js                                             15.59 kB │ gzip:   3.56 kB
+dist/assets/FreeESP-QZLkLkr4.js                                            21.94 kB │ gzip:   3.09 kB
+dist/assets/GmailTabsFlowchartInfographic-oEY4VTU5.js                      22.72 kB │ gzip:   2.59 kB
+dist/assets/GmailOldestEmailsInfographic-mTwdAxAn.js                       25.49 kB │ gzip:   2.37 kB
+dist/assets/button-58SMxk28.js                                             27.29 kB │ gzip:   8.91 kB
+dist/assets/BigDataStrategiesInfographic-DtlwSpcK.js                       27.46 kB │ gzip:   2.60 kB
+dist/assets/BlogArticlePage-CkoYJIas.js                                    27.60 kB │ gzip:   4.99 kB
+dist/assets/UnsubscribeMistakes-CJcMkHPC.js                                28.30 kB │ gzip:   3.51 kB
+dist/assets/HowToOpenEmlFile-DW1FrR1r.js                                   28.66 kB │ gzip:   3.80 kB
+dist/assets/BlogArticle2Page-JdRenn9-.js                                   29.09 kB │ gzip:   5.15 kB
+dist/assets/BeforeEmailListInfographic-CJd3WGyF.js                         29.23 kB │ gzip:   2.93 kB
+dist/assets/PricingDemoPage-CoN8AYRA.js                                    30.21 kB │ gzip:   4.88 kB
+dist/assets/GmailSpamWarningsInfographic-CfHpi_vA.js                       30.98 kB │ gzip:   2.68 kB
+dist/assets/EmailAccountsExpire-BSgfYhQ6.js                                31.13 kB │ gzip:   4.55 kB
+dist/assets/AvoidSpamFilters-jO0BgbLU.js                                   31.38 kB │ gzip:   4.26 kB
+dist/assets/GmailTabsImpact-DsA_c1Tv.js                                    32.51 kB │ gzip:   4.52 kB
+dist/assets/SupportCenterPage-verGrxKq.js                                  33.55 kB │ gzip:   5.05 kB
+dist/assets/index-gMXAQzgX.js                                              33.76 kB │ gzip:   9.52 kB
+dist/assets/Microsoft365VsGoogleWorkspaceInfographic-xe--M_Ao.js           33.97 kB │ gzip:   2.99 kB
+dist/assets/ShunPurchasingInfographic-Co6V9sDb.js                          34.25 kB │ gzip:   2.61 kB
+dist/assets/BulkMailBestPractices-CYZER1qz.js                              34.37 kB │ gzip:   4.59 kB
+dist/assets/ShunPurchasingList-DXvAZ_Uh.js                                 34.83 kB │ gzip:   5.29 kB
+dist/assets/BigDataStrategies-D79I8cJ5.js                                  34.94 kB │ gzip:   4.12 kB
+dist/assets/EmailListWarmingInfographic-Dop-cQ45.js                        35.31 kB │ gzip:   2.77 kB
+dist/assets/BulkMailBestPracticesInfographic-I9aFtVrV.js                   36.48 kB │ gzip:   2.51 kB
+dist/assets/BlogArticleV2Page-4SzbkwY4.js                                  36.69 kB │ gzip:   7.62 kB
+dist/assets/AvoidGmailSpam-u2m8j3zN.js                                     37.00 kB │ gzip:   4.75 kB
+dist/assets/EmailAccountExpirationInfographic-BGIL2JtA.js                  37.74 kB │ gzip:   3.55 kB
+dist/assets/SSLCertificateInfographic-WzIjRH8v.js                          38.40 kB │ gzip:   3.34 kB
+dist/assets/EmailInfrastructureNotJustServerInfographic-B2wjAHrz.js        40.92 kB │ gzip:   3.07 kB
+dist/assets/WhySpamFolder-BUJmKFuF.js                                      41.77 kB │ gzip:   5.47 kB
+dist/assets/AboutPage-CbsEqIS7.js                                          42.47 kB │ gzip:  10.42 kB
+dist/assets/SpamFilteringInfographic-B3Q2Xgxe.js                           43.24 kB │ gzip:   3.82 kB
+dist/assets/GmailSpamReasons-DOT3UQhU.js                                   44.65 kB │ gzip:   5.71 kB
+dist/assets/FreeESPInfographic-C4ot5uUI.js                                 44.81 kB │ gzip:   3.51 kB
+dist/assets/ContactPage-CelSECrl.js                                        44.86 kB │ gzip:   7.83 kB
+dist/assets/Microsoft365VsGoogleWorkspace-CwkD6xH5.js                      45.29 kB │ gzip:   5.98 kB
+dist/assets/EmailInfrastructureGuide-Ch8Ilh22.js                           46.19 kB │ gzip:   5.83 kB
+dist/assets/ESignerPage-BzfVZLZV.js                                        46.50 kB │ gzip:   8.13 kB
+dist/assets/FindOldestGmailEmails-Cx8q3VS4.js                              48.43 kB │ gzip:   5.36 kB
+dist/assets/BlogPage-DEneLnRj.js                                           49.49 kB │ gzip:  10.99 kB
+dist/assets/WaFencePage-DV9WzHBW.js                                        49.51 kB │ gzip:   9.41 kB
+dist/assets/GmailSpamAvoidanceInfographic-eN-NTkTW.js                      51.37 kB │ gzip:   3.79 kB
+dist/assets/WarmingEmailList-aWfxHHsQ.js                                   52.85 kB │ gzip:   7.63 kB
+dist/assets/EmailDeliveryStackInfographic-ChuhVlDW.js                      53.13 kB │ gzip:   4.52 kB
+dist/assets/AccessArchivedEmailOutage-CB9rVNJq.js                          53.47 kB │ gzip:   7.19 kB
+dist/assets/EmailDeliverabilityInfographic-pNi3ERmQ.js                     56.98 kB │ gzip:   3.90 kB
+dist/assets/M3CPage-CkmLa7RG.js                                            57.23 kB │ gzip:  11.02 kB
+dist/assets/BlogSidebar-CanFymTX.js                                        58.27 kB │ gzip:  10.26 kB
+dist/assets/ExtendOutlookStorage-sAPrYThy.js                               59.21 kB │ gzip:   7.03 kB
+dist/assets/BuildEmailList-7q7OesKx.js                                     60.33 kB │ gzip:   7.41 kB
+dist/assets/ChatWidget-CV8I4kKS.js                                         60.85 kB │ gzip:  15.78 kB
+dist/assets/DeliverabilityBestPractices2013-D9AK0UE0.js                    62.73 kB │ gzip:   8.65 kB
+dist/assets/EmailDeliverabilityBestPractices-DA0NV8SL.js                   62.96 kB │ gzip:   6.47 kB
+dist/assets/SSLCertificateErrors-C9hX3TZa.js                               64.25 kB │ gzip:   5.97 kB
+dist/assets/DLPPage-Dji8PUCW.js                                            66.19 kB │ gzip:  11.22 kB
+dist/assets/EmailInfrastructureBestPractices-DeLXHSLn.js                   67.74 kB │ gzip:  10.09 kB
+dist/assets/JobPostingsArchitecturePage-CLBe-VgC.js                        71.34 kB │ gzip:   6.44 kB
+dist/assets/deferredLandingSections-CcWr1Rnz.js                            74.62 kB │ gzip:  11.40 kB
+dist/assets/SolutionsPage-Bgk2H4Gs.js                                      75.88 kB │ gzip:  11.32 kB
+dist/assets/DoubleOptIn-DEPjYqFP.js                                        76.79 kB │ gzip:   9.49 kB
+dist/assets/M3CQuantumTransactionalEmail-DdXTTe6j.js                       77.41 kB │ gzip:   9.47 kB
+dist/assets/EmailInfrastructureNotJustServer-yz82wJ1q.js                   78.35 kB │ gzip:   9.51 kB
+dist/assets/GetStartedPage-Csg_DPnV.js                                     79.56 kB │ gzip:  11.13 kB
+dist/assets/CareerPage-CUNKOOtY.js                                         83.90 kB │ gzip:  18.81 kB
+dist/assets/TroveM365EmailArchiving-eEXawmle.js                            84.70 kB │ gzip:  13.33 kB
+dist/assets/OfficeConnectUpgrade-BKOTNv96.js                               88.64 kB │ gzip:  12.50 kB
+dist/assets/PromoPage-BhiaTXI7.js                                          88.75 kB │ gzip:  12.37 kB
+dist/assets/TrovePage-BCwKqDdY.js                                          90.16 kB │ gzip:  11.19 kB
+dist/assets/SpamFencePage-DRLtpXGn.js                                      96.44 kB │ gzip:  13.17 kB
+dist/assets/EmailDeliveryStackComparison-bgXUh7LT.js                       97.36 kB │ gzip:   9.61 kB
+dist/assets/ResellerPartnerPage-D04y7LGx.js                                99.91 kB │ gzip:  10.66 kB
+dist/assets/GoogleWorkspacePage-Coat01Oe.js                               102.44 kB │ gzip:  16.63 kB
+dist/assets/DNSSyncPage-DilBaNES.js                                       106.12 kB │ gzip:  17.78 kB
+dist/assets/Microsoft365V2Page-DRzV80n5.js                                111.33 kB │ gzip:  14.58 kB
+dist/assets/FlexCloudPage-DIA5ThMg.js                                     113.59 kB │ gzip:  18.70 kB
+dist/assets/EmailArchitectureDocsPage-DS1OEPvl.js                         141.72 kB │ gzip:  11.84 kB
+dist/assets/prerender-BTzHpBXE.js                                         178.87 kB │ gzip:  56.69 kB
+dist/assets/TroveM365Page-BYRx7yZS.js                                     182.79 kB │ gzip:  22.30 kB
+dist/assets/SmartHybridPage-D8h7_2-0.js                                   193.28 kB │ gzip:  44.35 kB
+dist/assets/AdminDashboard-zUyQ03Zx.js                                    217.19 kB │ gzip:  20.85 kB
+dist/assets/EmailArchitecturePage-CaaPM7lQ.js                             239.72 kB │ gzip:  18.11 kB
+dist/assets/OfficeConnectPage-TzoEcL7F.js                                 254.79 kB │ gzip:  37.04 kB
+dist/assets/index-CVwFSRUi.js                                             286.02 kB │ gzip:  87.56 kB
+dist/assets/App-BLtxsIg3.js                                               380.68 kB │ gzip: 105.27 kB
+✓ built in 8.94s
+Prerendered 59 pages:
+  /
+  /about/
+  /careers/
+  /contact/
+  /solutions/
+  /privacypolicy/
+  /termsofservice/
+  /cookiepolicy/
+  /resellerpartner/
+  /pricingdemo/
+  /getstarted/
+  /service/microsoft365/
+  /service/google-workspace/
+  /service/officeconnect/
+  /service/smarthybrid/
+  /service/spamfence/
+  /service/wafence/
+  /service/data-loss-prevention/
+  /service/esigner-net/
+  /service/m3c-quantum/
+  /service/m3c-promo/
+  /service/trove/
+  /service/trove-m365/
+  /service/flexcloud-platform/
+  /service/dnssync/
+  /resource/documentation/
+  /resource/support-center/
+  /resource/email-architecture/
+  /resource/email-architecture-docs/
+  /resource/quick-finder/
+  /blog/
+  /blog/access-archived-email-microsoft-365-outage/
+  /blog/how-to-open-eml-file/
+  /blog/m3c-quantum-transactional-email/
+  /blog/trove-m365-email-archiving/
+  /blog/upgrade-to-officeconnect/
+  /blog/ssl-certificate-errors-dotnet/
+  /blog/email-infrastructure-guide/
+  /blog/why-email-infrastructure-is-not-just-another-server/
+  /blog/choosing-email-delivery-stack/
+  /blog/double-opt-in/
+  /blog/free-esp/
+  /blog/avoid-gmail-spam/
+  /blog/email-accounts-expire/
+  /blog/gmail-spam-reasons/
+  /blog/warming-email-list/
+  /blog/big-data-strategies/
+  /blog/shun-purchasing-list/
+  /blog/gmail-tabs-impact/
+  /blog/bulk-mail-best-practices/
+  /blog/unsubscribe-mistakes/
+  /blog/why-spam-folder/
+  /blog/deliverability-best-practices/
+  /blog/extend-outlook-storage-microsoft-365/
+  /blog/find-oldest-gmail-emails/
+  /blog/email-deliverability-best-practices/
+  /blog/avoid-spam-filters/
+  /blog/build-email-list/
+  /blog/microsoft-365-vs-google-workspace/
+
+--- stderr ---
+
+
+Use `read` on the stdout/stderr paths above for the full output.

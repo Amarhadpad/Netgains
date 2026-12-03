@@ -1,0 +1,504 @@
+status: exited
+stdout file: /figaro/tool-output/bash/0/stdout (849344 bytes)
+stderr file: /figaro/tool-output/bash/0/stderr (0 bytes)
+exit code: 0
+
+OUTPUT TRUNCATED: the head-and-tail previews below are INCOMPLETE; the middle is omitted. Complete output is saved at the stdout/stderr paths above. If your task depends on omitted content, you MUST use `read` on the relevant file and follow its continuation offsets through the required content before generating or changing code. Do not guess or infer omitted content from the preview. Reading with bash again can truncate again.
+
+--- stdout (head + tail; full output in file above) ---
+--- analytics references ---
+./Setup_Guide.txt:165:│   ├── analytics-report
+./package-lock.json:233:    "node_modules/@babel/helper-string-parser": {
+./package-lock.json:235:      "resolved": "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz",
+./package-lock.json:369:        "@babel/helper-string-parser": "^7.27.1",
+./package-lock.json:389:        "escape-string-regexp": "^4.0.0",
+./package-lock.json:964:    "node_modules/@floating-ui/core": {
+./package-lock.json:966:      "resolved": "https://registry.npmjs.org/@floating-ui/core/-/core-1.7.5.tgz",
+./package-lock.json:970:        "@floating-ui/utils": "^0.2.11"
+./package-lock.json:973:    "node_modules/@floating-ui/dom": {
+./package-lock.json:975:      "resolved": "https://registry.npmjs.org/@floating-ui/dom/-/dom-1.7.6.tgz",
+./package-lock.json:979:        "@floating-ui/core": "^1.7.5",
+./package-lock.json:980:        "@floating-ui/utils": "^0.2.11"
+./package-lock.json:983:    "node_modules/@floating-ui/react-dom": {
+./package-lock.json:985:      "resolved": "https://registry.npmjs.org/@floating-ui/react-dom/-/react-dom-2.1.8.tgz",
+./package-lock.json:989:        "@floating-ui/dom": "^1.7.6"
+./package-lock.json:996:    "node_modules/@floating-ui/utils": {
+./package-lock.json:998:      "resolved": "https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.11.tgz",
+./package-lock.json:1017:      "resolved": "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz",
+./package-lock.json:1027:      "resolved": "https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz",
+./package-lock.json:1053:      "resolved": "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz",
+./package-lock.json:1148:      "resolved": "https://registry.npmjs.org/@mui/private-theming/-/private-theming-7.3.9.tgz",
+./package-lock.json:1349:      "resolved": "https://registry.npmjs.org/@radix-ui/react-alert-dialog/-/react-alert-dialog-1.1.6.tgz",
+./package-lock.json:1593:      "resolved": "https://registry.npmjs.org/@radix-ui/react-dialog/-/react-dialog-1.1.6.tgz",
+./package-lock.json:1829:        "@radix-ui/react-roving-focus": "1.1.2",
+./package-lock.json:1864:        "@radix-ui/react-roving-focus": "1.1.2",
+./package-lock.json:1961:        "@floating-ui/react-dom": "^2.0.0",
+./package-lock.json:2094:        "@radix-ui/react-roving-focus": "1.1.2",
+./package-lock.json:2114:    "node_modules/@radix-ui/react-roving-focus": {
+./package-lock.json:2116:      "resolved": "https://registry.npmjs.org/@radix-ui/react-roving-focus/-/react-roving-focus-1.1.2.tgz",
+./package-lock.json:2334:        "@radix-ui/react-roving-focus": "1.1.2",
+./package-lock.json:2387:        "@radix-ui/react-roving-focus": "1.1.2",
+./package-lock.json:3471:      "resolved": "https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.0.tgz",
+./package-lock.json:3618:        "string-width": "^4.2.0",
+./package-lock.json:3704:      "resolved": "https://registry.npmjs.org/cosmiconfig/-/cosmiconfig-7.1.0.tgz",
+./package-lock.json:3896:      "resolved": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+./package-lock.json:4143:    "node_modules/escape-string-regexp": {
+./package-lock.json:4145:      "resolved": "https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz",
+./package-lock.json:4289:      "resolved": "https://registry.npmjs.org/has-flag/-/has-flag-4.0.0.tgz",
+./package-lock.json:4449:        "string-convert": "^0.2.0"
+./package-lock.json:4762:      "resolved": "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz",
+./package-lock.json:5533:    "node_modules/string-convert": {
+./package-lock.json:5535:      "resolved": "https://registry.npmjs.org/string-convert/-/string-convert-0.2.1.tgz",
+./package-lock.json:5539:    "node_modules/string-width": {
+./package-lock.json:5541:      "resolved": "https://registry.npmjs.org/string-width/-/string-width-4.2.3.tgz",
+./package-lock.json:5591:      "resolved": "https://registry.npmjs.org/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz",
+./package-lock.json:5921:      "resolved": "https://registry.npmjs.org/warning/-/warning-4.0.3.tgz",
+./package-lock.json:5936:        "string-width": "^4.1.0",
+./package-lock.json:5974:        "string-width": "^4.2.3",
+./readme.txt:20:• SEO optimization and analytics
+./readme.txt:69:• Google Analytics integration
+./readme.txt:228:VITE_GA_MEASUREMENT_ID=G-XXXXXXXXXX
+./supabase/functions/server/index.tsx:451:          value: 'comprehensive email archiving, advanced eDiscovery, and long-term data retention',
+./supabase/functions/server/index.tsx:473:          value: 'compliance-ready data archival, regulatory compliance, and long-term data retention',
+./supabase/functions/server/index.tsx:559:                <ul style="margin: 0; padding-left: 20px; color: #333333; font-size: 15px; line-height: 1.8;">
+./supabase/functions/server/index.tsx:602:                  <td style="padding-bottom: 15px;">
+./supabase/functions/server/index.tsx:615:                  <td style="padding-top: 15px; border-top: 1px solid #e5e5e5;">
+./supabase/functions/server/index.tsx:1418:app.post("/make-server-db37aaf0/blog-comments", async (c) => {
+./supabase/functions/server/index.tsx:1471:app.get("/make-server-db37aaf0/blog-comments", async (c) => {
+./supabase/functions/server/index.tsx:1500:app.get("/make-server-db37aaf0/blog-comments/:id", async (c) => {
+./supabase/functions/server/index.tsx:1527:app.put("/make-server-db37aaf0/blog-comments/:id", async (c) => {
+./supabase/functions/server/index.tsx:1574:app.delete("/make-server-db37aaf0/blog-comments/:id", async (c) => {
+./supabase/functions/server/index.tsx:1609:app.get("/make-server-db37aaf0/blog-comments/article/:slug", async (c) => {
+./supabase/functions/server/email-service.tsx:183:    value: 'comprehensive email archiving, advanced eDiscovery, and long-term data retention',
+./supabase/functions/server/email-service.tsx:205:    value: 'compliance-ready data archival, regulatory compliance, and long-term data retention',
+./supabase/functions/server/email-service.tsx:296:                <ul style="margin: 0; padding-left: 20px; color: #333333; font-size: 15px; line-height: 1.8;">
+./supabase/functions/server/email-service.tsx:339:                  <td style="padding-bottom: 15px;">
+./supabase/functions/server/email-service.tsx:352:                  <td style="padding-top: 15px; border-top: 1px solid #e5e5e5;">
+./nodejs-email-server/package-lock.json:81:        "iceberg-js": "^0.8.1",
+./nodejs-email-server/package-lock.json:335:      "resolved": "https://registry.npmjs.org/debug/-/debug-2.6.9.tgz",
+./nodejs-email-server/package-lock.json:440:      "resolved": "https://registry.npmjs.org/etag/-/etag-1.8.1.tgz",
+./nodejs-email-server/package-lock.json:630:      "resolved": "https://registry.npmjs.org/has-flag/-/has-flag-3.0.0.tgz",
+./nodejs-email-server/package-lock.json:682:    "node_modules/iceberg-js": {
+./nodejs-email-server/package-lock.json:684:      "resolved": "https://registry.npmjs.org/iceberg-js/-/iceberg-js-0.8.1.tgz",
+./nodejs-email-server/package-lock.json:911:      "resolved": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+./nodejs-email-server/server.js:165:    value: 'comprehensive email archiving, advanced eDiscovery, and long-term data retention',
+./nodejs-email-server/server.js:237:                <ul style="margin: 0; padding-left: 20px; color: #333333; font-size: 15px; line-height: 1.8;">
+./nodejs-email-server/server.js:280:                  <td style="padding-bottom: 15px;">
+./nodejs-email-server/server.js:293:                  <td style="padding-top: 15px; border-top: 1px solid #e5e5e5;">
+./src/styles/tailwind.css:57:@utility heading-display {
+./src/styles/tailwind.css:63:@utility heading-hero {
+./src/styles/tailwind.css:69:@utility heading-section {
+./src/styles/tailwind.css:75:@utility heading-card {
+./src/styles/theme.css:70:  --crm-bg-white: #FFFFFF;
+./src/styles/theme.css:71:  --crm-bg-light: #F8F8F8;
+./src/styles/theme.css:72:  --crm-bg-lighter: #F5F5F5;
+./src/styles/theme.css:228:    @apply bg-background text-foreground;
+./src/styles/theme.css:413:    padding-right: 0 !important;
+./src/styles/theme.css:416:  /* Blog-specific styling: Drop cap for first letter of introduction */
+./src/styles/theme.css:417:  .blog-introduction :first-child::first-letter {
+./src/styles/officeconnect-mobile-fix.css:55:    padding-left: max(1rem, env(safe-area-inset-left)) !important;
+./src/styles/officeconnect-mobile-fix.css:56:    padding-right: max(1rem, env(safe-area-inset-right)) !important;
+./src/styles/mobile-fix.css:113:    padding-top: 72px !important; /* Adjust based on mobile header height */
+./src/styles/mobile-fix.css:116:  /* Adjust scroll-padding-top for mobile anchor navigation */
+./src/styles/mobile-fix.css:118:    scroll-padding-top: 72px !important; /* Match body padding-top */
+./src/styles/mobile-fix.css:126:    padding-top: 80px !important; /* Adjust based on desktop header height */
+./src/styles/mobile-fix.css:129:  /* Adjust scroll-padding-top for desktop anchor navigation */
+./src/styles/mobile-fix.css:131:    scroll-padding-top: 80px !important; /* Match body padding-top */
+./src/styles/mobile-fix.css:205:  padding-right: 0 !important;
+./doc_reports/Readme_files/package-lock.json:230:    "node_modules/@babel/helper-string-parser": {
+./doc_reports/Readme_files/package-lock.json:232:      "resolved": "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz",
+./doc_reports/Readme_files/package-lock.json:366:        "@babel/helper-string-parser": "^7.27.1",
+./doc_reports/Readme_files/package-lock.json:386:        "escape-string-regexp": "^4.0.0",
+./doc_reports/Readme_files/package-lock.json:961:    "node_modules/@floating-ui/core": {
+./doc_reports/Readme_files/package-lock.json:963:      "resolved": "https://registry.npmjs.org/@floating-ui/core/-/core-1.7.5.tgz",
+./doc_reports/Readme_files/package-lock.json:967:        "@floating-ui/utils": "^0.2.11"
+./doc_reports/Readme_files/package-lock.json:970:    "node_modules/@floating-ui/dom": {
+./doc_reports/Readme_files/package-lock.json:972:      "resolved": "https://registry.npmjs.org/@floating-ui/dom/-/dom-1.7.6.tgz",
+./doc_reports/Readme_files/package-lock.json:976:        "@floating-ui/core": "^1.7.5",
+./doc_reports/Readme_files/package-lock.json:977:        "@floating-ui/utils": "^0.2.11"
+./doc_reports/Readme_files/package-lock.json:980:    "node_modules/@floating-ui/react-dom": {
+./doc_reports/Readme_files/package-lock.json:982:      "resolved": "https://registry.npmjs.org/@floating-ui/react-dom/-/react-dom-2.1.8.tgz",
+./doc_reports/Readme_files/package-lock.json:986:        "@floating-ui/dom": "^1.7.6"
+./doc_reports/Readme_files/package-lock.json:993:    "node_modules/@floating-ui/utils": {
+./doc_reports/Readme_files/package-lock.json:995:      "resolved": "https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.11.tgz",
+./doc_reports/Readme_files/package-lock.json:1014:      "resolved": "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz",
+./doc_reports/Readme_files/package-lock.json:1024:      "resolved": "https://registry.npmjs.org/@jridgewell/remapping/-/remapping-2.3.5.tgz",
+./doc_reports/Readme_files/package-lock.json:1050:      "resolved": "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz",
+./doc_reports/Readme_files/package-lock.json:1145:      "resolved": "https://registry.npmjs.org/@mui/private-theming/-/private-theming-7.3.9.tgz",
+./doc_reports/Readme_files/package-lock.json:1346:      "resolved": "https://registry.npmjs.org/@radix-ui/react-alert-dialog/-/react-alert-dialog-1.1.6.tgz",
+./doc_reports/Readme_files/package-lock.json:1590:      "resolved": "https://registry.npmjs.org/@radix-ui/react-dialog/-/react-dialog-1.1.6.tgz",
+./doc_reports/Readme_files/package-lock.json:1826:        "@radix-ui/react-roving-focus": "1.1.2",
+./doc_reports/Readme_files/package-lock.json:1861:        "@radix-ui/react-roving-focus": "1.1.2",
+./doc_reports/Readme_files/package-lock.json:1958:        "@floating-ui/react-dom": "^2.0.0",
+./doc_reports/Readme_files/package-lock.json:2091:        "@radix-ui/react-roving-focus": "1.1.2",
+./doc_reports/Readme_files/package-lock.json:2111:    "node_modules/@radix-ui/react-roving-focus": {
+./doc_reports/Readme_files/package-lock.json:2113:      "resolved": "https://registry.npmjs.org/@radix-ui/react-roving-focus/-/react-roving-focus-1.1.2.tgz",
+./doc_reports/Readme_files/package-lock.json:2331:        "@radix-ui/react-roving-focus": "1.1.2",
+./doc_reports/Readme_files/package-lock.json:2384:        "@radix-ui/react-roving-focus": "1.1.2",
+./doc_reports/Readme_files/package-lock.json:3431:      "resolved": "https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.10.0.tgz",
+./doc_reports/Readme_files/package-lock.json:3567:      "resolved": "https://registry.npmjs.org/cosmiconfig/-/cosmiconfig-7.1.0.tgz",
+./doc_reports/Readme_files/package-lock.json:3729:      "resolved": "https://registry.npmjs.org/debug/-/debug-4.4.3.tgz",
+./doc_reports/Readme_files/package-lock.json:3897:    "node_modules/escape-string-regexp": {
+./doc_reports/Readme_files/package-lock.json:3899:      "resolved": "https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-4.0.0.tgz",
+./doc_reports/Readme_files/package-lock.json:4163:        "string-convert": "^0.2.0"
+./doc_reports/Readme_files/package-lock.json:4469:      "resolved": "https://registry.npmjs.org/magic-string/-/magic-string-0.30.21.tgz",
+./doc_reports/Readme_files/package-lock.json:5163:    "node_modules/string-convert": {
+./doc_reports/Readme_files/package-lock.json:5165:      "resolved": "https://registry.npmjs.org/string-convert/-/string-convert-0.2.1.tgz",
+./doc_reports/Readme_files/package-lock.json:5177:      "resolved": "https://registry.npmjs.org/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz",
+./doc_reports/Readme_files/package-lock.json:5469:      "resolved": "https://registry.npmjs.org/warning/-/warning-4.0.3.tgz",
+./src/styles/layout.css:17:    padding-left: 1rem;
+./src/styles/layout.css:18:    padding-right: 1rem;
+./src/styles/layout.css:23:      padding-left: 1.5rem;
+./src/styles/layout.css:24:      padding-right: 1.5rem;
+./src/styles/layout.css:30:      padding-left: 2rem;
+./src/styles/layout.css:31:      padding-right: 2rem;
+./src/styles/layout.css:41:    padding-left: 1rem;
+./src/styles/layout.css:42:    padding-right: 1rem;
+./src/styles/layout.css:47:      padding-left: 1.5rem;
+./src/styles/layout.css:48:      padding-right: 1.5rem;
+./src/styles/layout.css:58:    padding-left: 1rem;
+./src/styles/layout.css:59:    padding-right: 1rem;
+./src/styles/layout.css:64:      padding-left: 1.5rem;
+./src/styles/layout.css:65:      padding-right: 1.5rem;
+./src/styles/layout.css:71:      padding-left: 2rem;
+./src/styles/layout.css:72:      padding-right: 2rem;
+./src/styles/layout.css:87:  .section-spacing-sm {
+./src/styles/layout.css:88:    padding-top: 2rem;
+./src/styles/layout.css:89:    padding-bottom: 2rem;
+./src/styles/layout.css:93:    .section-spacing-sm {
+./src/styles/layout.css:94:      padding-top: 3rem;
+./src/styles/layout.css:95:      padding-bottom: 3rem;
+./src/styles/layout.css:100:    .section-spacing-sm {
+./src/styles/layout.css:101:      padding-top: 4rem;
+./src/styles/layout.css:102:      padding-bottom: 4rem;
+./src/styles/layout.css:106:  .section-spacing-md {
+./src/styles/layout.css:107:    padding-top: 3rem;
+./src/styles/layout.css:108:    padding-bottom: 3rem;
+./src/styles/layout.css:112:    .section-spacing-md {
+./src/styles/layout.css:113:      padding-top: 4rem;
+./src/styles/layout.css:114:      padding-bottom: 4rem;
+./src/styles/layout.css:119:    .section-spacing-md {
+./src/styles/layout.css:120:      padding-top: 5rem;
+./src/styles/layout.css:121:      padding-bottom: 5rem;
+./src/styles/layout.css:125:  .section-spacing-lg {
+./src/styles/layout.css:126:    padding-top: 4rem;
+./src/styles/layout.css:127:    padding-bottom: 4rem;
+./src/styles/layout.css:131:    .section-spacing-lg {
+./src/styles/layout.css:132:      padding-top: 5rem;
+./src/styles/layout.css:133:      padding-bottom: 5rem;
+./src/styles/layout.css:138:    .section-spacing-lg {
+./src/styles/layout.css:139:      padding-top: 6rem;
+./src/styles/layout.css:140:      padding-bottom: 6rem;
+./src/styles/layout.css:261:  .safe-padding-x {
+./src/styles/layout.css:262:    padding-left: max(1rem, env(safe-area-inset-left));
+./src/styles/layout.css:263:    padding-right: max(1rem, env(safe-area-inset-right));
+./src/styles/layout.css:289:  .hover-bg-subtle {
+./src/styles/layout.css:293:  .hover-bg-subtle:hover {
+./src/styles/layout.css:411:    padding-right: 0 !important;
+./src/styles/layout.css:430:  .blog-article-wrapper > div {
+./src/styles/layout.css:435:  .blog-article-wrapper article {
+./src/styles/layout.css:436:    padding-top: 0 !important;
+./src/styles/layout.css:437:    padding-bottom: 0 !important;
+./src/styles/layout.css:441:  .blog-article-wrapper .max-w-\[740px\] {
+./src/styles/layout.css:448:  .blog-article-wrapper .fixed {
+./src/styles/layout.css:453:  .blog-article-wrapper .prose {
+./src/styles/layout.css:463:  /* Reset prose styling for divs that have blog-specific classes */
+./src/styles/layout.css:464:  .prose .bg-gray-50,
+./src/styles/layout.css:465:  .prose .bg-white,
+./src/styles/layout.css:466:  .prose .bg-blue-50,
+./src/styles/layout.css:1726:      padding-top: 0 !important;
+./src/styles/layout.css:1753:  article.bg-white .bg-gradient-to-br *[class*="absolute"],
+./src/styles/layout.css:1754:  article.bg-white .bg-gradient-to-br *[class*="relative"],
+./src/styles/layout.css:1755:  article.bg-white .bg-gradient-to-br .absolute,
+./src/styles/layout.css:1756:  article.bg-white .bg-gradient-to-br .relative {
+./src/styles/layout.css:1760:  article.bg-white .bg-gradient-to-br *[class*="relative"]:not([class*="absolute"]),
+./src/styles/layout.css:1761:  article.bg-white .bg-gradient-to-br .relative:not(.absolute),
+./src/styles/layout.css:1762:  article.bg-white .bg-gradient-to-br > div {
+./src/styles/layout.css:1766:  article.bg-white .bg-gradient-to-br *[class*="transform"],
+./src/styles/layout.css:1767:  article.bg-white .bg-gradient-to-br *[class*="translate"],
+./src/styles/layout.css:1768:  article.bg-white .bg-gradient-to-br *[class*="-translate"] {
+./src/styles/layout.css:1773:  article.bg-white {
+./src/styles/layout.css:1783:  article.bg-white > header {
+./src/styles/layout.css:1795:  article.bg-white h1,
+./src/styles/layout.css:1796:  article.bg-white > header h1 {
+./src/styles/layout.css:1836:  /* These two blog-specific infographic wrappers must be completely isolated from blog article CSS */
+./src/styles/layout.css:1854:  .shun-purchasing-infographic-wrapper {
+./src/styles/layout.css:1865:  article.bg-white .bg-gradient-to-br .absolute,
+./src/styles/layout.css:1866:  article.bg-white .bg-gradient-to-br *[class*="absolute"],
+./src/styles/layout.css:1867:  article.bg-white .infographic-isolation-wrapper .absolute,
+./src/styles/layout.css:1868:  article.bg-white .infographic-isolation-wrapper *[class*="absolute"],
+./src/styles/layout.css:1869:  article.bg-white .shun-purchasing-infographic-wrapper .absolute,
+./src/styles/layout.css:1870:  article.bg-white .shun-purchasing-infographic-wrapper *[class*="absolute"] {
+./src/styles/layout.css:1875:  /* EXCEPTION: Exclude infographic wrappers (.bg-gradient-to-br), infographic-isolation-wrapper, shun-purchasing-infographic-wrapper, and their children */
+./src/styles/layout.css:1876:  article.bg-white *:not(.fixed):not([class*="absolute"]):not(.bg-gradient-to-br):not(.bg-gradient-to-br *):not(.infographic-isolation-wrapper):not(.infographic-isolation-wrapper *):not(.shun-purchasing-infographic-wrapper):not(.shun-purchasing-infographic-wrapper *) {
+./src/styles/layout.css:1881:  article.bg-white,
+./src/styles/layout.css:1884:    padding-top: 0 !important;
+./src/styles/layout.css:1888:  article.bg-white,
+./src/styles/layout.css:1889:  article.bg-white > *,
+./src/styles/layout.css:1890:  article.bg-white header,
+./src/styles/layout.css:1891:  article.bg-white h1 {
+./src/styles/layout.css:1904:  article.bg-white > header .flex.flex-wrap.items-center {
+./src/styles/layout.css:1910:  article.bg-white .mb-10.rounded-lg.overflow-hidden {
+./src/styles/layout.css:1916:  .min-h-screen.bg-white.flex.flex-col {
+./src/styles/layout.css:1922:  article.bg-white nav,
+./src/styles/layout.css:1923:  article.bg-white .border-t {
+./src/styles/layout.css:1928:  article.bg-white [data-projection-id],
+./src/styles/layout.css:1929:  article.bg-white [data-framer-component-type] {
+./src/styles/layout.css:1940:  article.bg-white h1 {
+./src/styles/layout.css:1947:  article.bg-white {
+./src/styles/layout.css:1952:  article.bg-white > header > * {
+./src/styles/layout.css:1959:  article.bg-white > header {
+./src/styles/layout.css:1960:    padding-bottom: 2rem !important;
+./src/styles/layout.css:1965:  article.bg-white > header + * {
+./src/styles/layout.css:1976:  .ng-blog-body-isolated *:not([class*="infographic"]) {
+./src/styles/layout.css:1981:  .ng-blog-body-isolated *::before,
+./src/styles/layout.css:1982:  .ng-blog-body-isolated *::after {
+./src/styles/layout.css:1987:  .ng-blog-body-isolated [class*="diamond"],
+./src/styles/layout.css:1988:  .ng-blog-body-isolated [class*="badge"],
+./src/styles/layout.css:1989:  .ng-blog-body-isolated [class*="floating"],
+./src/styles/layout.css:1990:  .ng-blog-body-isolated .absolute:not([class*="infographic"] .absolute),
+./src/styles/layout.css:1991:  .ng-blog-body-isolated .fixed:not([class*="infographic"] .fixed) {
+./src/styles/layout.css:1998:  .ng-blog-body-isolated [class*="bg-emerald"] [class*="rounded"],
+./src/styles/layout.css:1999:  .ng-blog-body-isolated [class*="bg-blue"] [class*="rounded"],
+./src/styles/layout.css:2000:  .ng-blog-body-isolated [class*="bg-cyan"] [class*="rounded"] {
+./src/styles/layout.css:2005:  .ng-blog-body-isolated .bg-gradient-to-br:not([class*="infographic"]),
+./src/styles/layout.css:2006:  .ng-blog-body-isolated .bg-gradient-to-r:not([class*="infographic"]),
+./src/styles/layout.css:2007:  .ng-blog-body-isolated .bg-gradient-to-l:not([class*="infographic"]) {
+./src/styles/layout.css:2012:  .ng-blog-body-isolated *:not([class*="infographic"]) {
+./src/styles/layout.css:2017:  .ng-blog-body-isolated {
+./src/styles/layout.css:2025:  .ng-blog-body-isolated article .border-t,
+./src/styles/layout.css:2026:  .ng-blog-body-isolated article nav,
+./src/styles/layout.css:2027:  .ng-blog-body-isolated article button {
+./src/styles/layout.css:2032:  .ng-blog-body-isolated [class*="Microsoft365VsGoogleWorkspaceInfographic"],
+./src/styles/layout.css:2033:  .ng-blog-body-isolated [class*="Microsoft365VsGoogleWorkspaceInfographic"] * {
+./src/styles/layout.css:2038:  .ng-blog-body-isolated [class*="Microsoft365VsGoogleWorkspaceInfographic"] *::before,
+./src/styles/layout.css:2039:  .ng-blog-body-isolated [class*="Microsoft365VsGoogleWorkspaceInfographic"] *::after {
+./src/styles/layout.css:2050:  .ng-blog-no-grey-bg *[class*="bg-gray"],
+./src/styles/layout.css:2051:  .ng-blog-no-grey-bg *[class*="bg-slate"],
+./src/styles/layout.css:2052:  .ng-blog-no-grey-bg *[class*="bg-neutral"],
+./src/styles/layout.css:2053:  .ng-blog-no-grey-bg .bg-gray-50,
+./src/styles/layout.css:2054:  .ng-blog-no-grey-bg .bg-gray-100,
+./src/styles/layout.css:2055:  .ng-blog-no-grey-bg .bg-slate-50,
+./src/styles/layout.css:2056:  .ng-blog-no-grey-bg .bg-neutral-50 {
+./src/styles/layout.css:2062:  .ng-blog-no-grey-bg *[class*="hover:bg-gray"]:hover,
+./src/styles/layout.css:2063:  .ng-blog-no-grey-bg *[class*="hover:bg-slate"]:hover {
+./src/styles/layout.css:2068:  .ng-blog-no-grey-bg *[class*="border-gray"],
+./src/styles/layout.css:2069:  .ng-blog-no-grey-bg .border-gray-200 {
+./src/styles/layout.css:2074:  .ng-blog-no-grey-bg div.rounded-lg,
+./src/styles/layout.css:2075:  .ng-blog-no-grey-bg div.border {
+./src/styles/layout.css:2081:  .ng-blog-no-grey-bg blockquote,
+./src/styles/layout.css:2082:  .ng-blog-no-grey-bg .prose blockquote {
+./src/styles/layout.css:2088:  .ng-blog-no-grey-bg article + div,
+./src/styles/layout.css:2089:  .ng-blog-no-grey-bg .border.rounded-lg.p-6 {
+./src/styles/layout.css:2094:  .ng-blog-no-grey-bg nav button,
+./src/styles/layout.css:2095:  .ng-blog-no-grey-bg nav .group {
+./src/styles/layout.css:2100:  .ng-blog-no-grey-bg nav button:hover,
+./src/styles/layout.css:2101:  .ng-blog-no-grey-bg nav .group:hover {
+./src/styles/layout.css:2107:  .ng-blog-no-grey-bg pre,
+./src/styles/layout.css:2108:  .ng-blog-no-grey-bg code.bg-gray-900 {
+./src/styles/layout.css:2113:  .ng-blog-no-grey-bg code:not(pre code) {
+./src/styles/layout.css:2117:  /* NUCLEAR OPTION: Target all divs with bg-gray classes inside blog wrapper */
+./src/styles/layout.css:2118:  .ng-blog-no-grey-bg div[class~="bg-gray-50"],
+./src/styles/layout.css:2119:  .ng-blog-no-grey-bg div[class~="bg-gray-100"],
+./src/styles/layout.css:2120:  .ng-blog-no-grey-bg section[class~="bg-gray-50"] {
+./src/styles/layout.css:2125:  .ng-blog-no-grey-bg .border.border-gray-200.rounded-lg.p-6,
+./src/styles/layout.css:2126:  .ng-blog-no-grey-bg .border.border-gray-200.rounded-lg.p-5 {
+./src/styles/layout.css:2131:  .ng-blog-no-grey-bg .grid > div[class*="bg-gray"] {
+./src/styles/layout.css:2136:  .ng-blog-no-grey-bg .space-y-6 > div[class*="bg-gray"],
+./src
+
+[truncated: omitted lines 300-5351 (798218 bytes, bytes 25564-823781)]
+
+colors"
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:792:        subtitle="Compare the best transactional email services for reliable delivery, APIs, SMTP integration, analytics, scalability, security, and business communication."
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:910://           <p className="mb-4 text-gray-900 font-semibold leading-relaxed first-paragraph">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:915://           <p className="mb-4 text-gray-900 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:920://           <p className="text-gray-900 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:928://           <div className="bg-gray-50 border border-gray-200 rounded-lg p-6 mb-8">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:973://                   href="#monitoring-and-hygiene"
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:976://                     document.getElementById('monitoring-and-hygiene')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1032://             <p className="text-gray-900 font-semibold mb-8 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1043://                 <p className="text-gray-700 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1054://                 <p className="text-gray-700 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1065://                 <p className="text-gray-700 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1091://             <p className="text-lg text-gray-700 mb-6 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1098://             <div className="bg-gray-50 border border-gray-200 rounded-lg p-8 mb-8">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1104://                 <table className="w-full border-collapse bg-white rounded-lg overflow-hidden">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1106://                     <tr className="bg-gray-100">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1132://                     <tr className="border-b border-gray-200 bg-gray-50">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1146://                     <tr className="border-b border-gray-200 bg-gray-50">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1178://                   <p className="text-gray-700 leading-relaxed mb-4">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1196://                     <div className="bg-white border border-gray-200 rounded-lg p-4">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1205://                     <div className="bg-white border border-gray-200 rounded-lg p-4">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1214://                     <div className="bg-white border border-gray-200 rounded-lg p-4">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1234://           <div id="monitoring-and-hygiene">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1237://             <p className="text-lg text-gray-700 mb-6 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1244://               <div className="bg-white border border-gray-200 rounded-lg p-6">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1271://               <div className="bg-white border border-gray-200 rounded-lg p-6">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1324://             <p className="text-lg text-gray-700 mb-8 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1330://               <div className="bg-white rounded-lg p-6 border-l-4 border-[#219E4A]">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1342://               <div className="bg-white rounded-lg p-6 border-l-4 border-[#F9B21D]">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1354://               <div className="bg-white rounded-lg p-6 border-l-4 border-[#0060b4]">
+./src/app/components/blog/articles/EmailInfrastructureBestPractices.tsx:1383://               <button className="bg-white text-[#0060b4] px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:17:    <div className="min-h-screen bg-gradient-to-br from-gray-50 to-gray-100 flex items-center justify-center p-4 sm:p-6 md:p-8">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:18:      <div className="w-full max-w-[720px] bg-white rounded-xl sm:rounded-2xl shadow-2xl p-4 sm:p-6 md:p-8">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:35:            <div className="bg-gradient-to-br from-yellow-50 to-yellow-100 rounded-lg sm:rounded-xl p-4 sm:p-6 shadow-lg border-2 border-yellow-300">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:37:                <div className="bg-yellow-400 text-yellow-900 rounded-full w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center font-bold text-base sm:text-lg flex-shrink-0">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:70:              <div className="bg-yellow-50 border border-yellow-300 rounded-lg p-2.5 sm:p-3">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:76:                  <li className="font-mono bg-white rounded px-2 py-1 break-all">UntrustedRoot</li>
+./src/app/components/infographics/SSLCertificateInfographic.tsx:77:                  <li className="font-mono bg-white rounded px-2 py-1 break-all">NotTimeValid</li>
+./src/app/components/infographics/SSLCertificateInfographic.tsx:78:                  <li className="font-mono bg-white rounded px-2 py-1 break-all">RemoteCertificateNameMismatch</li>
+./src/app/components/infographics/SSLCertificateInfographic.tsx:79:                  <li className="font-mono bg-white rounded px-2 py-1 break-all">"The SSL connection could not be established"</li>
+./src/app/components/infographics/SSLCertificateInfographic.tsx:94:            <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-lg sm:rounded-xl p-4 sm:p-6 shadow-lg border-2 border-blue-300">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:96:                <div className="bg-blue-400 text-blue-900 rounded-full w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center font-bold text-base sm:text-lg flex-shrink-0">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:108:                  <div className="bg-blue-200 rounded-full w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center mx-auto mb-1.5 sm:mb-2">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:111:                  <p className="text-[10px] sm:text-xs text-gray-700 font-medium leading-tight">Check certificate details</p>
+./src/app/components/infographics/SSLCertificateInfographic.tsx:114:                  <div className="bg-blue-200 rounded-full w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center mx-auto mb-1.5 sm:mb-2">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:117:                  <p className="text-[10px] sm:text-xs text-gray-700 font-medium leading-tight">Debug HTTPS request</p>
+./src/app/components/infographics/SSLCertificateInfographic.tsx:120:                  <div className="bg-blue-200 rounded-full w-10 h-10 sm:w-12 sm:h-12 flex items-center justify-center mx-auto mb-1.5 sm:mb-2">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:123:                  <p className="text-[10px] sm:text-xs text-gray-700 font-medium leading-tight">Analyze certificate chain</p>
+./src/app/components/infographics/SSLCertificateInfographic.tsx:157:            <div className="bg-gradient-to-br from-green-50 to-green-100 rounded-lg sm:rounded-xl p-4 sm:p-6 shadow-lg border-2 border-green-300">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:159:                <div className="bg-green-400 text-green-900 rounded-full w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center font-bold text-base sm:text-lg flex-shrink-0">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:208:        <div className="bg-gradient-to-br from-gray-50 to-gray-100 rounded-lg sm:rounded-xl p-4 sm:p-6 border border-gray-200 shadow-md">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:218:                  <th className="text-left py-2 px-2 sm:px-3 font-bold text-gray-700 bg-gray-200">Issue</th>
+./src/app/components/infographics/SSLCertificateInfographic.tsx:219:                  <th className="text-left py-2 px-2 sm:px-3 font-bold text-gray-700 bg-gray-200">Solution</th>
+./src/app/components/infographics/SSLCertificateInfographic.tsx:223:                <tr className="border-b border-gray-200 hover:bg-white transition-colors">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:232:                <tr className="border-b border-gray-200 hover:bg-white transition-colors">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:241:                <tr className="border-b border-gray-200 hover:bg-white transition-colors">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:250:                <tr className="border-b border-gray-200 hover:bg-white transition-colors">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:259:                <tr className="border-b border-gray-200 hover:bg-white transition-colors">
+./src/app/components/infographics/SSLCertificateInfographic.tsx:268:                <tr className="hover:bg-white transition-colors">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:127:          <div className="bg-gray-50 border border-gray-200 rounded-lg p-6 mb-8">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:191:                  href="#making-choice" 
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:231:          <p className="text-gray-900 font-semibold mb-6 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:242:              "Monitoring & Analytics - Real-time tracking of delivery, bounces, and engagement",
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:270:                <p className="text-gray-900 font-semibold mb-4 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:275:                <p className="text-gray-900 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:284:                <div className="bg-white border border-gray-200 rounded-lg p-5">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:294:                <div className="bg-white border border-gray-200 rounded-lg p-5">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:304:                <div className="bg-white border border-gray-200 rounded-lg p-5">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:332:          <p className="text-gray-900 font-semibold mb-6 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:377:          <p className="text-gray-900 font-semibold mb-8 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:385:            <div className="rounded-xl p-8 border-2 bg-white border-gray-200 shadow-sm">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:473:                  <span>Real-time analytics & monitoring</span>
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:516:            <div className="bg-white rounded-lg p-6 border-l-4 border-[#0060b4]">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:521:              <p className="text-gray-700 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:527:            <div className="bg-white rounded-lg p-6 border-l-4 border-[#219E4A]">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:532:              <p className="text-gray-700 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:538:            <div className="bg-white rounded-lg p-6 border-l-4 border-[#F9B21D]">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:543:              <p className="text-gray-700 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:549:            <div className="bg-white rounded-lg p-6 border-l-4 border-[#0060b4]">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:554:              <p className="text-gray-700 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:560:            <div className="bg-white rounded-lg p-6 border-l-4 border-[#CE2232]">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:565:              <p className="text-gray-700 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:577:        <BlogSection variant="white" id="making-choice">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:582:          <p className="text-gray-900 font-semibold mb-6 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:588:          <p className="text-gray-900 font-semibold mb-6 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:738://           <div className="bg-gray-50 border border-gray-200 rounded-lg p-6 mb-8">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:794://                   href="#making-choice" 
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:830://           <p className="text-gray-900 font-semibold mb-6 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:841://               "Monitoring & Analytics - Real-time tracking of delivery, bounces, and engagement",
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:867://                 <p className="text-gray-900 font-semibold mb-4 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:871://                 <p className="text-gray-900 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:879://                 <div className="bg-white border border-gray-200 rounded-lg p-5">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:887://                 <div className="bg-white border border-gray-200 rounded-lg p-5">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:895://                 <div className="bg-white border border-gray-200 rounded-lg p-5">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:919://           <p className="text-gray-900 font-semibold mb-6 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:958://           <p className="text-gray-900 font-semibold mb-8 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:965://             <div className="rounded-xl p-8 border-2 bg-white border-gray-200 shadow-sm">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1045://                   <span>Real-time analytics & monitoring</span>
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1078://             <div className="bg-white rounded-lg p-6 border-l-4 border-[#0060b4]">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1080://               <p className="text-gray-700 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1086://             <div className="bg-white rounded-lg p-6 border-l-4 border-[#219E4A]">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1088://               <p className="text-gray-700 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1094://             <div className="bg-white rounded-lg p-6 border-l-4 border-[#F9B21D]">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1096://               <p className="text-gray-700 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1102://             <div className="bg-white rounded-lg p-6 border-l-4 border-[#0060b4]">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1104://               <p className="text-gray-700 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1110://             <div className="bg-white rounded-lg p-6 border-l-4 border-[#CE2232]">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1112://               <p className="text-gray-700 font-semibold leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1123://         <BlogSection variant="white" id="making-choice">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1126://           <p className="text-gray-900 font-semibold mb-6 leading-relaxed">
+./src/app/components/blog/articles/EmailInfrastructureGuide.tsx:1132://           <p className="text-gray-900 font-semibold mb-6 leading-relaxed">
+./src/app/components/dnssync/UseCases.tsx:73:                  className="bg-white rounded-2xl shadow-xl border-2 border-gray-100 overflow-hidden hover:shadow-2xl transition-shadow duration-300"
+./src/app/components/dnssync/UseCases.tsx:101:                      <div className="mb-6 bg-cyan-50 border-l-4 border-cyan-500 rounded p-4">
+./src/app/components/dnssync/UseCases.tsx:111:                            <div key={idx} className="inline-flex items-center gap-2 bg-green-100 text-green-800 px-3 py-2 rounded-full text-sm">
+--- search verification ---
+./doc_reports/SEO_TITLES_META_DESCRIPTIONS_GUIDE.md:966:- Google Search Console - Search appearance
+./doc_reports/SEO_TITLES_META_DESCRIPTIONS_GUIDE.md:1070:- Review Google Search Console data
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:671:- Test robots.txt with Google Search Console robots.txt tester
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:770:  - [ ] Test with Google Search Console
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:797:- [ ] **Search Console submission**
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:798:  - [ ] Submit sitemap to Google Search Console
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:816:  - [ ] Monitor Google Search Console coverage
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:867:1. **Google Search Console**
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:885:   - Google Search Console robots.txt tester
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:918:- [ ] Review Google Search Console for sitemap errors
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:948:✅ Enable better monitoring in Search Console  
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:952:**Monitor in Google Search Console:**
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:960:- 0 sitemap errors in Search Console
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:978:3. **Set up monitoring in Google Search Console**
+./doc_reports/SEO_SITEMAP_IMPLEMENTATION_GUIDE.md:985:3. **Optimize based on Search Console data**
+./doc_reports/SEO_CONTENT_AUDIT_REPORT.md:634:Monitor: Google Analytics + Search Console (30-90 days post-deployment)
+./doc_reports/SEO_SITEMAP_DOCUMENTATION_INDEX.md:202:- Google Search Console
+./doc_reports/SEO_SITEMAP_DOCUMENTATION_INDEX.md:230:- Google Search Console
+./doc_reports/SEO_SITEMAP_DOCUMENTATION_INDEX.md:344:- [ ] Submit to Google Search Console
+./doc_reports/SEO_SITEMAP_DOCUMENTATION_INDEX.md:348:- [ ] Monitor Google Search Console daily (Week 1)
+./doc_reports/SEO_SITEMAP_DOCUMENTATION_INDEX.md:361:- ✅ 0 errors in Google Search Console
+./doc_reports/SEO_SITEMAP_DOCUMENTATION_INDEX.md:427:- [Google Search Console](https://search.google.com/search-console) - Submit and monitor sitemaps
+./doc_reports/SEO_SITEMAP_DOCUMENTATION_INDEX.md:469:- ✅ Google Search Console best practices
+./doc_reports/SITEMAP_STRUCTURE_DIAGRAM.md:422:- [ ] Submit to Google Search Console
+./doc_reports/SEO_IMPLEMENTATION_CHECKLIST.md:455:6. ✅ Validate with Google Search Console
+./doc_reports/DEVELOPER_HANDOFF_SEO_SITEMAP.md:162:- Google Search Console: Add property → Sitemaps → Submit
+./doc_reports/DEVELOPER_HANDOFF_SEO_SITEMAP.md:241:- [ ] Submitted to Google Search Console
+./doc_reports/DEVELOPER_HANDOFF_SEO_SITEMAP.md:338:- Check Google Search Console for sitemap errors
+./doc_reports/DEVELOPER_HANDOFF_SEO_SITEMAP.md:355:### **Sitemap Not Showing in Search Console**
+./doc_reports/DEVELOPER_HANDOFF_SEO_SITEMAP.md:358:3. Manually submit in Search Console
+./doc_reports/DEVELOPER_HANDOFF_SEO_SITEMAP.md:368:### **Sitemap Errors in Search Console**
+./doc_reports/DEVELOPER_HANDOFF_SEO_SITEMAP.md:395:✅ No errors in Google Search Console  
+./doc_reports/Readme_files/SEO_AUDIT_GOOGLE_WORKSPACE.md:668:- [ ] Google Search Console - Submit sitemap
+./doc_reports/Readme_files/README_CONTACT_SYSTEM.md:176:- [ ] Verify SEO tags with Google Search Console
+./doc_reports/Readme_files/SITEMAP_STATIC_SERVING_CONFIRMED.md:147:### Test 5: Google Search Console Validation
+./doc_reports/Readme_files/SITEMAP_STATIC_SERVING_CONFIRMED.md:148:1. Go to Google Search Console
+./doc_reports/Readme_files/SITEMAP_STATIC_SERVING_CONFIRMED.md:281:- [ ] Submit to Google Search Console
+./doc_reports/Readme_files/DEPLOYMENT_REQUIREMENTS.md:593:### 4. Google Search Console
+./doc_reports/Readme_files/DEPLOYMENT_REQUIREMENTS.md:804:- [ ] Submit sitemap to Google Search Console
+./doc_reports/Readme_files/DEPLOYMENT_REQUIREMENTS.md:810:- [ ] Configure Search Console email alerts
+./doc_reports/Readme_files/DEPLOYMENT_REQUIREMENTS.md:972:- [Google Search Console](https://search.google.com/search-console)
+./doc_reports/Readme_files/LEGACY_URL_MAPPING.md:291:- ✅ Google Search Console should be updated with URL mappings
+./doc_reports/Readme_files/LEGACY_URL_MAPPING.md:300:1. ✅ Submit new sitemap to Google Search Console
+./doc_reports/Readme_files/LEGACY_URL_MAPPING.md:303:4. ✅ Monitor Google Search Console for crawl errors
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:25:- 0 errors in Google Search Console sitemap report
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:103:- [ ] Test with Google Search Console robots.txt tester
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:281:- Google Search Console Robots.txt Tester
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:346:- [ ] **Google Search Console**
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:373:**Google Search Console Steps:**
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:393:- [ ] Monitor Google Search Console daily
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:423:- [ ] Monitor Google Search Console for new errors
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:471:| **Google Search Console** | Sitemap submission, monitoring | Free |
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:514:✅ No critical errors in Search Console  
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:527:| **Sitemap Errors** | 0 | Google Search Console |
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:529:| **Pages Indexed** | 95%+ within 30 days | Google Search Console coverage report |
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:530:| **Crawl Errors** | < 5 (non-critical) | Google Search Console |
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:543:- Regular monitoring in Google Search Console
+./doc_reports/SEO_IMPLEMENTATION_ROADMAP.md:645:- [ ] Submitted to Google Search Console
+./doc_reports/HEADING_HIERARCHY_AUDIT_REPORT.md:537:   - Google Search Console - HTML improvements report
+./doc_reports/Readme_files/SITEMAP_DEPLOYMENT_GUIDE.md:114:### 1. Google Search Console
+./doc_reports/Readme_files/SITEMAP_DEPLOYMENT_GUIDE.md:198:5. Resubmit to Google Search Console
+./doc_reports/Readme_files/SITEMAP_DEPLOYMENT_GUIDE.md:202:- **Weekly**: Check Google Search Console coverage
+./doc_reports/Readme_files/SITEMAP_DEPLOYMENT_GUIDE.md:218:- Monitor indexing in Search Console
+./doc_reports/Readme_files/SITEMAP_DEPLOYMENT_GUIDE.md:244:**Google Search Console**:
+./doc_reports/Readme_files/SITEMAP_DEPLOYMENT_GUIDE.md:270:1. Manually submit in Google Search Console
+./doc_reports/Readme_files/SITEMAP_DEPLOYMENT_GUIDE.md:281:4. Request indexing manually in Search Console
+./doc_reports/Readme_files/SITEMAP_DEPLOYMENT_GUIDE.md:288:- **Google Search Console**: https://search.google.com/search-console
+./doc_reports/Readme_files/TECHNICAL_SPECIFICATIONS.md:778:- Google Search Console: https://search.google.com/search-console
+./doc_reports/Readme_files/PRE_DEPLOYMENT_CHECKLIST.md:338:- [ ] Submit sitemap to Google Search Console
+./doc_reports/Readme_files/QUICK_DEPLOYMENT_GUIDE.md:168:✅ Submit sitemap: `https://netgains.com/sitemap.xml` to Google Search Console  
+./doc_reports/Readme_files/QUICK_DEPLOYMENT_GUIDE.md:177:✅ Check Search Console for indexing issues  
+--- possible verification files ---
+robots.txt
+
+--- stderr ---
+
+
+Use `read` on the stdout/stderr paths above for the full output.

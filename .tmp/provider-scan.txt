@@ -1,0 +1,391 @@
+status: exited
+stdout file: /figaro/tool-output/bash/7/stdout (50553 bytes)
+stderr file: /figaro/tool-output/bash/7/stderr (0 bytes)
+exit code: 0
+
+--- stdout ---
+SUPABASE CONFIG
+Netgains_website/utils/supabase/info.tsx:3:export const projectId = "efrehhkjmormfhcbbozn"
+Netgains_website/utils/supabase/info.tsx:4:export const publicAnonKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVmcmVoaGtqbW9ybWZoY2Jib3puIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzA4ODc5NDYsImV4cCI6MjA4NjQ2Mzk0Nn0.6eUk_7IRt4YYzjxPnFYsHZBwrisPMN3sOHR1wZvz-d8"
+Netgains_website/Setup_Guide.txt:44:SUPABASE_URL=your_supabase_project_url
+Netgains_website/Setup_Guide.txt:45:SUPABASE_ANON_KEY=your_supabase_anon_key
+Netgains_website/nodejs-email-server/SETUP-GUIDE.md:68:   - **Project URL** → `SUPABASE_URL`
+Netgains_website/nodejs-email-server/SETUP-GUIDE.md:69:   - **Service Role Key** → `SUPABASE_SERVICE_ROLE_KEY`
+Netgains_website/nodejs-email-server/SETUP-GUIDE.md:86:SUPABASE_URL=https://your-project-ref.supabase.co
+Netgains_website/nodejs-email-server/SETUP-GUIDE.md:87:SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+Netgains_website/nodejs-email-server/SETUP-GUIDE.md:111:   ✓ SUPABASE_URL is set
+Netgains_website/nodejs-email-server/SETUP-GUIDE.md:112:   ✓ SUPABASE_SERVICE_ROLE_KEY is set
+Netgains_website/nodejs-email-server/SETUP-GUIDE.md:339:- Verify `SUPABASE_URL` is correct (check for typos)
+Netgains_website/nodejs-email-server/SETUP-GUIDE.md:340:- Ensure `SUPABASE_SERVICE_ROLE_KEY` has permissions
+Netgains_website/nodejs-email-server/SETUP-GUIDE.md:388:- [x] Using `SUPABASE_SERVICE_ROLE_KEY` (not anon key)
+Netgains_website/nodejs-email-server/test-connection.js:14:  'SUPABASE_URL',
+Netgains_website/nodejs-email-server/test-connection.js:15:  'SUPABASE_SERVICE_ROLE_KEY',
+Netgains_website/nodejs-email-server/test-connection.js:42:  process.env.SUPABASE_URL,
+Netgains_website/nodejs-email-server/test-connection.js:43:  process.env.SUPABASE_SERVICE_ROLE_KEY
+Netgains_website/nodejs-email-server/TROUBLESHOOTING.md:45:   - Should be: `https://[project].supabase.co/functions/v1/make-server-db37aaf0/contact-submissions`
+Netgains_website/nodejs-email-server/TROUBLESHOOTING.md:213:  - SUPABASE_URL
+Netgains_website/nodejs-email-server/TROUBLESHOOTING.md:234:   - Copy "Project URL" → `SUPABASE_URL`
+Netgains_website/nodejs-email-server/TROUBLESHOOTING.md:235:   - Copy "service_role" secret → `SUPABASE_SERVICE_ROLE_KEY`
+Netgains_website/nodejs-email-server/README.md:52:   SUPABASE_URL=https://your-project.supabase.co
+Netgains_website/nodejs-email-server/README.md:53:   SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
+Netgains_website/nodejs-email-server/README.md:261:- Check `SUPABASE_URL` is correct
+Netgains_website/nodejs-email-server/README.md:262:- Verify `SUPABASE_SERVICE_ROLE_KEY` has permissions
+Netgains_website/nodejs-email-server/README.md:286:✅ Use SUPABASE_SERVICE_ROLE_KEY (not public anon key)  
+Netgains_website/nodejs-email-server/quick-start.sh:61:    echo "│ 1. SUPABASE_URL - Your Supabase project URL                │"
+Netgains_website/nodejs-email-server/quick-start.sh:62:    echo "│ 2. SUPABASE_SERVICE_ROLE_KEY - Service role key            │"
+Netgains_website/nodejs-email-server/quick-start.sh:135:    echo "║   2. Check SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY        ║"
+Netgains_website/nodejs-email-server/diagnose.js:18:  'SUPABASE_URL',
+Netgains_website/nodejs-email-server/diagnose.js:19:  'SUPABASE_SERVICE_ROLE_KEY',
+Netgains_website/nodejs-email-server/diagnose.js:44:  process.env.SUPABASE_URL,
+Netgains_website/nodejs-email-server/diagnose.js:45:  process.env.SUPABASE_SERVICE_ROLE_KEY
+Netgains_website/nodejs-email-server/diagnose.js:59:      console.log('   → Check SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY');
+Netgains_website/nodejs-email-server/server.js:17:  'SUPABASE_URL',
+Netgains_website/nodejs-email-server/server.js:18:  'SUPABASE_SERVICE_ROLE_KEY',
+Netgains_website/nodejs-email-server/server.js:43:  process.env.SUPABASE_URL,
+Netgains_website/nodejs-email-server/server.js:44:  process.env.SUPABASE_SERVICE_ROLE_KEY
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_IMPLEMENTATION_SUMMARY.md:69:/SUPABASE_JOB_LISTINGS_SCHEMA.md
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_IMPLEMENTATION_SUMMARY.md:75:/SUPABASE_JOB_LISTINGS_API.md
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_IMPLEMENTATION_SUMMARY.md:134:   - 📋 **Action Required:** Run SQL from `/SUPABASE_JOB_LISTINGS_SCHEMA.md`
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_IMPLEMENTATION_SUMMARY.md:138:   - 📋 **Action Required:** Add code from `/SUPABASE_JOB_LISTINGS_API.md`
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_IMPLEMENTATION_SUMMARY.md:148:3. Copy the SQL from `/SUPABASE_JOB_LISTINGS_SCHEMA.md` (lines 12-80)
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_IMPLEMENTATION_SUMMARY.md:157:2. Copy the job listings handlers from `/SUPABASE_JOB_LISTINGS_API.md` (lines 26-300)
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_IMPLEMENTATION_SUMMARY.md:532:   - File: `/SUPABASE_JOB_LISTINGS_SCHEMA.md`
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_IMPLEMENTATION_SUMMARY.md:536:   - File: `/SUPABASE_JOB_LISTINGS_API.md`
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_COMPLETE_GUIDE.md:115:3. Copy SQL from `/SUPABASE_JOB_LISTINGS_SCHEMA.md` (lines 14-64)
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_COMPLETE_GUIDE.md:128:2. Copy job listings handlers from `/SUPABASE_JOB_LISTINGS_API.md`
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_COMPLETE_GUIDE.md:214:| **Database Schema** | SQL scripts, RLS policies, indexes | `/SUPABASE_JOB_LISTINGS_SCHEMA.md` |
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_COMPLETE_GUIDE.md:215:| **API Documentation** | Edge Function code, endpoints, testing | `/SUPABASE_JOB_LISTINGS_API.md` |
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_COMPLETE_GUIDE.md:225:| Database Queries | `/SUPABASE_JOB_LISTINGS_SCHEMA.md` (lines 217-315) |
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_COMPLETE_GUIDE.md:226:| API Testing | `/SUPABASE_JOB_LISTINGS_API.md` |
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_COMPLETE_GUIDE.md:228:| Security Measures | `/SUPABASE_JOB_LISTINGS_SCHEMA.md` (lines 318-356) |
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_COMPLETE_GUIDE.md:448:4. Test endpoint: `curl https://YOUR_PROJECT.supabase.co/functions/v1/make-server-db37aaf0/job-listings`
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_COMPLETE_GUIDE.md:567:- Database Schema: `/SUPABASE_JOB_LISTINGS_SCHEMA.md`
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_COMPLETE_GUIDE.md:568:- API Docs: `/SUPABASE_JOB_LISTINGS_API.md`
+Netgains_website/doc_reports/Readme_files/README.md:40:- **Supabase Account** - [Sign up](https://supabase.com/)
+Netgains_website/doc_reports/Readme_files/README.md:87:1. Go to [Supabase Dashboard](https://app.supabase.com/)
+Netgains_website/doc_reports/Readme_files/README.md:180:VITE_SUPABASE_URL=your_supabase_project_url
+Netgains_website/doc_reports/Readme_files/README.md:181:VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+Netgains_website/doc_reports/Readme_files/README.md:190:3. Copy the "Project URL" → Use as `VITE_SUPABASE_URL`
+Netgains_website/doc_reports/Readme_files/README.md:191:4. Copy the "anon/public" key → Use as `VITE_SUPABASE_ANON_KEY`
+Netgains_website/doc_reports/Readme_files/README.md:199:SUPABASE_URL=your_supabase_project_url
+Netgains_website/doc_reports/Readme_files/README.md:200:SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key
+Netgains_website/doc_reports/Readme_files/README.md:477:- Verify SUPABASE_SERVICE_ROLE_KEY is correct (not anon key)
+Netgains_website/doc_reports/Readme_files/README.md:592:| `VITE_SUPABASE_URL` | Yes | Supabase project URL | `https://xyz.supabase.co` |
+Netgains_website/doc_reports/Readme_files/README.md:593:| `VITE_SUPABASE_ANON_KEY` | Yes | Supabase anonymous key | `eyJhbGc...` |
+Netgains_website/doc_reports/Readme_files/README.md:600:| `SUPABASE_URL` | Yes | Supabase project URL | `https://xyz.supabase.co` |
+Netgains_website/doc_reports/Readme_files/README.md:601:| `SUPABASE_SERVICE_ROLE_KEY` | Yes | Supabase service role key | `eyJhbGc...` |
+Netgains_website/doc_reports/Readme_files/README.md:625:- [Supabase Documentation](https://supabase.com/docs)
+Netgains_website/doc_reports/Readme_files/EMAIL-SERVICE-ARCHITECTURE.md:136:  `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/contact-submissions`,
+Netgains_website/doc_reports/Readme_files/EMAIL-SERVICE-ARCHITECTURE.md:141:      'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/doc_reports/Readme_files/EMAIL-SERVICE-ARCHITECTURE.md:297:SUPABASE_URL                # Supabase project URL
+Netgains_website/doc_reports/Readme_files/EMAIL-SERVICE-ARCHITECTURE.md:298:SUPABASE_SERVICE_ROLE_KEY   # Service role key (NOT anon key)
+Netgains_website/doc_reports/Readme_files/EMAIL-SERVICE-ARCHITECTURE.md:473:Uses: SUPABASE_ANON_KEY (public)
+Netgains_website/doc_reports/Readme_files/EMAIL-SERVICE-ARCHITECTURE.md:478:Uses: SUPABASE_SERVICE_ROLE_KEY (private)
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_SCHEMA.md:418:const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_SCHEMA.md:559:- [Supabase RLS Documentation](https://supabase.com/docs/guides/auth/row-level-security)
+Netgains_website/doc_reports/Readme_files/MIGRATION-SUMMARY.md:141:SUPABASE_URL=https://your-project.supabase.co
+Netgains_website/doc_reports/Readme_files/MIGRATION-SUMMARY.md:142:SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
+Netgains_website/doc_reports/Readme_files/MIGRATION-SUMMARY.md:215:SUPABASE_URL              # Your Supabase project URL
+Netgains_website/doc_reports/Readme_files/MIGRATION-SUMMARY.md:216:SUPABASE_SERVICE_ROLE_KEY # Service role key (NOT anon key!)
+Netgains_website/doc_reports/Readme_files/MIGRATION-SUMMARY.md:363:- Verify SUPABASE_URL is correct
+Netgains_website/doc_reports/Readme_files/MIGRATION-SUMMARY.md:364:- Ensure SUPABASE_SERVICE_ROLE_KEY has permissions
+Netgains_website/doc_reports/Readme_files/MIGRATION-SUMMARY.md:402:- ✅ Using SUPABASE_SERVICE_ROLE_KEY (not anon key)
+Netgains_website/doc_reports/Readme_files/TROUBLESHOOTING-STEPS.md:51:SUPABASE_URL=https://your-project.supabase.co
+Netgains_website/doc_reports/Readme_files/TROUBLESHOOTING-STEPS.md:52:SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
+Netgains_website/doc_reports/Readme_files/TROUBLESHOOTING-STEPS.md:60:- **SUPABASE_URL**: Supabase Dashboard → Settings → API → Project URL
+Netgains_website/doc_reports/Readme_files/TROUBLESHOOTING-STEPS.md:61:- **SUPABASE_SERVICE_ROLE_KEY**: Supabase Dashboard → Settings → API → service_role (secret key)
+Netgains_website/doc_reports/Readme_files/TROUBLESHOOTING-STEPS.md:242:**Solution:** Check your SUPABASE_SERVICE_ROLE_KEY
+Netgains_website/doc_reports/Readme_files/URL_DOCUMENTATION.md:105:**Base URL**: `https://{projectId}.supabase.co/functions/v1/make-server-db37aaf0`
+Netgains_website/doc_reports/Readme_files/URL_DOCUMENTATION.md:213:3. **Environment Variables**: Backend endpoints use `projectId` and `publicAnonKey` imported from `/utils/supabase/info`.
+Netgains_website/doc_reports/Readme_files/URL_DOCUMENTATION.md:215:4. **Authentication**: All API requests to backend use Bearer token authentication with `publicAnonKey`.
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:13:**Base Path:** `https://{projectId}.supabase.co/functions/v1/make-server-db37aaf0/`
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:43:const supabaseUrl = Deno.env.get('SUPABASE_URL') || '';
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:44:const supabaseKey = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') || '';
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:299:GET https://{projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:300:Authorization: Bearer {publicAnonKey}
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:333:GET https://{projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings/active
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:334:Authorization: Bearer {publicAnonKey}
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:367:POST https://{projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:368:Authorization: Bearer {publicAnonKey}
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:409:PUT https://{projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings/{uuid}
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:410:Authorization: Bearer {publicAnonKey}
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:445:PUT https://{projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings/{uuid}/disable
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:446:Authorization: Bearer {publicAnonKey}
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:471:DELETE https://{projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings/{uuid}
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:472:Authorization: Bearer {publicAnonKey}
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:530:  'https://{projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings' \
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:531:  -H 'Authorization: Bearer {publicAnonKey}'
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:537:  'https://{projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings/active' \
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:538:  -H 'Authorization: Bearer {publicAnonKey}'
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:544:  'https://{projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings' \
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:545:  -H 'Authorization: Bearer {publicAnonKey}' \
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:577:- `SUPABASE_URL`
+Netgains_website/doc_reports/Readme_files/SUPABASE_JOB_LISTINGS_API.md:578:- `SUPABASE_SERVICE_ROLE_KEY`
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_DEPLOYMENT_CHECKLIST.md:48:- [ ] Copy SQL from `/SUPABASE_JOB_LISTINGS_SCHEMA.md` (lines 14-64)
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_DEPLOYMENT_CHECKLIST.md:88:- [ ] Copy sample data INSERT from `/SUPABASE_JOB_LISTINGS_SCHEMA.md` (lines 171-211)
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_DEPLOYMENT_CHECKLIST.md:111:- [ ] Open `/SUPABASE_JOB_LISTINGS_API.md`
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_DEPLOYMENT_CHECKLIST.md:158:URL: https://YOUR_PROJECT.supabase.co/functions/v1/make-server-db37aaf0
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_DEPLOYMENT_CHECKLIST.md:165:curl https://YOUR_PROJECT.supabase.co/functions/v1/make-server-db37aaf0/job-listings/active
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_DEPLOYMENT_CHECKLIST.md:174:  https://YOUR_PROJECT.supabase.co/functions/v1/make-server-db37aaf0/job-listings
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_DEPLOYMENT_CHECKLIST.md:364:  https://YOUR_PROJECT.supabase.co/functions/v1/make-server-db37aaf0/job-listings
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_DEPLOYMENT_CHECKLIST.md:439:- Database: `/SUPABASE_JOB_LISTINGS_SCHEMA.md`
+Netgains_website/doc_reports/Readme_files/JOB_POSTINGS_DEPLOYMENT_CHECKLIST.md:440:- API: `/SUPABASE_JOB_LISTINGS_API.md`
+Netgains_website/readme.txt:226:VITE_SUPABASE_URL=your_supabase_project_url
+Netgains_website/readme.txt:227:VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+Netgains_website/readme.txt:234:SUPABASE_URL=your_supabase_project_url
+Netgains_website/readme.txt:235:SUPABASE_SERVICE_ROLE_KEY=your_service_role_key
+Netgains_website/supabase/functions/server/kv_store.tsx:10:// View at https://supabase.com/dashboard/project/efrehhkjmormfhcbbozn/database/tables
+Netgains_website/supabase/functions/server/kv_store.tsx:16:  Deno.env.get("SUPABASE_URL"),
+Netgains_website/supabase/functions/server/kv_store.tsx:17:  Deno.env.get("SUPABASE_SERVICE_ROLE_KEY"),
+Netgains_website/supabase/functions/server/index.tsx:13:const supabaseUrl = Deno.env.get('SUPABASE_URL')!;
+Netgains_website/supabase/functions/server/index.tsx:14:const supabaseServiceKey = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
+Netgains_website/src/app/components/admin/CreateJobModal.tsx:93:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/components/admin/CreateJobModal.tsx:95:      const url = `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings`;
+Netgains_website/src/app/components/admin/CreateJobModal.tsx:104:            'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/pages/DebugPartnerPage.tsx:17:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/DebugPartnerPage.tsx:32:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/partner-applications`,
+Netgains_website/src/app/pages/DebugPartnerPage.tsx:37:            'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/src/app/pages/DebugPartnerPage.tsx:55:          `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/partner-applications`,
+Netgains_website/src/app/pages/DebugPartnerPage.tsx:59:              'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/src/app/pages/DebugPartnerPage.tsx:89:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/DebugPartnerPage.tsx:92:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/partner-applications`,
+Netgains_website/src/app/pages/DebugPartnerPage.tsx:96:            'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/src/app/components/admin/EditJobModal.tsx:104:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/components/admin/EditJobModal.tsx:107:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings/${job.id}`,
+Netgains_website/src/app/components/admin/EditJobModal.tsx:111:            'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/doc_reports/Readme_files/QUICK_SETUP_GUIDE.md:347:- `/SUPABASE_JOB_LISTINGS_SCHEMA.md` - Database details
+Netgains_website/doc_reports/Readme_files/QUICK_SETUP_GUIDE.md:348:- `/SUPABASE_JOB_LISTINGS_API.md` - API reference
+Netgains_website/src/app/pages/ResellerPartnerPage.tsx:66:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/ResellerPartnerPage.tsx:72:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/partner-applications`,
+Netgains_website/src/app/pages/ResellerPartnerPage.tsx:77:            'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/src/app/components/signin/RegistrationScreen.tsx:133:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/components/signin/RegistrationScreen.tsx:164:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/partner-applications`,
+Netgains_website/src/app/components/signin/RegistrationScreen.tsx:168:            'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/components/officeconnect/Hero.tsx:100:               pdfUrl="https://efrehhkjmormfhcbbozn.supabase.co/storage/v1/object/public/doc/OfficeConnect-Brochure-India-SaaS.pdf"
+Netgains_website/src/app/components/blog-v2/CommentForm.tsx:3:import { projectId, publicAnonKey } from '/utils/supabase/info';
+Netgains_website/src/app/components/blog-v2/CommentForm.tsx:26:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/blog-comments`,
+Netgains_website/src/app/components/blog-v2/CommentForm.tsx:31:            'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/components/blog-v2/CommentList.tsx:3:import { projectId, publicAnonKey } from '/utils/supabase/info';
+Netgains_website/src/app/components/blog-v2/CommentList.tsx:34:          `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/blog-comments/article/${articleSlug}`,
+Netgains_website/src/app/components/blog-v2/CommentList.tsx:39:              'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/components/infographics/JobPostingsSystemInfographic.tsx:486:              href="/SUPABASE_JOB_LISTINGS_SCHEMA.md"
+Netgains_website/src/app/components/solutions/SolutionsHero.tsx:43:            fileUrl="https://efrehhkjmormfhcbbozn.supabase.co/storage/v1/object/public/doc/netgains_saas_solutions_20260221072628%20(1).pptx"
+Netgains_website/src/app/components/contact/ContactPage.tsx:282:        const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/components/contact/ContactPage.tsx:286:          `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/contact-submissions`,
+Netgains_website/src/app/components/contact/ContactPage.tsx:291:              'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/src/app/components/careers/OpenPositions.tsx:70:        const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/components/careers/OpenPositions.tsx:73:          `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings/active`,
+Netgains_website/src/app/components/careers/OpenPositions.tsx:77:              'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/components/careers/OpenPositions.tsx:164:                See <code className="bg-blue-100 px-2 py-0.5 rounded">/SUPABASE_JOB_LISTINGS_API.md</code> for setup instructions.
+Netgains_website/src/app/components/careers/ApplyForRole.tsx:99:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/components/careers/ApplyForRole.tsx:121:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/career-applications`,
+Netgains_website/src/app/components/careers/ApplyForRole.tsx:126:            'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/src/app/components/dnssync/HeroDNSSyncInteractive.tsx:131:                pdfUrl="https://efrehhkjmormfhcbbozn.supabase.co/storage/v1/object/public/doc/NetGains_DNSSync_V1.0.pdf"
+Netgains_website/src/app/pages/JobPostingsArchitecturePage.tsx:51:              href="/SUPABASE_JOB_LISTINGS_SCHEMA.md"
+Netgains_website/src/app/pages/JobPostingsArchitecturePage.tsx:72:              href="/SUPABASE_JOB_LISTINGS_API.md"
+Netgains_website/src/app/pages/JobPostingsArchitecturePage.tsx:124:                    <a href="/SUPABASE_JOB_LISTINGS_SCHEMA.md" target="_blank" className="hover:text-blue-600">
+Netgains_website/src/app/pages/JobPostingsArchitecturePage.tsx:129:                    <a href="/SUPABASE_JOB_LISTINGS_API.md" target="_blank" className="hover:text-blue-600">
+Netgains_website/src/app/pages/AdminDashboard.tsx:160:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:163:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/partner-applications`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:167:            'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/src/app/pages/AdminDashboard.tsx:221:        const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:224:          `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/contact-submissions`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:228:              'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/src/app/pages/AdminDashboard.tsx:275:        const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:278:          `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/career-applications`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:282:              'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/src/app/pages/AdminDashboard.tsx:332:        const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:335:          `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/blog-comments`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:339:              'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:387:        const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:390:          `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:394:              'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:516:        const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:519:          `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/career-applications/${item.id}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:523:              'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/src/app/pages/AdminDashboard.tsx:561:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:570:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/${endpoint}/${id}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:574:            'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:645:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:654:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/${endpoint}/${id}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:658:            'Authorization': `Bearer ${publicAnonKey}`
+Netgains_website/src/app/pages/AdminDashboard.tsx:760:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:763:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/partner-applications`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:767:            'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:810:        const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:812:          `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:816:              'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:845:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:848:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings/${jobId}/status`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:852:            'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:876:      const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:879:        `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/job-listings/${jobId}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:883:            'Authorization': `Bearer ${publicAnonKey}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:1473:                                  const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+Netgains_website/src/app/pages/AdminDashboard.tsx:1475:                                    `https://${projectId}.supabase.co/functions/v1/make-server-db37aaf0/career-applications/${career.id}`,
+Netgains_website/src/app/pages/AdminDashboard.tsx:1478:                                      headers: { 'Authorization': `Bearer ${publicAnonKey}` }
+Netgains_website/src/app/pages/AdminDashboard.tsx:1518:                                  const { projectId, publicAnonKey } = await import('/utils/supabase/info');
+OTHER PROVIDER-LIKE TOKENS
+Netgains_website/doc_reports/Readme_files/GOOGLE_ANALYTICS_SETUP.md:8:✅ **Active Measurement ID:** `G-ES9DCFWZJL`  
+Netgains_website/doc_reports/Readme_files/GOOGLE_ANALYTICS_SETUP.md:20:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GOOGLE_ANALYTICS_SETUP.md:25:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GOOGLE_ANALYTICS_SETUP.md:188:2. **Verify Measurement ID** - Ensure `G-ES9DCFWZJL` is correct in `index.html`
+Netgains_website/doc_reports/Readme_files/GOOGLE_ANALYTICS_SETUP.md:196:- The hook calls `gtag('config', 'G-ES9DCFWZJL', { page_path: '/path' })` on every route change
+Netgains_website/doc_reports/Readme_files/GOOGLE_ANALYTICS_SETUP.md:203:1. **Update `/index.html`** - Replace `G-ES9DCFWZJL` in both script URLs and config
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:28:    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:34:      gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:60:Measurement ID: G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:80:  Position 1: <script async src="...gtag.js?id=G-ES9DCFWZJL">
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:135:  └─ Command: gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:136:  └─ Measurement ID: G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:166:   - ✅ URL includes `id=G-ES9DCFWZJL`
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:177:  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:182:    gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:203:✅ GA4 script FOUND: googletagmanager.com/gtag/js?id=G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:221:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:226:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:309:| **Script URL** | `https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL` | Search for "gtag" in source |
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:310:| **Measurement ID** | `G-ES9DCFWZJL` | Verify in script URL |
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:327:✅ Measurement ID: `G-ES9DCFWZJL`  
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_PREDICTION.md:365:# Should output: G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_SUMMARY.md:25:    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_SUMMARY.md:30:      gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_SUMMARY.md:59:| Measurement ID correct | ✅ YES | G-ES9DCFWZJL |
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_SUMMARY.md:109:  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_SUMMARY.md:114:    gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_SUMMARY.md:132:  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_SUMMARY.md:137:    gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/DEPLOYMENT_REQUIREMENTS.md:692:<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+Netgains_website/doc_reports/Readme_files/DEPLOYMENT_REQUIREMENTS.md:697:  gtag('config', 'G-XXXXXXXXXX');
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VERIFICATION_REPORT.md:6:**Measurement ID:** G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VERIFICATION_REPORT.md:35:11:   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VERIFICATION_REPORT.md:41:17:     gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VERIFICATION_REPORT.md:78:Step 5: Config called (line 17) - gtag('config', 'G-ES9DCFWZJL')
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VERIFICATION_REPORT.md:126:  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VERIFICATION_REPORT.md:131:    gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VERIFICATION_REPORT.md:197:    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VERIFICATION_REPORT.md:202:      gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VERIFICATION_REPORT.md:271:| Correct Measurement ID? | ✅ YES | `G-ES9DCFWZJL` |
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VERIFICATION_REPORT.md:310:    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VERIFICATION_REPORT.md:315:      gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GOOGLE_ANALYTICS_VERIFICATION.md:5:**Measurement ID:** `G-ES9DCFWZJL`
+Netgains_website/doc_reports/Readme_files/GOOGLE_ANALYTICS_VERIFICATION.md:32:  const GA_MEASUREMENT_ID = 'G-ES9DCFWZJL';
+Netgains_website/doc_reports/Readme_files/GOOGLE_ANALYTICS_VERIFICATION.md:75:│   ├── Initializes with G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GOOGLE_ANALYTICS_VERIFICATION.md:143:Google Analytics initialized with ID: G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GOOGLE_ANALYTICS_VERIFICATION.md:236:✅ Measurement ID correctly configured (G-ES9DCFWZJL)  
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_CHECKER.js:78:      const configPattern = /gtag\s*\(\s*['"]config['"]\s*,\s*['"]G-ES9DCFWZJL['"]/gi;
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_CHECKER.js:84:      console.log(`Found: ${configCount} gtag('config', 'G-ES9DCFWZJL') call(s)`);
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_CHECKER.js:294:      console.log('│ <script async src="...gtag.js?id=G-ES9DCFWZJL">        │');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_CHECKER.js:299:      console.log('│   gtag("config", "G-ES9DCFWZJL");                       │');
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:7:**Measurement ID:** G-ES9DCFWZJL  
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:17:| Measurement ID | ✅ **PASS** | `G-ES9DCFWZJL` configured |
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:36:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:42:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:51:- ✓ Measurement ID `G-ES9DCFWZJL` is correct
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:87:    window.gtag('config', 'G-ES9DCFWZJL', {
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:181:5. ✅ Initial `gtag('config', 'G-ES9DCFWZJL')` fires
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:184:8. ✅ `gtag('config', 'G-ES9DCFWZJL', { page_path: '/' })` sends page view
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:190:4. ✅ `gtag('config', 'G-ES9DCFWZJL', { page_path: '/services' })` fires
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:229:- ❌ Measurement ID `G-ES9DCFWZJL` is incorrect or inactive
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:258:gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:261:gtag('config', 'G-ES9DCFWZJL', { 'debug_mode': true });
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:286:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:359:- [ ] Measurement ID is `G-ES9DCFWZJL`
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:379:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_SOURCE_CODE_AUDIT.md:381:gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DIAGNOSTIC_SCRIPT.js:68:    expected: 'G-ES9DCFWZJL'
+Netgains_website/doc_reports/Readme_files/GA4_DIAGNOSTIC_SCRIPT.js:75:      if (id === 'G-ES9DCFWZJL') {
+Netgains_website/doc_reports/Readme_files/GA4_DIAGNOSTIC_SCRIPT.js:78:        console.warn('⚠️ Unexpected Measurement ID: ' + id + ' (Expected: G-ES9DCFWZJL)');
+Netgains_website/doc_reports/Readme_files/GA4_DIAGNOSTIC_SCRIPT.js:129:  console.log('   • https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DIAGNOSTIC_SCRIPT.js:217:  console.log('  gtag("config", "G-ES9DCFWZJL", { page_path: "/path" })');
+Netgains_website/doc_reports/Readme_files/GA4_DIAGNOSTIC_SCRIPT.js:301:Expected Measurement ID: G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA4_DIAGNOSTIC_SCRIPT.js:314:  └─ Match: ${results.checks.measurementId.ids.includes('G-ES9DCFWZJL') ? 'YES ✓' : 'NO ✗'}
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:33:4. Search for: `G-ES9DCFWZJL`
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:38:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:43:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:63:| `https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL` | 200 | script | ✅ Should load |
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:140:2. Select your property with ID `G-ES9DCFWZJL`
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:163:- You've enabled debug mode: `gtag('config', 'G-ES9DCFWZJL', { debug_mode: true });`
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:230:1. **Wrong Measurement ID** → Verify `G-ES9DCFWZJL` is correct
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:308:    window.gtag('config', 'G-ES9DCFWZJL', {
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:363:- Verify Measurement ID is `G-ES9DCFWZJL`
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:386:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:391:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:416:    window.gtag('config', 'G-ES9DCFWZJL', {
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_INSTRUCTIONS.md:429:**Measurement ID:** G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/README.md:184:VITE_GA_MEASUREMENT_ID=G-XXXXXXXXXX
+Netgains_website/doc_reports/Readme_files/README.md:594:| `VITE_GA_MEASUREMENT_ID` | No | Google Analytics ID | `G-XXXXXXXXXX` |
+Netgains_website/doc_reports/Readme_files/GA4_HTML_AUDIT_SUMMARY.md:39:  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_HTML_AUDIT_SUMMARY.md:44:    gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_HTML_AUDIT_SUMMARY.md:82:  <script async src="...gtag.js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_HTML_AUDIT_SUMMARY.md:83:  <script async src="...gtag.js?id=G-ES9DCFWZJL"></script> <!-- ❌ Duplicate -->
+Netgains_website/doc_reports/Readme_files/GA4_HTML_AUDIT_SUMMARY.md:98:✅ Measurement ID: G-ES9DCFWZJL ⭐ CORRECT
+Netgains_website/doc_reports/Readme_files/GA4_HTML_AUDIT_SUMMARY.md:142:  console.log(id === 'G-ES9DCFWZJL' ? '✅ Correct ID' : '❌ Wrong ID: ' + id);
+Netgains_website/doc_reports/Readme_files/GA4_HTML_AUDIT_SUMMARY.md:200:✅ Measurement ID is G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA4_HTML_AUDIT_SUMMARY.md:270:**Measurement ID:** G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_AUDIT.js:205:      const configPattern = /gtag\s*\(\s*['"]config['"]\s*,\s*['"]G-ES9DCFWZJL['"]\s*\)/i;
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_AUDIT.js:211:        console.log('❌ gtag("config", "G-ES9DCFWZJL") NOT FOUND');
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_AUDIT.js:214:        console.log('✅ gtag("config", "G-ES9DCFWZJL") FOUND');
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_AUDIT.js:215:        console.log('   Measurement ID: G-ES9DCFWZJL ✓');
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_AUDIT.js:402:Measurement ID: G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_AUDIT.js:464:    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_HTML_STRUCTURE_AUDIT.js:469:      gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA_INTEGRATION_STATUS.md:15:| **Measurement ID** | ✅ Configured | `G-ES9DCFWZJL` |
+Netgains_website/doc_reports/Readme_files/GA_INTEGRATION_STATUS.md:28:const GA_MEASUREMENT_ID = 'G-ES9DCFWZJL';
+Netgains_website/doc_reports/Readme_files/GA_INTEGRATION_STATUS.md:98:G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA_INTEGRATION_STATUS.md:110:✅ Google Analytics initialized with ID: G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA_INTEGRATION_STATUS.md:181:- [x] Measurement ID configured (G-ES9DCFWZJL)
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:39:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:51:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:78:  const configs = (html.match(/gtag\(['"]config['"], ['"]G-ES9DCFWZJL['"]/g) || []).length;
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:109:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:112:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:119:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:121:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:143:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:148:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:183:- [ ] Search "gtag('config', 'G-ES9DCFWZJL')" → found ONCE
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:212:3. **Wrong Measurement ID** - Verify `G-ES9DCFWZJL` in GA4 Admin
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:258:    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:263:      gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_FIX_GUIDE.md:281:**Measurement ID:** G-ES9DCFWZJL  
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_SUMMARY.md:4:**Measurement ID:** G-ES9DCFWZJL  
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_SUMMARY.md:81:**Fix:** Confirm `G-ES9DCFWZJL` is correct
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_SUMMARY.md:89:✓ View Source → <script async src="...gtag.js?id=G-ES9DCFWZJL">
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_SUMMARY.md:160:            │   └─ Verify G-ES9DCFWZJL in GA4 Admin
+Netgains_website/doc_reports/Readme_files/GA4_AUDIT_SUMMARY.md:178:Measurement ID: [ ] Correct (G-ES9DCFWZJL)  [ ] Wrong/Missing
+Netgains_website/doc_reports/Readme_files/GA4_QUICK_DIAGNOSTIC.md:32:**Expected:** `https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL`
+Netgains_website/doc_reports/Readme_files/GA4_QUICK_DIAGNOSTIC.md:107:- Wrong Measurement ID (should be `G-ES9DCFWZJL`)
+Netgains_website/doc_reports/Readme_files/GA4_QUICK_DIAGNOSTIC.md:142:3. Verify Measurement ID is: G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA4_QUICK_DIAGNOSTIC.md:213:**Measurement ID:** G-ES9DCFWZJL
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:4:**Measurement ID:** G-ES9DCFWZJL  
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:34:10:     <!-- Google tag (gtag.js) -->\n11:     <script async src=\"https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL\"></script>\n12:     <script>\n13:       window.dataLayer = window.dataLayer || [];\n14:       function gtag(){dataLayer.push(arguments);}\n15:       gtag('js', new Date());\n16: \n17:       gtag('config', 'G-ES9DCFWZJL');\n18:     </script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:58:│   <script async src="...gtag.js?id=G-ES9DCFWZJL">  │  ← DUPLICATE #1
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:63:│     gtag('config', 'G-ES9DCFWZJL');                 │
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:67:│   <script async src="...gtag.js?id=G-ES9DCFWZJL">  │  ← DUPLICATE #2
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:69:│     gtag('config', 'G-ES9DCFWZJL');                 │
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:97:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:109:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:126:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:131:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:211:      const configMatches = (html.match(/gtag\s*\(\s*['"]config['"]\s*,\s*['"]G-ES9DCFWZJL['"]/g) || []).length;
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:212:      console.log(`gtag('config', 'G-ES9DCFWZJL') calls found: ${configMatches}`);
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:250:gtag('config', 'G-ES9DCFWZJL') calls found: 1
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:311:  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:314:    gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:318:  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:320:    gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:339:  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:344:    gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:426:<script async src="https://www.googletagmanager.com/gtag/js?id=G-ES9DCFWZJL"></script>
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:437:  gtag('config', 'G-ES9DCFWZJL');
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:481:- [ ] Search "gtag('config', 'G-ES9DCFWZJL')" in source → found exactly ONCE
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:522:3. Verify Measurement ID is `G-ES9DCFWZJL` in both code and GA4 Admin
+Netgains_website/doc_reports/Readme_files/GA4_DUPLICATE_AUDIT_REPORT.md:532:2. Count `gtag('config', 'G-ES9DCFWZJL')` occurrences
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VISUAL_GUIDE.md:31:  │   ║   gtag('config', 'G-ES9DCFWZJL');           ║   │
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VISUAL_GUIDE.md:83:  │   ║   gtag('config', 'G-ES9DCFWZJL');           ║   │
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VISUAL_GUIDE.md:212:17          gtag('config', 'G-ES9DCFWZJL');        ← ✅ CONFIG
+Netgains_website/doc_reports/Readme_files/GA4_PLACEMENT_VISUAL_GUIDE.md:265:- [x] Measurement ID correct: `G-ES9DCFWZJL`
+Netgains_website/readme.txt:228:VITE_GA_MEASUREMENT_ID=G-XXXXXXXXXX
+
+--- stderr ---

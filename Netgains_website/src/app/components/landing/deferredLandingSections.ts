@@ -1,0 +1,12 @@
+export { LandingStats } from './LandingStats';
+export { LandingValueProposition } from './LandingValueProposition';
+export { LandingServices } from './LandingServices';
+export { LandingFeaturedProducts } from './LandingFeaturedProducts';
+export { LandingInnovations } from './LandingInnovations';
+export { LandingWhyChoose } from './LandingWhyChoose';
+export { LandingTrustCompliance } from './LandingTrustCompliance';
+export { LandingTestimonials } from './LandingTestimonials';
+export { LandingInsights } from './LandingInsights';
+export { LandingCTA } from './LandingCTA';
+export { FloatingQuickFinder } from './FloatingQuickFinder';
+export { Footer } from '../shared/Footer';

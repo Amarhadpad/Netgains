@@ -1,0 +1,1192 @@
+status: exited
+stdout file: /figaro/tool-output/bash/6/stdout (65524 bytes)
+stderr file: /figaro/tool-output/bash/6/stderr (0 bytes)
+exit code: 0
+
+OUTPUT TRUNCATED: the head-and-tail previews below are INCOMPLETE; the middle is omitted. Complete output is saved at the stdout/stderr paths above. If your task depends on omitted content, you MUST use `read` on the relevant file and follow its continuation offsets through the required content before generating or changing code. Do not guess or infer omitted content from the preview. Reading with bash again can truncate again.
+
+--- stdout (head + tail; full output in file above) ---
+--- article router ---
+import { Header } from '../components/shared/Header';
+import { Footer } from '../components/shared/Footer';
+import { Breadcrumb } from '../components/shared/Breadcrumb';
+import { ArticleContent } from '../components/blog-v2/ArticleContent';
+import { BlogSidebar } from '../components/blog-v2/BlogSidebar';
+
+interface BlogArticlePageProps {
+  onNavigate?: (page: string) => void;
+}
+
+export function BlogArticlePage({ onNavigate }: BlogArticlePageProps) {
+  // Article data
+  const articleData = {
+    title: "The Ultimate Guide to Enterprise Email Security in 2025",
+    date: "December 28, 2024",
+    author: "NetGains Team",
+    authorLink: "#",
+    readingTime: "8 mins read",
+    featuredImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjeWJlcnNlY3VyaXR5JTIwZW1haWx8ZW58MXx8fHwxNzY3MTcwMjAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+    category: "Security",
+    categories: ["Security", "Best Practices", "Enterprise"],
+    tags: ["email-security", "cybersecurity", "enterprise", "compliance", "data-protection", "phishing"],
+    authorBio: "The NetGains Team consists of email infrastructure experts with decades of combined experience building scalable email systems.",
+    authorAvatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400",
+  };
+
+  // Popular posts for sidebar
+  const popularPosts = [
+    {
+      title: "10 Email Deliverability Best Practices for High Volume Senders",
+      onClick: () => console.log('Navigate to post 1'),
+    },
+    {
+      title: "GDPR Compliance: Essential Email Archiving Requirements",
+      onClick: () => console.log('Navigate to post 2'),
+    },
+    {
+      title: "Migrating to Cloud Email: A Step-by-Step Checklist",
+      onClick: () => console.log('Navigate to post 3'),
+    },
+    {
+      title: "Understanding DLP: Data Loss Prevention for Email",
+      onClick: () => console.log('Navigate to post 4'),
+    },
+    {
+      title: "How to Choose Between Microsoft 365 and Google Workspace",
+      onClick: () => console.log('Navigate to post 5'),
+    },
+  ];
+
+  // Blog articles for search (sample data - this would come from a shared source in production)
+  const blogArticles = [
+    { id: 'email-infrastructure-guide', title: 'Building Enterprise Email Infrastructure: A Complete Guide for 2025' },
+    { id: 'email-security-guide', title: 'The Ultimate Guide to Enterprise Email Security in 2025' },
+    { id: 'deliverability-best-practices', title: '10 Email Deliverability Best Practices for High Volume Senders' },
+    { id: 'gdpr-compliance', title: 'GDPR Compliance: Essential Email Archiving Requirements' },
+    { id: 'cloud-migration', title: 'Migrating to Cloud Email: A Step-by-Step Checklist' },
+  ];
+
+  // Navigation
+  const prevPost = {
+    title: "5 Common Email Security Mistakes and How to Avoid Them",
+    onClick: () => console.log('Navigate to previous post'),
+  };
+
+  const nextPost = {
+    title: "Building a Resilient Email Infrastructure for Growing Businesses",
+    onClick: () => console.log('Navigate to next post'),
+  };
+
+  // Article content
+  const articleContent = (
+    <>
+      <p>
+        Email remains the primary attack vector for cybercriminals, with over 90% of cyber attacks beginning with a phishing email. As we enter 2025, enterprise organizations face increasingly sophisticated threats that require comprehensive security strategies beyond traditional spam filters.
+      </p>
+
+      <p>
+        In this comprehensive guide, we'll explore the essential components of modern email security, from advanced threat protection to compliance requirements, helping your organization build a robust defense against evolving cyber threats.
+      </p>
+
+      <h2>Why Email Security Matters More Than Ever</h2>
+
+      <p>
+        The landscape of email-based threats has evolved dramatically. Today's attackers use AI-powered phishing campaigns, business email compromise (BEC), and sophisticated social engineering tactics that can bypass traditional security measures.
+      </p>
+
+      <p>
+        According to recent industry research, the average cost of a successful email-based attack has reached $4.5 million, not including reputational damage and regulatory fines. For enterprise organizations handling sensitive customer data, the stakes have never been higher.
+      </p>
+
+      <h3>The Modern Threat Landscape</h3>
+
+      <ul>
+        <li><strong>Advanced Phishing:</strong> AI-generated emails that mimic legitimate communication with unprecedented accuracy</li>
+        <li><strong>Ransomware Delivery:</strong> Malicious attachments and links that deploy encryption-based attacks</li>
+        <li><strong>Business Email Compromise:</strong> Targeted attacks on executives and finance teams</li>
+        <li><strong>Account Takeover:</strong> Credential theft leading to unauthorized access</li>
+        <li><strong>Data Exfiltration:</strong> Insider threats and compromised accounts leaking sensitive information</li>
+      </ul>
+
+      <h2>Essential Components of Enterprise Email Security</h2>
+
+      <p>
+        Building comprehensive email security requires a multi-layered approach. Here are the critical components every enterprise should implement:
+      </p>
+
+      <h3>1. Advanced Threat Protection (ATP)</h3>
+
+      <p>
+        Modern ATP solutions go beyond signature-based detection, using machine learning and behavioral analysis to identify zero-day threats. Key features include:
+      </p>
+
+      <ul>
+        <li>Real-time URL scanning and rewriting</li>
+        <li>Safe attachment sandboxing</li>
+        <li>Impersonation protection</li>
+        <li>Behavioral analytics</li>
+      </ul>
+
+      <h3>2. Data Loss Prevention (DLP)</h3>
+
+      <p>
+        DLP policies prevent sensitive information from leaving your organization through email. Implementation should focus on:
+      </p>
+
+      <ol>
+        <li>Identifying sensitive data types (PII, financial data, intellectual property)</li>
+        <li>Creating automated classification rules</li>
+        <li>Implementing encryption for sensitive communications</li>
+        <li>Monitoring and auditing data flows</li>
+      </ol>
+
+      <blockquote>
+        "The most effective email security strategies combine advanced technology with comprehensive user education. Technology alone cannot stop determined attackers—your employees are your first line of defense." - Chief Information Security Officer, Fortune 500 Company
+      </blockquote>
+
+      <h3>3. Email Authentication Protocols</h3>
+
+      <p>
+        Proper email authentication prevents spoofing and improves deliverability. Essential protocols include:
+      </p>
+
+      <ul>
+        <li><strong>SPF (Sender Policy Framework):</strong> Specifies authorized sending servers</li>
+        <li><strong>DKIM (DomainKeys Identified Mail):</strong> Cryptographic email signing</li>
+        <li><strong>DMARC (Domain-based Message Authentication):</strong> Policy enforcement and reporting</li>
+      </ul>
+
+      <h2>Compliance and Regulatory Requirements</h2>
+
+      <p>
+        Enterprise email security must address various regulatory frameworks depending on your industry and geographic location:
+      </p>
+
+      <h3>Key Compliance Standards</h3>
+
+      <ul>
+        <li><strong>GDPR:</strong> European data protection requirements for email communications</li>
+        <li><strong>HIPAA:</strong> Healthcare information security and privacy standards</li>
+        <li><strong>SOC 2:</strong> Trust service criteria for service organizations</li>
+        <li><strong>ISO 27001:</strong> Information security management systems</li>
+      </ul>
+
+      <p>
+        Meeting these standards requires documented policies, regular audits, encrypted communications, and comprehensive email archiving solutions.
+      </p>
+
+      <h2>Best Practices for Implementation</h2>
+
+      <p>
+        Successfully implementing enterprise email security requires careful planning and execution:
+      </p>
+
+      <ol>
+        <li><strong>Conduct a Security Audit:</strong> Assess current vulnerabilities and gaps</li>
+        <li><strong>Develop Comprehensive Policies:</strong> Create clear acceptable use and security policies</li>
+        <li><strong>Implement Multi-Factor Authentication:</strong> Add an extra layer of account protection</li>
+        <li><strong>Deploy Email Filtering:</strong> Use AI-powered spam and malware detection</li>
+        <li><strong>Enable Encryption:</strong> Protect sensitive communications in transit and at rest</li>
+        <li><strong>Regular Security Training:</strong> Educate employees on recognizing threats</li>
+        <li><strong>Monitor and Respond:</strong> Implement 24/7 security monitoring</li>
+        <li><strong>Regular Testing:</strong> Conduct phishing simulations and security assessments</li>
+      </ol>
+
+      <h2>Choosing the Right Email Security Solution</h2>
+
+      <p>
+        When evaluating email security vendors, consider these critical factors:
+      </p>
+
+      <ul>
+        <li>Threat detection accuracy and false positive rates</li>
+        <li>Integration with existing email infrastructure</li>
+        <li>Scalability for enterprise deployment</li>
+        <li>Compliance certification and audit support</li>
+        <li>24/7 security operations center (SOC) support</li>
+        <li>Incident response capabilities</li>
+        <li>Total cost of ownership</li>
+      </ul>
+
+      <h2>The Future of Email Security</h2>
+
+      <p>
+        As we look ahead, several emerging trends will shape enterprise email security:
+      </p>
+
+      <ul>
+        <li><strong>AI and Machine Learning:</strong> More sophisticated threat detection and automated response</li>
+        <li><strong>Zero Trust Architecture:</strong> Verify every email interaction, regardless of source</li>
+        <li><strong>Integrated Security Platforms:</strong> Unified security across email, endpoints, and cloud</li>
+        <li><strong>Privacy-Enhancing Technologies:</strong> Advanced encryption and secure communication methods</li>
+      </ul>
+
+      <h2>Conclusion</h2>
+
+      <p>
+        Enterprise email security in 2025 requires a comprehensive, multi-layered approach that combines advanced technology, proper authentication, compliance adherence, and ongoing user education. Organizations that invest in robust email security infrastructure protect not only their data and systems but also their reputation and customer trust.
+      </p>
+
+      <p>
+        By implementing the strategies and best practices outlined in this guide, your organization can significantly reduce email-related security risks and maintain compliance with evolving regulatory requirements.
+      </p>
+
+      <p>
+        <strong>Ready to strengthen your email security?</strong> Contact NetGains today to learn how our enterprise-grade email security solutions can protect your organization from evolving cyber threats.
+      </p>
+    </>
+  );
+
+  return (
+    <div className="min-h-screen bg-white flex flex-col">
+      {/* Header */}
+      <Header onNavigate={onNavigate} />
+
+      {/* Breadcrumb Navigation */}
+      <Breadcrumb 
+        items={[
+          { label: "Resources", onClick: () => onNavigate?.('blog') },
+          { label: "Blog", onClick: () => onNavigate?.('blog') },
+          { label: articleData.title }
+        ]}
+        onNavigate={onNavigate}
+      />
+
+      {/* Main Content Area */}
+      <main className="flex-1">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+          <div className="grid lg:grid-cols-3 gap-8">
+            {/* Left Column - Article (66%) */}
+            <div className="lg:col-span-2">
+              <ArticleContent
+                title={articleData.title}
+                date={articleData.date}
+                author={articleData.author}
+                authorLink={articleData.authorLink}
+                readingTime={articleData.readingTime}
+                featuredImage={articleData.featuredImage}
+                category={articleData.category}
+                categories={articleData.categories}
+                tags={articleData.tags}
+                content={articleContent}
+                authorBio={articleData.authorBio}
+                authorAvatar={articleData.authorAvatar}
+                prevPost={prevPost}
+                nextPost={nextPost}
+              />
+            </div>
+
+            {/* Right Column - Sidebar (33%) */}
+            <div className="lg:col-span-1">
+              <BlogSidebar 
+                popularPosts={popularPosts} 
+                blogArticles={blogArticles}
+                onNavigate={onNavigate}
+              />
+            </div>
+          </div>
+        </div>
+      </main>
+
+      {/* Footer */}
+      <Footer onNavigate={onNavigate} />
+    </div>
+  );
+}import { Header } from '../components/shared/Header';
+import { Footer } from '../components/shared/Footer';
+import { Breadcrumb } from '../components/shared/Breadcrumb';
+import { ArticleContent } from '../components/blog-v2/ArticleContent';
+import { BlogSidebar } from '../components/blog-v2/BlogSidebar';
+
+interface BlogArticle2PageProps {
+  onNavigate?: (page: string) => void;
+}
+
+export function BlogArticle2Page({ onNavigate }: BlogArticle2PageProps) {
+  // Article data
+  const articleData = {
+    title: "10 Email Deliverability Best Practices for High Volume Senders",
+    date: "December 25, 2024",
+    author: "Michael Chen",
+    authorLink: "#",
+    readingTime: "6 mins read",
+    featuredImage: "https://images.unsplash.com/photo-1557200134-90327ee9fafa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbWFpbCUyMGRlbGl2ZXJ5JTIwc2VydmVyfGVufDF8fHx8MTc2NzE3MDIwMHww&ixlib=rb-4.1.0&q=80&w=1080",
+    category: "Email Infrastructure",
+    categories: ["Email Infrastructure", "Best Practices", "Deliverability"],
+    tags: ["email-deliverability", "high-volume", "best-practices", "smtp", "reputation", "authentication"],
+    authorBio: "Michael is a Technical Lead at NetGains with over 10 years of experience in email infrastructure and deliverability optimization.",
+    authorAvatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400",
+  };
+
+  // Popular posts for sidebar
+  const popularPosts = [
+    {
+      title: "The Ultimate Guide to Enterprise Email Security in 2025",
+      onClick: () => onNavigate?.('blogarticle'),
+    },
+    {
+      title: "GDPR Compliance: Essential Email Archiving Requirements",
+      onClick: () => console.log('Navigate to post 2'),
+    },
+    {
+      title: "Migrating to Cloud Email: A Step-by-Step Checklist",
+      onClick: () => console.log('Navigate to post 3'),
+    },
+    {
+      title: "Understanding DLP: Data Loss Prevention for Email",
+      onClick: () => console.log('Navigate to post 4'),
+    },
+    {
+      title: "How to Choose Between Microsoft 365 and Google Workspace",
+      onClick: () => console.log('Navigate to post 5'),
+    },
+  ];
+
+  // Blog articles for search (sample data - this would come from a shared source in production)
+  const blogArticles = [
+    { id: 'email-infrastructure-guide', title: 'Building Enterprise Email Infrastructure: A Complete Guide for 2025' },
+    { id: 'email-security-guide', title: 'The Ultimate Guide to Enterprise Email Security in 2025' },
+    { id: 'deliverability-best-practices', title: '10 Email Deliverability Best Practices for High Volume Senders' },
+    { id: 'gdpr-compliance', title: 'GDPR Compliance: Essential Email Archiving Requirements' },
+    { id: 'cloud-migration', title: 'Migrating to Cloud Email: A Step-by-Step Checklist' },
+  ];
+
+  // Navigation
+  const prevPost = {
+    title: "The Ultimate Guide to Enterprise Email Security in 2025",
+    onClick: () => onNavigate?.('blogarticle'),
+  };
+
+  const nextPost = {
+    title: "GDPR Compliance: Essential Email Archiving Requirements",
+    onClick: () => console.log('Navigate to next post'),
+  };
+
+  // Article content
+  const articleContent = (
+    <>
+      <p>
+        For organizations sending thousands or millions of emails daily, deliverability isn't just a technical concern—it's a business-critical metric that directly impacts revenue, customer engagement, and brand reputation. Even a small percentage drop in deliverability can translate to significant losses.
+      </p>
+
+      <p>
+        This comprehensive guide covers the ten essential best practices that high-volume email senders must implement to maintain optimal deliverability rates and protect sender reputation.
+      </p>
+
+      <h2>1. Implement Proper Email Authentication</h2>
+
+      <p>
+        Email authentication is the foundation of deliverability. Without proper authentication, your emails are significantly more likely to be flagged as spam or rejected entirely.
+      </p>
+
+      <h3>Essential Authentication Protocols</h3>
+
+      <ul>
+        <li><strong>SPF (Sender Policy Framework):</strong> Publish SPF records that authorize your sending IPs</li>
+        <li><strong>DKIM (DomainKeys Identified Mail):</strong> Sign all outbound messages with cryptographic signatures</li>
+        <li><strong>DMARC (Domain-based Message Authentication):</strong> Set up DMARC policies with monitoring</li>
+      </ul>
+
+      <p>
+        Start with a permissive DMARC policy (p=none) to monitor authentication failures, then gradually move to quarantine and reject policies as you resolve issues.
+      </p>
+
+      <h2>2. Maintain Clean Email Lists</h2>
+
+      <p>
+        List hygiene is critical for high-volume senders. Sending to invalid, inactive, or unengaged addresses damages sender reputation and wastes resources.
+      </p>
+
+      <h3>List Maintenance Best Practices</h3>
+
+      <ol>
+        <li>Remove hard bounces immediately after first occurrence</li>
+        <li>Monitor soft bounces and remove addresses after 7-10 consecutive failures</li>
+        <li>Implement re-engagement campaigns for inactive subscribers</li>
+        <li>Remove chronically unengaged users (no opens/clicks in 6+ months)</li>
+        <li>Use double opt-in for new subscriptions</li>
+        <li>Make unsubscribe options clear and easy to find</li>
+      </ol>
+
+      <h2>3. Monitor Your Sender Reputation</h2>
+
+      <p>
+        Sender reputation is the single most important factor in email deliverability. Major ISPs use reputation scores to determine whether to deliver, filter, or block your emails.
+      </p>
+
+      <blockquote>
+        "Your sender reputation is like a credit score for email. Once it's damaged, it takes consistent good behavior over time to rebuild trust with ISPs." - Email Deliverability Expert
+      </blockquote>
+
+      <h3>Key Reputation Metrics to Monitor</h3>
+
+      <ul>
+        <li>IP reputation scores (check SenderScore, Talos Intelligence)</li>
+        <li>Domain reputation</li>
+        <li>Complaint rates (should be under 0.1%)</li>
+        <li>Bounce rates (should be under 2%)</li>
+        <li>Spam trap hits</li>
+        <li>Blacklist status</li>
+      </ul>
+
+      <h2>4. Warm Up New IPs Properly</h2>
+
+      <p>
+        When adding new sending IPs, proper warm-up is essential. Sending high volumes from a new IP immediately will trigger spam filters and damage reputation.
+      </p>
+
+      <h3>IP Warm-Up Schedule</h3>
+
+      <ul>
+        <li><strong>Week 1:</strong> Send to your most engaged subscribers (500-1,000 emails/day)</li>
+        <li><strong>Week 2:</strong> Double volume daily (2,000-4,000 emails/day)</li>
+        <li><strong>Week 3:</strong> Continue doubling (8,000-16,000 emails/day)</li>
+        <li><strong>Week 4+:</strong> Gradually increase to full volume over 4-6 weeks</li>
+      </ul>
+
+      <p>
+        Monitor engagement metrics closely during warm-up. High engagement rates signal to ISPs that your email is legitimate and wanted.
+      </p>
+
+      <h2>5. Segment Your Email Sending</h2>
+
+      <p>
+        Segmentation improves both engagement and deliverability by ensuring recipients receive relevant content.
+      </p>
+
+      <h3>Effective Segmentation Strategies</h3>
+
+      <ul>
+        <li>Separate transactional and marketing email streams</li>
+        <li>Use different IP pools for different message types</li>
+        <li>Segment by engagement level</li>
+        <li>Personalize content based on user behavior</li>
+        <li>Send at optimal times for different segments</li>
+      </ul>
+
+      <h2>6. Optimize Your Email Content</h2>
+
+      <p>
+        Content quality affects spam filtering algorithms and user engagement, both critical for deliverability.
+      </p>
+
+      <h3>Content Best Practices</h3>
+
+      <ul>
+        <li>Maintain a healthy text-to-image ratio (at least 60% text)</li>
+        <li>Avoid spam trigger words in subject lines</li>
+        <li>Use clear, accurate subject lines</li>
+        <li>Include both HTML and plain text versions</li>
+        <li>Ensure proper email formatting and valid HTML</li>
+        <li>Keep message size under 100KB when possible</li>
+      </ul>
+
+      <h2>7. Implement Feedback Loops</h2>
+
+      <p>
+        Feedback loops (FBLs) allow ISPs to notify you when recipients mark your email as spam, enabling quick remediation.
+      </p>
+
+      <h3>FBL Implementation</h3>
+
+      <ol>
+        <li>Register for feedback loops with major ISPs (Gmail, Outlook, Yahoo)</li>
+        <li>Process FBL complaints within 24 hours</li>
+        <li>Automatically unsubscribe complainants</li>
+        <li>Analyze complaint patterns to identify issues</li>
+        <li>Use complaints to improve targeting and content</li>
+      </ol>
+
+      <h2>8. Monitor Deliverability Metrics</h2>
+
+      <p>
+        Consistent monitoring allows you to identify and address deliverability issues before they become critical.
+      </p>
+
+      <h3>Key Metrics to Track Daily</h3>
+
+      <ul>
+        <li>Delivery rate (should be 95%+)</li>
+        <li>Bounce rate (under 2%)</li>
+        <li>Complaint rate (under 0.1%)</li>
+        <li>Open rate trends</li>
+        <li>Click-through rate trends</li>
+        <li>Inbox placement rate</li>
+        <li>Time to inbox</li>
+      </ul>
+
+      <h2>9. Use Consistent Sending Patterns</h2>
+
+      <p>
+        ISPs look for consistent sending behavior. Erratic volume or sudden changes can trigger spam filters.
+      </p>
+
+      <h3>Volume Management Tips</h3>
+
+      <ul>
+        <li>Maintain consistent daily sending volumes</li>
+        <li>Avoid sudden volume spikes (increase gradually over days)</li>
+        <li>Send at consistent times</li>
+        <li>Spread large sends over several hours</li>
+        <li>Use throttling to avoid overwhelming recipient servers</li>
+      </ul>
+
+      <h2>10. Establish Direct ISP Relationships</h2>
+
+      <p>
+        For high-volume senders, direct relationships with major ISPs can provide invaluable insights and faster issue resolution.
+      </p>
+
+      <h3>ISP Relations Best Practices</h3>
+
+      <ul>
+        <li>Join postmaster programs (Gmail Postmaster, Microsoft SNDS)</li>
+        <li>Participate in sender communities and forums</li>
+        <li>Respond promptly to ISP inquiries</li>
+        <li>Maintain good documentation of your email practices</li>
+        <li>Consider working with deliverability consultants for major ISP issues</li>
+      </ul>
+
+      <h2>Conclusion</h2>
+
+      <p>
+        Email deliverability for high-volume senders requires ongoing attention, monitoring, and optimization. By implementing these ten best practices, you'll establish a strong foundation for consistent inbox placement and maintain the sender reputation necessary for business-critical email communications.
+      </p>
+
+      <p>
+        Remember that deliverability is not a one-time setup but an ongoing process. Regular monitoring, testing, and adjustment are essential to maintain optimal performance as ISP algorithms and industry standards evolve.
+      </p>
+
+      <p>
+        <strong>Need help optimizing your email deliverability?</strong> NetGains specializes in high-volume email infrastructure with proven deliverability optimization strategies. Contact our experts today for a comprehensive deliverability audit.
+      </p>
+    </>
+  );
+
+  return (
+    <div className="min-h-screen bg-white flex flex-col">
+      {/* Header */}
+      <Header onNavigate={onNavigate} />
+
+      {/* Breadcrumb Navigation */}
+      <Breadcrumb 
+        items={[
+          { label: "Resources", onClick: () => onNavigate?.('blog') },
+          { label: "Blog", onClick: () => onNavigate?.('blog') },
+          { label: articleData.title }
+        ]}
+        onNavigate={onNavigate}
+      />
+
+      {/* Main Content Area */}
+      <main className="flex-1">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 lg:py-12">
+          <div className="grid lg:grid-cols-3 gap-8">
+            {/* Left Column - Article (66%) */}
+            <div className="lg:col-span-2">
+              <ArticleContent
+                title={articleData.title}
+                date={articleData.date}
+                author={articleData.author}
+                authorLink={articleData.authorLink}
+                readingTime={articleData.readingTime}
+                featuredImage={articleData.featuredImage}
+                category={articleData.category}
+                categories={articleData.categories}
+                tags={articleData.tags}
+                content={articleContent}
+                authorBio={articleData.authorBio}
+                authorAvatar={articleData.authorAvatar
+
+[truncated: omitted lines 591-850 (14395 bytes, bytes 25565-39959)]
+
+ 'email-marketing', 'inbox-placement', 'engagement'],
+    authorBio: 'The NetGains Team consists of email infrastructure experts with decades of combined experience building scalable email systems.',
+    authorAvatar: NetGainsFaveicon,
+    component: GmailTabsImpact
+  },
+  'bulk-mail-best-practices': {
+    title: 'Best practices for bulk mail senders and postmasters when sending to Yahoo/Gmail',
+    date: 'December 9, 2024',
+    author: 'NetGains Team',
+    readingTime: '11 mins read',
+    featuredImage: bulkMailBestPracticesImage,
+    category: 'Best Practices',
+    categories: ['Best Practices', 'Bulk Email', 'Deliverability'],
+    tags: ['bulk-email', 'yahoo', 'gmail', 'postmaster', 'deliverability'],
+    authorBio: 'The NetGains Team consists of email infrastructure experts with decades of combined experience building scalable email systems.',
+    authorAvatar: NetGainsFaveicon,
+    component: BulkMailBestPractices
+  },
+  'unsubscribe-mistakes': {
+    title: 'Email marketing mistakes that lead to unsubscribes',
+    date: 'December 8, 2024',
+    author: 'NetGains Team',
+    readingTime: '8 mins read',
+    featuredImage: 'figma:asset/17c88688c0922c3782949d9a387ec06b20716c32.png',
+    category: 'Email Marketing',
+    categories: ['Email Marketing', 'Best Practices', 'Retention'],
+    tags: ['unsubscribes', 'email-marketing', 'retention', 'mistakes'],
+    authorBio: 'The NetGains Team consists of email infrastructure experts with decades of combined experience building scalable email systems.',
+    authorAvatar: NetGainsFaveicon,
+    component: UnsubscribeMistakes
+  },
+  'why-spam-folder': {
+    title: 'Why is my email going to the spam folder?',
+    date: 'December 7, 2024',
+    author: 'NetGains Team',
+    readingTime: '9 mins read',
+    featuredImage: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxzcGFtJTIwZm9sZGVyfGVufDF8fHx8MTc2NzE3MDIwN3ww&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Troubleshooting',
+    categories: ['Troubleshooting', 'Deliverability', 'Spam'],
+    tags: ['spam-folder', 'deliverability', 'troubleshooting', 'inbox-placement'],
+    authorBio: 'The NetGains Team consists of email infrastructure experts with decades of combined experience building scalable email systems.',
+    authorAvatar: NetGainsFaveicon,
+    component: WhySpamFolder
+  },
+  'deliverability-best-practices': {
+    title: 'Effective Email Deliverability Best Practices',
+    date: 'December 6, 2024',
+    author: 'NetGains Team',
+    readingTime: '12 mins read',
+    featuredImage: 'figma:asset/cd069627eaf46bf1b567b2a30fedf5369ee89921.png',
+    category: 'Email Marketing',
+    categories: ['Email Marketing', 'Best Practices', 'Deliverability'],
+    tags: ['deliverability', 'authentication', 'content-optimization', 'list-management'],
+    authorBio: 'The NetGains Team consists of email infrastructure experts with decades of combined experience building scalable email systems.',
+    authorAvatar: NetGainsFaveicon,
+    component: DeliverabilityBestPractices2013
+  },
+  'extend-outlook-storage-microsoft-365': {
+    title: 'How to Extend Outlook Storage in Microsoft 365',
+    date: 'December 14, 2024',
+    author: 'NetGains Team',
+    readingTime: '7 mins read',
+    featuredImage: 'figma:asset/5a7c601ef0ada767c3ad68634a5d53957a625b9a.png',
+    category: 'Microsoft 365',
+    categories: ['Microsoft 365', 'Storage', 'Productivity'],
+    tags: ['outlook', 'microsoft-365', 'storage', 'archiving'],
+    authorBio: 'The NetGains Team consists of email infrastructure experts with decades of combined experience building scalable email systems.',
+    authorAvatar: NetGainsFaveicon,
+    component: ExtendOutlookStorage
+  },
+  'find-oldest-gmail-emails': {
+    title: 'How to Find Oldest Emails in Gmail',
+    date: 'December 7, 2025',
+    author: 'NetGains Team',
+    readingTime: '6 mins read',
+    featuredImage: 'figma:asset/8b142fd4cfc739abc5c21320dad3d8a4c410808b.png',
+    category: 'Google Workspace',
+    categories: ['Google Workspace', 'Gmail', 'Productivity'],
+    tags: ['gmail', 'email-management', 'search', 'organization'],
+    authorBio: 'The NetGains Team specializes in email infrastructure and workplace productivity solutions.',
+    authorAvatar: NetGainsFaveicon,
+    component: FindOldestGmailEmails
+  },
+  'email-deliverability-best-practices': {
+    title: 'Email Deliverability Best Practices: The Complete Guide for 2025',
+    date: 'December 11, 2024',
+    author: 'NetGains Team',
+    readingTime: '13 mins read',
+    featuredImage: 'figma:asset/68c9bd248924ab684056b3130c892baf3d76988c.png',
+    category: 'Deliverability',
+    categories: ['Deliverability', 'Best Practices', 'Technical'],
+    tags: ['deliverability', 'best-practices', 'authentication', 'reputation'],
+    authorBio: 'The NetGains Team consists of email infrastructure experts with decades of combined experience building scalable email systems.',
+    authorAvatar: NetGainsFaveicon,
+    component: EmailDeliverabilityBestPractices
+  },
+  'avoid-spam-filters': {
+    title: 'How to Avoid Spam Filters: Essential Tactics for Email Marketers',
+    date: 'December 10, 2024',
+    author: 'NetGains Team',
+    readingTime: '10 mins read',
+    featuredImage: 'https://images.unsplash.com/photo-1563986768609-322da13575f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjeWJlcnNlY3VyaXR5JTIwZW1haWx8ZW58MXx8fHwxNzY3MTcwMjAwfDA&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'Email Marketing',
+    categories: ['Email Marketing', 'Deliverability', 'Best Practices'],
+    tags: ['spam-filters', 'deliverability', 'content-optimization', 'email-marketing'],
+    authorBio: 'The NetGains Team consists of email infrastructure experts with decades of combined experience building scalable email systems.',
+    authorAvatar: NetGainsFaveicon,
+    component: AvoidSpamFilters
+  },
+  'build-email-list': {
+    title: 'How to Build a High-Quality Email List: 15 Proven Strategies',
+    date: 'December 9, 2024',
+    author: 'NetGains Team',
+    readingTime: '14 mins read',
+    featuredImage: 'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbWFpbCUyMGxpc3QlMjBidWlsZGluZ3xlbnwxfHx8fDE3NjcxNzAyMDB8MA&ixlib=rb-4.1.0&q=80&w=1080',
+    category: 'List Building',
+    categories: ['List Building', 'Email Marketing', 'Growth'],
+--- blog route map ---
+export const blogSlugs = [
+  'access-archived-email-microsoft-365-outage',
+  'how-to-open-eml-file',
+  'm3c-quantum-transactional-email',
+  'trove-m365-email-archiving',
+  'upgrade-to-officeconnect',
+  'ssl-certificate-errors-dotnet',
+  'email-infrastructure-guide',
+  'why-email-infrastructure-is-not-just-another-server',
+  'choosing-email-delivery-stack',
+  'double-opt-in',
+  'free-esp',
+  'avoid-gmail-spam',
+  'email-accounts-expire',
+  'gmail-spam-reasons',
+  'warming-email-list',
+  'big-data-strategies',
+  'shun-purchasing-list',
+  'gmail-tabs-impact',
+  'bulk-mail-best-practices',
+  'unsubscribe-mistakes',
+  'why-spam-folder',
+  'deliverability-best-practices',
+  'extend-outlook-storage-microsoft-365',
+  'find-oldest-gmail-emails',
+  'email-deliverability-best-practices',
+  'avoid-spam-filters',
+  'build-email-list',
+  //'avoid-spam-filters-email-marketing',
+  'microsoft-365-vs-google-workspace',
+] as const;
+
+export type BlogSlug = typeof blogSlugs[number];
+
+export function getBlogRoute(slug: string): string {
+  return `/blog/${slug}/`;
+}
+--- Article content/layout ---
+import { ReactNode, useState, useEffect } from 'react';
+import { ArrowLeft, Calendar, Clock, User, ChevronRight, Mail, MessageSquare, Send } from 'lucide-react';
+import { Button } from '../ui/button';
+import { ImageWithFallback } from '../figma/ImageWithFallback';
+
+interface BlogLayoutProps {
+  children: ReactNode;
+  title: string;
+  subtitle?: string;
+  description?: string;
+  excerpt?: string;
+  author: string;
+  authorBio?: string;
+  date: string;
+  readTime: string;
+  category: string;
+  heroImage?: string;
+  slug?: string; // SEO-friendly URL slug
+  relatedPosts?: Array<{
+    title: string;
+    excerpt: string;
+    category: string;
+    readTime: string;
+    onClick: () => void;
+  }>;
+  onBack: () => void;
+  onNext?: () => void;
+  onPrevious?: () => void;
+  hasNext?: boolean;
+  hasPrevious?: boolean;
+  nextTitle?: string;
+  previousTitle?: string;
+  nextExcerpt?: string;
+  previousExcerpt?: string;
+  onNavigate?: (page: string) => void;
+}
+
+// Detect user's country and return currency symbol
+const useCurrencyDetection = () => {
+  const [currency, setCurrency] = useState<'INR' | 'USD'>('USD');
+  const [symbol, setSymbol] = useState<string>('$');
+
+  useEffect(() => {
+    // Try to detect country from timezone
+    const timezone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    const isIndia = timezone.includes('Asia/Kolkata') || timezone.includes('Asia/Calcutta');
+    
+    if (isIndia) {
+      setCurrency('INR');
+      setSymbol('₹');
+    } else {
+      setCurrency('USD');
+      setSymbol('$');
+    }
+  }, []);
+
+  return { currency, symbol };
+};
+
+// Zoho-inspired editorial blog layout with complete article structure
+export function BlogLayout({
+  children,
+  title,
+  subtitle,
+  description,
+  excerpt,
+  author,
+  authorBio,
+  date,
+  readTime,
+  category,
+  heroImage,
+  slug,
+  relatedPosts,
+  onBack,
+  onNext,
+  onPrevious,
+  hasNext,
+  hasPrevious,
+  nextTitle,
+  previousTitle,
+  nextExcerpt,
+  previousExcerpt,
+  onNavigate
+}: BlogLayoutProps) {
+  const { currency, symbol } = useCurrencyDetection();
+  const [readingProgress, setReadingProgress] = useState(0);
+  const [commentName, setCommentName] = useState('');
+  const [commentEmail, setCommentEmail] = useState('');
+  const [commentText, setCommentText] = useState('');
+
+  // Calculate reading progress
+  useEffect(() => {
+    const calculateProgress = () => {
+      const windowHeight = window.innerHeight;
+      const documentHeight = document.documentElement.scrollHeight;
+      const scrollTop = window.scrollY;
+      const trackLength = documentHeight - windowHeight;
+      const progress = Math.min((scrollTop / trackLength) * 100, 100);
+      setReadingProgress(progress);
+    };
+
+    calculateProgress();
+    window.addEventListener('scroll', calculateProgress);
+    window.addEventListener('resize', calculateProgress);
+    
+    return () => {
+      window.removeEventListener('scroll', calculateProgress);
+      window.removeEventListener('resize', calculateProgress);
+    };
+  }, []);
+
+  // Default hero image if none provided
+  const defaultHeroImage = "https://images.unsplash.com/photo-1664526937033-fe2c11f1be25?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxlbnRlcnByaXNlJTIwc29mdHdhcmUlMjBhYnN0cmFjdCUyMHRlY2hub2xvZ3l8ZW58MXx8fHwxNzY3MTcwMjAwfDA&ixlib=rb-4.1.0&q=80&w=1080&utm_source=figma&utm_medium=referral";
+
+  // Default author bio
+  const defaultAuthorBio = authorBio || "Part of the NetGains team delivering enterprise-grade email infrastructure solutions. Focused on helping businesses achieve reliable, compliant email delivery at scale.";
+
+  const handleCommentSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    // Handle comment submission (mock functionality)
+    console.log('Comment submitted:', { commentName, commentEmail, commentText });
+    // Reset form
+    setCommentName('');
+    setCommentEmail('');
+    setCommentText('');
+  };
+
+  return (
+    <div className="min-h-screen bg-white">
+      {/* Reading Progress Bar - Fixed at top */}
+      <div className="fixed top-0 left-0 right-0 h-1 bg-gray-100 z-50">
+        <div 
+          className="h-full bg-gray-900 transition-all duration-150 ease-out"
+          style={{ width: `${readingProgress}%` }}
+        />
+      </div>
+
+      {/* Article Container */}
+      <article className="bg-white pt-8">
+        {/* Article Content - Centered Editorial Column */}
+        <div className="max-w-[740px] mx-auto px-4 sm:px-6 pb-12">
+          <div 
+            data-currency={currency} 
+            data-symbol={symbol}
+            className="prose prose-lg max-w-none
+              prose-headings:text-gray-900 prose-headings:tracking-tight prose-headings:font-semibold
+              prose-h2:text-2xl prose-h2:sm:text-3xl prose-h2:mt-12 prose-h2:mb-5
+              prose-h3:text-xl prose-h3:sm:text-2xl prose-h3:mt-10 prose-h3:mb-4
+              prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-5
+              prose-p:text-base prose-p:sm:text-lg
+              prose-a:text-gray-900 prose-a:underline hover:prose-a:no-underline prose-a:font-medium
+              prose-strong:text-gray-900 prose-strong:font-semibold
+              prose-ul:my-5 prose-ul:space-y-2 prose-li:text-gray-700 prose-li:text-base prose-li:sm:text-lg
+              prose-ol:my-5 prose-ol:space-y-2
+              prose-blockquote:border-l-4 prose-blockquote:border-gray-900 
+              prose-blockquote:bg-gray-50 prose-blockquote:py-4 prose-blockquote:px-6 prose-blockquote:my-8
+              prose-blockquote:not-italic prose-blockquote:text-gray-700
+              prose-code:text-gray-900 prose-code:bg-gray-100 prose-code:px-1.5 prose-code:py-0.5 prose-code:rounded prose-code:text-sm
+              prose-pre:bg-gray-900 prose-pre:text-gray-100 prose-pre:rounded-lg prose-pre:my-6
+              prose-img:rounded-lg prose-img:shadow-md prose-img:my-8"
+          >
+            {children}
+          </div>
+        </div>
+      </article>
+    </div>
+  );
+}
+import { Calendar, User, Clock, ChevronLeft, ChevronRight } from 'lucide-react';
+import { ImageWithFallback } from '../figma/ImageWithFallback';
+import { CommentForm } from './CommentForm';
+import { CommentList } from './CommentList';
+import { TableOfContents } from './TableOfContents';
+import { EmailListWarmingInfographic } from '../infographics/EmailListWarmingInfographic';
+import { SpamFilteringInfographic } from '../infographics/SpamFilteringInfographic';
+import { EmailInfrastructureInfographic } from '../infographics/EmailInfrastructureInfographic';
+import { EmailInfrastructureNotJustServerInfographic } from '../infographics/EmailInfrastructureNotJustServerInfographic';
+import { EmailDeliverabilityInfographic } from '../infographics/EmailDeliverabilityInfographic';
+import FreeESPInfographic from '../infographics/FreeESPInfographic';
+import { GmailSpamAvoidanceInfographic } from '../infographics/GmailSpamAvoidanceInfographic';
+import { DoubleOptInInfographic } from '../infographics/DoubleOptInInfographic';
+import { EmailAccountExpirationInfographic } from '../infographics/EmailAccountExpirationInfographic';
+import { GmailSpamWarningsInfographic } from '../infographics/GmailSpamWarningsInfographic';
+import { BigDataStrategiesInfographic } from '../infographics/BigDataStrategiesInfographic';
+import { EmailSpamDiagram } from '../infographics/EmailSpamDiagram';
+import { OutlookStorageInfographic } from '../infographics/OutlookStorageInfographic';
+import { GmailOldestEmailsInfographic } from '../infographics/GmailOldestEmailsInfographic';
+import { EmailListBuildingInfographic } from '../infographics/EmailListBuildingInfographic';
+import { EmailDeliveryStackInfographic } from '../infographics/EmailDeliveryStackInfographic';
+import ShunPurchasingInfographic from '../infographics/ShunPurchasingInfographic';
+import { BeforeEmailListInfographic } from '../infographics/BeforeEmailListInfographic';
+import { BulkMailBestPracticesInfographic } from '../infographics/BulkMailBestPracticesInfographic';
+import { GmailTabsFlowchartInfographic } from '../infographics/GmailTabsFlowchartInfographic';
+import { Microsoft365VsGoogleWorkspaceInfographic } from '../infographics/Microsoft365VsGoogleWorkspaceInfographic';
+import { SSLCertificateInfographic } from '../infographics/SSLCertificateInfographic';
+
+interface ArticleContentProps {
+  title: string;
+  date: string;
+  author: string;
+  authorLink?: string;
+  readingTime: string;
+  featuredImage: string;
+  category: string;
+  categories?: string[];
+  tags: string[];
+  content: React.ReactNode;
+  authorBio?: string;
+  authorAvatar?: string;
+  slug?: string;
+  tableOfContents?: string[];
+  prevPost?: {
+    title: string;
+    onClick: () => void;
+  };
+  nextPost?: {
+    title: string;
+    onClick: () => void;
+  };
+}
+
+export function ArticleContent({
+  title,
+  date,
+  author,
+  authorLink,
+  readingTime,
+  featuredImage,
+  category,
+  categories,
+  tags,
+  content,
+  authorBio,
+  authorAvatar,
+  slug,
+  tableOfContents,
+  prevPost,
+  nextPost,
+}: ArticleContentProps) {
+  const allCategories = categories || [category];
+
+  const defaultAuthorBio =
+    authorBio ||
+    "Contributing writer at NetGains, specializing in email infrastructure, cloud solutions, and enterprise technology.";
+
+  /*
+   * Determine whether this article has one of the existing
+   * special infographic featured images.
+   *
+   * This is kept separate so articles with no featuredImage
+   * (such as the new OfficeConnect article) do not receive
+   * the generic fallback image.
+   */
+  const hasSpecialFeaturedImage =
+    slug === 'unsubscribe-mistakes' ||
+    title.includes('Email marketing mistakes that lead to unsubscribes') ||
+    slug === 'avoid-spam-filters' ||
+    title.includes('Avoid Spam Filters') ||
+    slug === 'email-infrastructure-guide' ||
+    title.includes('Building Enterprise Email Infrastructure') ||
+    slug === 'why-email-infrastructure-is-not-just-another-server' ||
+    title.includes('Why Email Infrastructure Is Not \\"Just Another Server\\"') ||
+    slug === 'email-deliverability-best-practices' ||
+    title.includes('Email Deliverability Best Practices') ||
+    title.includes('Effective Email Deliverability') ||
+    slug === 'free-esp-sender' ||
+    title.includes("Why can't I use a FREE ESP") ||
+    title.includes("gmail, yahoo, hotmail") ||
+    slug === 'avoid-gmail-spam' ||
+    title.includes('How to avoid Gmail marking your emails spam due to suspicious URLs') ||
+    slug === 'double-opt-in' ||
+    title.includes('Double Opt-In: The Ultimate Guide') ||
+    slug === 'email-accounts-expire' ||
+    title.includes('Why and When Do Email Accounts Expire') ||
+    slug === 'gmail-spam-reasons' ||
+    title.includes('Why email landing in gmail SPAM') ||
+    slug === 'big-data-strategies' ||
+    title.includes('Big Data Strategies') ||
+    slug === 'why-spam-folder' ||
+    title.includes('Why is my email going to the spam folder') ||
+    slug === 'extend-outlook-storage-microsoft-365' ||
+    title.includes('How to Extend Outlook Storage in Microsoft 365') ||
+    slug === 'find-oldest-gmail-emails' ||
+    title.includes('How to Find Oldest Emails in Gmail') ||
+    slug === 'build-email-list' ||
+    title.includes('How to Build a High-Quality Email List') ||
+    slug === 'email-delivery-stack' ||
+    title.includes('Email Delivery Stack') ||
+    slug === 'shun-purchasing-list' ||
+    title.includes('Shun Purchasing email list') ||
+    slug === 'warming-email-list' ||
+    title.includes('Before You Email Your List') ||
+    title.includes('Warming Up Email List') ||
+    slug === 'bulk-mail-best-practices' ||
+    title.includes('Bulk Mail Best Practices') ||
+    slug === 'gmail-tabs-flowchart' ||
+    title.includes('Gmail Tabs Flowchart') ||
+    title.includes('Impact of Gmail Tabs') ||
+    slug === 'microsoft-365-vs-google-workspace' ||
+    title.includes('Microsoft 365 vs Google Workspace') ||
+    slug === 'ssl-certificate' ||
+    title.includes('SSL Certificate');
+
+  const shouldShowFeaturedImage =
+    Boolean(featuredImage) || hasSpecialFeaturedImage;
+
+  return (
+    <article className="bg-white">
+      {/* Article Header */}
+      <header className="mb-8">
+        {/* Title */}
+        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
+          {title}
+        </h1>
+
+        {/* Metadata Row */}
+        <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-sm text-gray-600">
+          <div className="flex items-center gap-2">
+            <Calendar className="w-4 h-4" />
+            <span>{date}</span>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <User className="w-4 h-4" />
+
+            {authorLink ? (
+              <a
+                href={authorLink}
+                className="text-[#0060b4] hover:underline font-medium"
+              >
+                {author}
+              </a>
+            ) : (
+              <span className="font-medium">{author}</span>
+            )}
+          </div>
+
+          <div className="flex items-center gap-2">
+            <Clock className="w-4 h-4" />
+            <span>{readingTime}</span>
+          </div>
+        </div>
+      </header>
+
+      {/* Featured Image */}
+      {shouldShowFeaturedImage && (
+        <div className="mb-10 rounded-lg overflow-hidden">
+          {slug === 'unsubscribe-mistakes' ||
+          title.includes('Email marketing mistakes that lead to unsubscribes') ? (
+            <div
+              role="img"
+              aria-label="Infographic about email list warming and subscriber engagement, showing how inactive subscribers can be identified and re-engaged to maintain a healthy email list and reduce unsubscribes"
+              title="Email list warming and subscriber engagement"
+            >
+              <EmailListWarmingInfographic />
+            </div>
+          ) : slug === 'avoid-spam-filters' ||
+            title.includes('Avoid Spam Filters') ? (
+            <div
+              role="img"
+              aria-label="Spam filtering process infographic showing email reception, reputation and content analysis, machine-learning risk scoring, policy decisions, inbox delivery, quarantine, rejection, and feedback learning"
+              title="Spam filtering process"
+            >
+              <SpamFilteringInfographic />
+            </div>
+          ) : slug === 'email-infrastructure-guide' ||
+            title.includes('Building Enterprise Email Infrastructure') ? (
+            <div
+              role="img"
+              aria-label="Enterprise email infrastructure infographic showing the major components and processes required to build reliable and scalable business email infrastructure"
+              title="Enterprise email infrastructure"
+            >
+              <EmailInfrastructureInfographic />
+            </div>
+          ) : slug === 'why-email-infrastructure-is-not-just-another-server' ||
+            title.includes(
+              'Why Email Infrastructure Is Not \\"Just Another Server\\"'
+            ) ? (
+            <div
+              role="img"
+              aria-label="Email infrastructure infographic showing the systems beyond a mail server, including mailbox providers, filtering and reputation systems, regulatory requirements, user feedback, reputation management, volume shaping, abuse detection, routing, compliance, monitoring, and the business risks of email failure"
+              title="Why email infrastructure is not just another server"
+            >
+              <EmailInfrastructureNotJustServerInfographic />
+            </div>
+          ) : slug === 'email-deliverability-best-practices' ||
+            title.includes('Email Deliverability Best Practices') ||
+            title.includes('Effective Email Deliverability') ? (
+            <div
+              role="img"
+              aria-label="Email deliverability infographic covering spam-word avoidance, CAN-SPAM compliance, clean active lists, whitelisting, personalized sending, text and HTML email, email client testing, and improved subject lines"
+              title="Email deliverability best practices"
+            >
+              <EmailDeliverabilityInfographic />
+            </div>
+          ) : slug === 'free-esp-sender' ||
+            title.includes("Why can't I use a FREE ESP") ||
+            title.includes("gmail, yahoo, hotmail") ? (
+            <div
+              className="infographic-isolation-wrapper free-esp-infographic-wrapper"
+              role="img"
+              aria-label="Infographic explaining why free email service providers such as Gmail, Yahoo, and Hotmail are not designed for high-volume business email sending"
+              title="Why free ESPs are not suitable for high-volume business email"
+            >
+              <FreeESPInfographic />
+            </div>
+          ) : slug === 'avoid-gmail-spam' ||
+            title.includes(
+              'How to avoid Gmail marking your emails spam due to suspicious URLs'
+            ) ? (
+            <div
+              role="img"
+              aria-label="Gmail spam avoidance infographic explaining how suspicious URLs and related email signals can affect Gmail spam filtering and what senders can do to improve email trust and delivery"
+              title="Avoid Gmail spam caused by suspicious URLs"
+            >
+              <GmailSpamAvoidanceInfographic />
+            </div>
+          ) : slug === 'double-opt-in' ||
+            title.includes('Double Opt-In: The Ultimate Guide') ? (
+            <div
+              role="img"
+              aria-label="Double opt-in infographic showing the email subscription confirmation flow and how confirming an email address helps create a higher-quality permission-based mailing list"
+              title="Double opt-in email subscription process"
+            >
+              <DoubleOptInInfographic />
+            </div>
+          ) : slug === 'email-accounts-expire' ||
+            title.includes('Why and When Do Email Accounts Expire') ? (
+
+--- stderr ---
+
+
+Use `read` on the stdout/stderr paths above for the full output.
